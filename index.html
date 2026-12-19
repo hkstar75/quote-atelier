@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dongle:wght@400;700&family=Gaegu:wght@400;700&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Grandiflora+One&family=Hahmlet:wght@300;400;500;600&family=Hi+Melody&family=Jua&family=Nanum+Brush+Script&family=Nanum+Gothic:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poor+Story&family=Song+Myung&family=Stylish&family=Sunflower:wght@300;500;700&family=Yeon+Sung&display=swap" rel="stylesheet">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" integrity="sha384-v6JKY3z4FUkWq21oZDHZe74YvuPk/WUrVLrDHTBojHXClOSa3iXy7sCXPY1jkFbj" crossorigin="anonymous"></script>
     <style>
         /* =========================================================
            1. DESIGN SYSTEM — 4 LIVE SWITCHABLE 2026 CSS THEMES
@@ -1127,8 +1128,8 @@
             border-top: 1px solid var(--border-color);
             background: var(--bg-surface-solid);
             display: grid;
-            grid-template-columns: 1fr 1.25fr;
-            gap: 8px;
+            grid-template-columns: 0.92fr 1.02fr 1.06fr;
+            gap: 7px;
         }
 
         .foot-btn {
@@ -1217,6 +1218,23 @@
             color: #ffffff;
         }
         .fs-btn.primary:hover { background: var(--accent-hover); }
+        .fs-btn.kakao, .foot-btn.kakao {
+            background: #FEE500;
+            border-color: rgba(25, 25, 25, 0.12);
+            color: #191919;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        .fs-btn.kakao:hover, .foot-btn.kakao:hover { background: #F5DC00; border-color: rgba(25, 25, 25, 0.22); }
+        .stage-mini-btn.kakao-btn:hover {
+            background: #FEE500;
+            border-color: rgba(254, 229, 0, 0.9);
+            color: #191919;
+        }
+        .kakao-busy { opacity: 0.65; pointer-events: none; }
 
         .toast {
             position: fixed;
@@ -1469,6 +1487,11 @@
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                         <polyline points="7 10 12 15 17 10"/>
                         <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                </button>
+                <button type="button" class="stage-mini-btn kakao-btn" id="stage-kakao-btn" data-tip="kakao" data-tip-side="right" aria-label="Share to KakaoTalk">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.37 4.71 6.79-.17.61-.62 2.21-.71 2.55-.11.42.15.41.32.3.13-.09 2.13-1.45 2.99-2.04.86.13 1.76.2 2.69.2 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
                     </svg>
                 </button>
             </div>
@@ -1774,6 +1797,10 @@
             <!-- DESKTOP CLEAN FOOTER (Hidden on mobile where actions live in stage side stack) -->
             <footer class="inspector-footer">
                 <button type="button" class="foot-btn" id="preview-fs-btn">미리보기</button>
+                <button type="button" class="foot-btn kakao" id="kakao-share-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.37 4.71 6.79-.17.61-.62 2.21-.71 2.55-.11.42.15.41.32.3.13-.09 2.13-1.45 2.99-2.04.86.13 1.76.2 2.69.2 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
+                    <span id="kakao-share-lbl">카카오톡</span>
+                </button>
                 <button type="button" class="foot-btn primary" id="save-card-btn">저장하기</button>
             </footer>
         </aside>
@@ -1787,6 +1814,10 @@
         <button type="button" class="fs-btn primary" id="fs-save-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span id="fs-save-lbl">저장하기</span>
+        </button>
+        <button type="button" class="fs-btn kakao" id="fs-kakao-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.37 4.71 6.79-.17.61-.62 2.21-.71 2.55-.11.42.15.41.32.3.13-.09 2.13-1.45 2.99-2.04.86.13 1.76.2 2.69.2 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>
+            <span id="fs-kakao-lbl">카카오톡 공유</span>
         </button>
         <button type="button" class="fs-btn" id="fs-close-btn">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -1929,6 +1960,12 @@
             toastFileOriginWarn: '로컬 파일(file://) 보안 제한 안내를 확인해 주세요.',
             toastUploaded: '내 사진을 배경으로 적용했습니다.',
             toastCopiedCmd: '서버 실행 명령어를 복사했습니다.',
+            kakaoBtn: '카카오톡',
+            kakaoShareLong: '카카오톡 공유',
+            kakaoCta: '글귀 카드 만들기',
+            toastKakaoPrep: '카카오톡에 보낼 카드 이미지를 준비 중입니다...',
+            toastKakaoSdkMissing: '카카오 SDK를 불러오지 못했습니다. 네트워크를 확인해 주세요.',
+            toastKakaoErr: '카카오톡 공유 중 오류가 발생했습니다. 카카오 디벨로퍼스에 도메인이 등록되어 있는지 확인해 주세요.',
             noQuotes: '검색된 글귀가 없습니다.',
             designLabels: { editorial: 'Glass', linen: 'Linen', midnight: 'Midnight', pastel: 'Pastel' },
             tips: {
@@ -1941,7 +1978,8 @@
                 align: '글자 정렬',
                 random: '랜덤 조합',
                 preview: '미리보기',
-                download: '이미지 저장'
+                download: '이미지 저장',
+                kakao: '카카오톡 공유'
             },
             weathers: {
                 none: '없음',
@@ -2062,6 +2100,12 @@
             toastFileOriginWarn: 'Please check the local file:// save guide.',
             toastUploaded: 'Custom background photo applied.',
             toastCopiedCmd: 'Copied local server command.',
+            kakaoBtn: 'KakaoTalk',
+            kakaoShareLong: 'Share to KakaoTalk',
+            kakaoCta: 'Create Quote Card',
+            toastKakaoPrep: 'Preparing card image for KakaoTalk...',
+            toastKakaoSdkMissing: 'Could not load Kakao SDK. Please check your network.',
+            toastKakaoErr: 'KakaoTalk share failed. Please verify the web domain is registered in Kakao Developers.',
             noQuotes: 'No matching quotes found.',
             designLabels: { editorial: 'Glass', linen: 'Linen', midnight: 'Midnight', pastel: 'Pastel' },
             tips: {
@@ -2074,7 +2118,8 @@
                 align: 'Alignment',
                 random: 'Shuffle Combo',
                 preview: 'Preview',
-                download: 'Save Image'
+                download: 'Save Image',
+                kakao: 'Share to KakaoTalk'
             },
             weathers: {
                 none: 'None',
@@ -4189,11 +4234,28 @@
         document.body.removeChild(link);
     }
 
-    function downloadCardImage() {
-        const originalTarget = document.getElementById('render-target');
-        if (!originalTarget || typeof html2canvas !== 'function') return;
+    const KAKAO_JS_KEY = '58b99cf8fd3af0e4bb6f49c2d33cc5a3';
+    const KAKAO_CANONICAL_URL = 'https://quote-atelier.vercel.app';
+    let kakaoShareBusy = false;
 
-        showToast(t('toastSaving'));
+    function ensureKakaoInit() {
+        if (typeof window.Kakao === 'undefined') return false;
+        try {
+            if (!window.Kakao.isInitialized()) {
+                window.Kakao.init(KAKAO_JS_KEY);
+            }
+            return window.Kakao.isInitialized();
+        } catch (err) {
+            console.error('Kakao.init error:', err);
+            return false;
+        }
+    }
+
+    function renderCardToHighResCanvas() {
+        const originalTarget = document.getElementById('render-target');
+        if (!originalTarget || typeof html2canvas !== 'function') {
+            return Promise.reject(new Error('Card target or html2canvas unavailable'));
+        }
 
         let targetWidth = 1080, targetHeight = 1920;
         if (state.dim === 'sns') { targetWidth = 1080; targetHeight = 1080; }
@@ -4213,7 +4275,6 @@
         clone.style.borderRadius = '0';
         clone.style.boxShadow = 'none';
 
-        // Proportional padding preserving generous bottom safe zone above watermark & seal
         if (state.dim === 'mobile') clone.style.padding = `${Math.round(42 * sizeRatio)}px ${Math.round(32 * sizeRatio)}px ${Math.round(62 * sizeRatio)}px`;
         else if (state.dim === 'sns') clone.style.padding = `${Math.round(36 * sizeRatio)}px ${Math.round(38 * sizeRatio)}px ${Math.round(56 * sizeRatio)}px`;
         else clone.style.padding = `${Math.round(28 * sizeRatio)}px ${Math.round(54 * sizeRatio)}px ${Math.round(50 * sizeRatio)}px`;
@@ -4244,7 +4305,6 @@
             cDiv.style.height = `${Math.max(2, Math.round(sizeRatio))}px`;
         }
 
-        // Scale watermark & seal cleanly
         const cWm = clone.querySelector('#card-watermark');
         if (cWm) {
             cWm.style.bottom = `${Math.round(10 * sizeRatio)}px`;
@@ -4270,7 +4330,6 @@
             cSeal.style.fontSize = `${Math.round(9.5 * sizeRatio)}px`;
         }
 
-        // Re-render full high-res weather canvas directly onto clone (isExport=true -> crisp 1080p glass rain!)
         const cloneWeather = clone.querySelector('#render-weather-canvas');
         if (cloneWeather) {
             cloneWeather.style.width = `${targetWidth}px`;
@@ -4280,10 +4339,7 @@
 
         offscreen.appendChild(clone);
 
-        const uid = Math.random().toString(36).substring(2, 6).toUpperCase();
-        const filename = `QuoteAtelier_${state.activeCategory}_${state.dim}_${uid}.png`;
-
-        html2canvas(clone, {
+        return html2canvas(clone, {
             useCORS: !isFileProtocol(),
             allowTaint: true,
             backgroundColor: null,
@@ -4291,7 +4347,20 @@
             height: targetHeight,
             scale: 1
         }).then((canvas) => {
-            document.body.removeChild(offscreen);
+            if (offscreen.parentNode) document.body.removeChild(offscreen);
+            return canvas;
+        }).catch((err) => {
+            if (offscreen.parentNode) document.body.removeChild(offscreen);
+            throw err;
+        });
+    }
+
+    function downloadCardImage() {
+        showToast(t('toastSaving'));
+        const uid = Math.random().toString(36).substring(2, 6).toUpperCase();
+        const filename = `QuoteAtelier_${state.activeCategory}_${state.dim}_${uid}.png`;
+
+        renderCardToHighResCanvas().then((canvas) => {
             let dataUrl;
             try {
                 dataUrl = canvas.toDataURL('image/png');
@@ -4329,9 +4398,77 @@
             }
         }).catch((err) => {
             console.error('html2canvas error:', err);
-            if (offscreen.parentNode) document.body.removeChild(offscreen);
             document.getElementById('file-save-modal')?.classList.add('open');
         });
+    }
+
+    async function shareCardToKakao() {
+        if (kakaoShareBusy) return;
+        if (!ensureKakaoInit()) {
+            showToast(t('toastKakaoSdkMissing'));
+            return;
+        }
+        if (isFileProtocol()) {
+            document.getElementById('file-save-modal')?.classList.add('open');
+            return;
+        }
+
+        kakaoShareBusy = true;
+        const btns = ['stage-kakao-btn', 'kakao-share-btn', 'fs-kakao-btn'].map((id) => document.getElementById(id)).filter(Boolean);
+        btns.forEach((b) => b.classList.add('kakao-busy'));
+        showToast(t('toastKakaoPrep'));
+
+        try {
+            const canvas = await renderCardToHighResCanvas();
+            const blob = await new Promise((resolve, reject) => {
+                try {
+                    canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('toBlob failed'))), 'image/jpeg', 0.90);
+                } catch (e) {
+                    reject(e);
+                }
+            });
+
+            const jpgFile = new File([blob], `quote_atelier_${Date.now()}.jpg`, { type: 'image/jpeg' });
+            const uploaded = await window.Kakao.Share.uploadImage({ file: [jpgFile] });
+            const imageUrl = uploaded?.infos?.original?.url;
+            if (!imageUrl) throw new Error('Kakao uploadImage did not return URL');
+
+            const rawText = (state.cardLang === 'en' ? state.quoteEn : state.quoteKo || state.quoteEn || '').replace(/\s+/g, ' ').trim();
+            const titleText = rawText ? (rawText.length > 52 ? `${rawText.slice(0, 50)}…` : rawText) : 'Quote Atelier';
+            const authorTrim = (state.author || '').trim();
+            const descText = authorTrim ? `— ${authorTrim} · Quote Atelier` : 'Quote Atelier · 감성 글귀 카드 스튜디오';
+            const shareUrl = /^https?:\/\/quote-atelier/i.test(window.location.origin) ? window.location.origin : KAKAO_CANONICAL_URL;
+
+            window.Kakao.Share.sendDefault({
+                objectType: 'feed',
+                content: {
+                    title: titleText,
+                    description: descText,
+                    imageUrl: imageUrl,
+                    imageWidth: canvas.width,
+                    imageHeight: canvas.height,
+                    link: {
+                        mobileWebUrl: shareUrl,
+                        webUrl: shareUrl
+                    }
+                },
+                buttons: [
+                    {
+                        title: t('kakaoCta'),
+                        link: {
+                            mobileWebUrl: shareUrl,
+                            webUrl: shareUrl
+                        }
+                    }
+                ]
+            });
+        } catch (err) {
+            console.error('Kakao Share error:', err);
+            showToast(t('toastKakaoErr'));
+        } finally {
+            kakaoShareBusy = false;
+            btns.forEach((b) => b.classList.remove('kakao-busy'));
+        }
     }
 
     /* =========================================================
@@ -4467,6 +4604,8 @@
         setTxt('pq-btn-weather', 'pqWeather');
 
         setTxt('preview-fs-btn', 'previewBtn');
+        setTxt('kakao-share-lbl', 'kakaoBtn');
+        setTxt('fs-kakao-lbl', 'kakaoShareLong');
         const saveKey = (isRealMobileDevice() && typeof navigator.share === 'function') ? 'saveShareBtn' : 'saveBtn';
         setTxt('save-card-btn', saveKey);
         setTxt('fs-save-lbl', saveKey);
@@ -4896,6 +5035,9 @@
         });
 
         // Footer, Fullscreen & File Save Helper Modal buttons
+        document.getElementById('stage-kakao-btn')?.addEventListener('click', shareCardToKakao);
+        document.getElementById('kakao-share-btn')?.addEventListener('click', shareCardToKakao);
+        document.getElementById('fs-kakao-btn')?.addEventListener('click', shareCardToKakao);
         document.getElementById('preview-fs-btn')?.addEventListener('click', openFullscreenPreview);
         document.getElementById('save-card-btn')?.addEventListener('click', downloadCardImage);
         document.getElementById('fs-save-btn')?.addEventListener('click', downloadCardImage);
@@ -4929,6 +5071,7 @@
             if (savedDsn && DESIGN_ORDER.includes(savedDsn)) applyDesignTheme(savedDsn);
         } catch (_) {}
 
+        ensureKakaoInit();
         initAlignMatrix();
         bindEvents();
         initStagePointerInteraction();
