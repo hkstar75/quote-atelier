@@ -1,0 +1,33 @@
+{
+  "version": "2.0",
+  "design": [
+    "./image/design/design1.jpg",
+    "./image/design/design2.jpg",
+    "./image/design/design3.jpg",
+    "./image/design/design4.jpg"
+  ],
+  "city": [
+    "./image/city/city1.jpg",
+    "./image/city/city2.jpg",
+    "./image/city/city3.jpg",
+    "./image/city/city4.jpg"
+  ],
+  "landscape": [
+    "./image/landscape/landscape1.jpeg",
+    "./image/landscape/landscape2.jpeg",
+    "./image/landscape/landscape3.jpeg",
+    "./image/landscape/landscape4.jpeg"
+  ],
+  "tiny_life": [
+    "./image/tiny_life/tiny_life1.jpeg",
+    "./image/tiny_life/tiny_life2.jpeg",
+    "./image/tiny_life/tiny_life3.jpeg",
+    "./image/tiny_life/tiny_life4.jpeg"
+  ],
+  "invitation": [
+    "./image/invitation/invitation1.jpeg",
+    "./image/invitation/invitation2.jpeg",
+    "./image/invitation/invitation3.jpeg",
+    "./image/invitation/invitation4.jpeg"
+  ]
+}
