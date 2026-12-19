@@ -1,9 +1,9 @@
 {
   "meta": {
-    "version": "4.3.0",
+    "version": "4.4.0",
     "language": "en",
     "updatedAt": "2026-12-18",
-    "totalQuotes": 3946,
+    "totalQuotes": 4030,
     "previousQuotes": 393,
     "addedQuotes": 3391,
     "verifiedAuthoredQuotes": 285,
@@ -34,62 +34,62 @@
     {
       "id": "도전",
       "label": "Challenge",
-      "count": 340
+      "count": 347
     },
     {
       "id": "아침",
       "label": "Morning",
-      "count": 336
+      "count": 343
     },
     {
       "id": "사랑",
       "label": "Love",
-      "count": 337
+      "count": 344
     },
     {
       "id": "가족",
       "label": "Family",
-      "count": 334
+      "count": 341
     },
     {
       "id": "관계",
       "label": "Relationships",
-      "count": 332
+      "count": 339
     },
     {
       "id": "저녁",
       "label": "Evening",
-      "count": 330
+      "count": 337
     },
     {
       "id": "휴식",
       "label": "Rest",
-      "count": 330
+      "count": 337
     },
     {
       "id": "dawn_and_comfort",
       "label": "Dawn & Comfort",
-      "count": 320
+      "count": 327
     },
     {
       "id": "위로",
       "label": "Comfort",
-      "count": 329
+      "count": 336
     },
     {
       "id": "시작",
       "label": "New Start",
-      "count": 322
+      "count": 329
     },
     {
       "id": "rainy_and_monday",
       "label": "Rainy Days & Mondays",
-      "count": 319
+      "count": 326
     },
     {
       "id": "rest_and_reflection",
       "label": "Rest & Reflection",
-      "count": 317
+      "count": 324
     }
   ],
   "moods": [
@@ -58332,7 +58332,595 @@
       "quote": "When your head is too loud to untangle,\ndon't fix your whole life—just clear one mug off the desk.\nA tiny piece of order quiets a surprising amount of noise.",
       "author": "",
       "source": "curated_v4_3"
+    },
+    {
+      "id": "morn_v44_01",
+      "theme": "아침",
+      "quote": "Tapped snooze.\nBlinked once.\nLate for work.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "morn_v44_02",
+      "theme": "아침",
+      "quote": "Every morning\nmy blanket refuses to let go.\nI guess somebody really loves me.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "morn_v44_03",
+      "theme": "아침",
+      "quote": "Woke up,\nwashed my face, stepped outside.\nHalf the battle is already won.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "morn_v44_04",
+      "theme": "아침",
+      "quote": "One cup of coffee later,\nmy human license\nhas been renewed.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "morn_v44_05",
+      "theme": "아침",
+      "quote": "Whatever didn't get done yesterday\nwas yesterday's me.\nToday's me is completely innocent.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "morn_v44_06",
+      "theme": "아침",
+      "quote": "Stop sighing at the mirror.\nYou look way better\nthan you think today.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "morn_v44_07",
+      "theme": "아침",
+      "quote": "One decent night of sleep,\nand yesterday's giant worry\nshrunk to half its size.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_01",
+      "theme": "도전",
+      "quote": "While you're debating\nwhether to start,\nsomeone else already failed once and started over.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_02",
+      "theme": "도전",
+      "quote": "Spent all week listing\nten reasons it won't work—\nmissed the one reason it would.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_03",
+      "theme": "도전",
+      "quote": "You don't wait for courage to begin.\nYou begin,\nand courage catches up.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_04",
+      "theme": "도전",
+      "quote": "Go ahead and stumble.\nPush off the ground—\nwhat sticks to your palms is experience.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_05",
+      "theme": "도전",
+      "quote": "Kept waiting to be ready\nuntil 'preparing'\nbecame the whole story.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_06",
+      "theme": "도전",
+      "quote": "The road that makes your hands shake slightly\nis usually the right one.\nYour pulse recognizes it first.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "chal_v44_07",
+      "theme": "도전",
+      "quote": "Even one small pebble\ntossed today\nstarts tomorrow's tide.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_01",
+      "theme": "시작",
+      "quote": "Yesterday's ending\nwasn't a failure—\njust today's teaser.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_02",
+      "theme": "시작",
+      "quote": "When you think you're too late,\nthe only truly late move\nis still standing still.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_03",
+      "theme": "시작",
+      "quote": "Like breaking in brand-new shoes—\na little stiff at first,\nstill moving forward.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_04",
+      "theme": "시작",
+      "quote": "Dream big,\nstep light,\nkeep going quietly.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_05",
+      "theme": "시작",
+      "quote": "Start over if you need to.\nLife isn't a one-take shot—\nyou still own the editing room.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_06",
+      "theme": "시작",
+      "quote": "Half the door opens\nthe moment you touch the handle.\nAll that's left is a push.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "start_v44_07",
+      "theme": "시작",
+      "quote": "Scared of a blank page?\nDon't write a chapter—\njust place one dot.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_01",
+      "theme": "사랑",
+      "quote": "Nothing special happened today—\nexcept missing you\nturned it into something special.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_02",
+      "theme": "사랑",
+      "quote": "The harder you hide affection,\nthe faster your eyes\ngive the whole secret away.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_03",
+      "theme": "사랑",
+      "quote": "Hours fly with you,\nyet those exact moments\nstay in memory the longest.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_04",
+      "theme": "사랑",
+      "quote": "If one good bite of food\nimmediately reminds you of someone,\nyou're already in love.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_05",
+      "theme": "사랑",
+      "quote": "No grand fireworks needed.\nJust stay on my side\none ordinary day at a time.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_06",
+      "theme": "사랑",
+      "quote": "One laugh from you\nturns a random Tuesday\ninto an anniversary.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "love_v44_07",
+      "theme": "사랑",
+      "quote": "'Good night' from you—\nthe warmest period\nat the end of my day.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_01",
+      "theme": "가족",
+      "quote": "Mom always swears she's full\nright before filling\nmy bowl first.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_02",
+      "theme": "가족",
+      "quote": "Dad's 'be careful out there'\nis the shortest way he knows\nto say 'I love you.'",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_03",
+      "theme": "가족",
+      "quote": "Why home-cooked meals taste better:\nthe secret ingredient isn't spice,\nit's someone waiting for you.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_04",
+      "theme": "가족",
+      "quote": "Right behind 'alright, hang up now'\nsits a whole suitcase of care\nleft unspoken.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_05",
+      "theme": "가족",
+      "quote": "No matter how small the world makes me feel,\nthe second I walk through home's door,\nI'm whole again.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_06",
+      "theme": "가족",
+      "quote": "I used to dread watching us grow older,\nuntil I realized how lucky we are\nto do it together.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "fam_v44_07",
+      "theme": "가족",
+      "quote": "Leaving the porch light on without a word—\nanother name\nfor home.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_01",
+      "theme": "관계",
+      "quote": "Tried to be endlessly kind\nand became convenient instead.\nEven kindness needs a fence.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_02",
+      "theme": "관계",
+      "quote": "Months without texting,\nyet five minutes in it feels like yesterday.\nOne friend like that is wealth.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_03",
+      "theme": "관계",
+      "quote": "Someone who truly listens\nis ten times rarer\nthan someone who talks well.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_04",
+      "theme": "관계",
+      "quote": "Holding too tight only bruises your hands;\nwhoever belongs beside you\nstays with open palms.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_05",
+      "theme": "관계",
+      "quote": "The closer we are,\nthe less we should ever skip\n'thank you' and 'I'm sorry.'",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_06",
+      "theme": "관계",
+      "quote": "Anyone who makes you tiptoe around your own feelings\nis a stranger,\nno matter how close they sit.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rel_v44_07",
+      "theme": "관계",
+      "quote": "One hour with someone who gets your jokes\nheals more than ten bottles\nof medicine.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_01",
+      "theme": "저녁",
+      "quote": "Funny how an ordinary song\non the commute home\nfeels like a hand on your shoulder.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_02",
+      "theme": "저녁",
+      "quote": "Nothing dramatic happened today.\nTurns out, an uneventful evening\nis the quietest miracle.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_03",
+      "theme": "저녁",
+      "quote": "Sunset isn't a deadline—\nit's the sky giving you permission\nto clock out.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_04",
+      "theme": "저녁",
+      "quote": "Spent all day reading everyone else's face;\nfinally checked in on my own\nafter dark.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_05",
+      "theme": "저녁",
+      "quote": "A hot shower at night\nwashes off far more\nthan just the dust of the day.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_06",
+      "theme": "저녁",
+      "quote": "One thing you nailed today:\nwanting to quit at noon\nand still making it to tonight.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "eve_v44_07",
+      "theme": "저녁",
+      "quote": "Eat a good dinner first.\nThe world's problems can wait\nuntil you aren't hungry.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_01",
+      "theme": "휴식",
+      "quote": "Did absolutely nothing today.\nHonestly,\npeak performance in resting.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_02",
+      "theme": "휴식",
+      "quote": "Stop trying to be productive on your day off.\nPure laziness is sometimes\nthe most honest recovery.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_03",
+      "theme": "휴식",
+      "quote": "We panic when our phone hits 10%,\nyet let our own heart run down to zero\nbefore plugging in.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_04",
+      "theme": "휴식",
+      "quote": "Pausing doesn't mean falling behind.\nOnly the ones who catch their breath\ngo the distance.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_05",
+      "theme": "휴식",
+      "quote": "Sunlit window,\none iced coffee,\nzero plans. Perfection.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_06",
+      "theme": "휴식",
+      "quote": "When your thoughts knot up,\nstop pulling the string—\ntake a nap instead.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rest_v44_07",
+      "theme": "휴식",
+      "quote": "The people who know how to rest\nend up living the best.\nToday's pause funds tomorrow.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_01",
+      "theme": "위로",
+      "quote": "It's okay to sway right now—\nthat's just how roots dig\na little deeper.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_02",
+      "theme": "위로",
+      "quote": "So what if you bloom later than them?\nNot every flower\nshares the same spring.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_03",
+      "theme": "위로",
+      "quote": "You're doing fine.\nFeeling 'not enough' only proves\nhow deeply you care.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_04",
+      "theme": "위로",
+      "quote": "Go ahead and cry.\nEven the heart needs\na good rinse now and then.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_05",
+      "theme": "위로",
+      "quote": "So today flopped a little.\nZoom out—it's barely a ten-second blooper\nin a feature-length life.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_06",
+      "theme": "위로",
+      "quote": "Even if nobody clapped,\nyour quiet exhaustion knows\nhow hard you tried.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "comf_v44_07",
+      "theme": "위로",
+      "quote": "Ease your grip a little.\nYou only float on water—\nand in life—once you stop panicking.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_01",
+      "theme": "dawn_and_comfort",
+      "quote": "At 2 AM, old conversations\nreplay with subtitles.\nIt's okay to turn the screen off.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_02",
+      "theme": "dawn_and_comfort",
+      "quote": "When sleep won't come,\nquit rehearsing tomorrow—\njust notice how warm the blanket is.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_03",
+      "theme": "dawn_and_comfort",
+      "quote": "The quiet nights you carried alone\nwhen nobody was watching\nare what built your strength.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_04",
+      "theme": "dawn_and_comfort",
+      "quote": "Rule of 3 AM:\ndo not hit send.\n9 AM you will thank you.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_05",
+      "theme": "dawn_and_comfort",
+      "quote": "Right when it's too dark\nto see the road ahead,\nthe stars show up sharpest.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_06",
+      "theme": "dawn_and_comfort",
+      "quote": "Just for tonight,\nbe the kindest judge\nin your own courtroom.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "dawn_v44_07",
+      "theme": "dawn_and_comfort",
+      "quote": "Long as the night feels,\nsunrise has never once\nmissed a shift.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_01",
+      "theme": "rainy_and_monday",
+      "quote": "Monday morning physics:\nwhy are my footsteps this heavy\nwhile my wallet is this light?",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_02",
+      "theme": "rainy_and_monday",
+      "quote": "Rainy day perk:\nif your mood feels a little damp,\nyou can blame it all on the weather.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_03",
+      "theme": "rainy_and_monday",
+      "quote": "Weekends run at 2x speed;\nMonday runs at 0.5x.\nClearly time doesn't work a 9-to-5.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_04",
+      "theme": "rainy_and_monday",
+      "quote": "The louder the rain taps outside,\nthe quieter the static inside\nmy head becomes.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_05",
+      "theme": "rainy_and_monday",
+      "quote": "Even if half your shoulder gets wet\nunder a shared umbrella,\nthe rain feels half as cold.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_06",
+      "theme": "rainy_and_monday",
+      "quote": "To myself, for surviving Monday:\nI hereby award full dinner veto power\nand a gold medal.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "rain_v44_07",
+      "theme": "rainy_and_monday",
+      "quote": "Once the rain clears,\neven the ordinary pavement shines\na shade brighter.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_01",
+      "theme": "rest_and_reflection",
+      "quote": "Happiness hides when you hunt for it far away—\nlook closer,\nit's already sitting beside you.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_02",
+      "theme": "rest_and_reflection",
+      "quote": "Clench both fists trying to keep everything,\nand your hands have no room left\nto receive.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_03",
+      "theme": "rest_and_reflection",
+      "quote": "Years later, it's never the grand trophies you replay—\nit's the ordinary afternoon\nyou couldn't stop laughing.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_04",
+      "theme": "rest_and_reflection",
+      "quote": "Speed doesn't make a journey right.\nFace the true direction,\nand even slow steps arrive.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_05",
+      "theme": "rest_and_reflection",
+      "quote": "A good day rarely drops from the sky—\nit starts the second you notice\none small quiet joy.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_06",
+      "theme": "rest_and_reflection",
+      "quote": "Live for the applause\nand you might win the crowd,\nbut lose your own rhythm.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "refl_v44_07",
+      "theme": "rest_and_reflection",
+      "quote": "Sometimes the wisest answer\nis deciding nothing at all\nand just looking up at the sky.",
+      "author": "",
+      "source": "curated_v4_4_sns_poem"
     }
   ],
-  "version": "4.3.0"
+  "version": "4.4.0"
 }
