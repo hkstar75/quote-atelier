@@ -4,22 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Quote Atelier — 감성 글귀 카드 스튜디오</title>
-    <!-- 통일 검증 폰트 13종 + 헤더 로고 세리프 (Bible & Quote Maker 100% 공통) -->
+    <!-- 정예 통합 서체: 한글 8종 + 영문 8종 + Retro OS 모노 (Bible & Quote Atelier 100% 공통) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Hi+Melody&family=IBM+Plex+Sans+KR:wght@400;600;700&family=Jua&family=Nanum+Brush+Script&family=Nanum+Myeongjo:wght@400;700&family=Nanum+Pen+Script&family=Noto+Serif+KR:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Poor+Story&family=Sunflower:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;600&family=Gaegu:wght@400;700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Jua&family=Lora:ital,wght@0,400;0,600;1,400&family=Nanum+Pen+Script&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;600;700&family=Poor+Story&family=Space+Grotesk:wght@400;600;700&family=Sunflower:wght@300;500;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" integrity="sha384-v6JKY3z4FUkWq21oZDHZe74YvuPk/WUrVLrDHTBojHXClOSa3iXy7sCXPY1jkFbj" crossorigin="anonymous"></script>
     <style>
         /* =========================================================
-           1. DESIGN SYSTEM — 4 GENUINELY DISTINCT ARCHITECTURAL THEMES
-              atelier | magazine | studio | aura
-              (All 4 independently support Light & Dark modes!)
+           1. DESIGN SYSTEM — 5 GENUINELY DISTINCT ARCHITECTURAL THEMES
+              atelier | magazine | studio | fintech | retro
+              (Transforms header, stage, floating buttons, bottom dock,
+               inspector chrome, borders, radius, and typography!)
         ========================================================= */
         :root {
             --bg-page: #f3f4f8;
-            --bg-surface: rgba(255, 255, 255, 0.88);
+            --bg-surface: rgba(255, 255, 255, 0.90);
             --bg-surface-solid: #ffffff;
             --bg-subtle: #eef1f7;
             --bg-stage: radial-gradient(circle at 25% 18%, #e4e9f4 0%, #d4dce9 60%, #c8d2e2 100%);
@@ -43,97 +44,122 @@
             --palette-gap-bg: rgba(15, 23, 42, 0.12);
             --scrollbar-thumb: rgba(100, 116, 139, 0.35);
             --scrollbar-track: transparent;
+            /* Theme-aware stage floating controls */
+            --stage-btn-bg: rgba(15, 23, 42, 0.64);
+            --stage-btn-primary-bg: rgba(15, 23, 42, 0.76);
+            --stage-btn-fg: rgba(255, 255, 255, 0.95);
+            --stage-btn-border: rgba(255, 255, 255, 0.18);
+            --stage-btn-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+            --dock-bg: rgba(17, 23, 39, 0.84);
+            --dock-fg: rgba(241, 245, 249, 0.95);
+            --dock-border: rgba(255, 255, 255, 0.14);
+            --dock-btn-bg: rgba(255, 255, 255, 0.08);
+            --dock-btn-hover: rgba(255, 255, 255, 0.18);
         }
 
-        /* Theme 2: Editorial Magazine (Kinfolk / Print Masthead — sharp ink borders, serif UI, archival paper) */
+        /* ---------------------------------------------------------
+           THEME 2: EDITORIAL (Modern Print Magazine — Clean Modern Sans UI,
+           NO dated serif tabs, warm ivory cotton paper, crisp ink rules)
+        --------------------------------------------------------- */
         html[data-design="magazine"] {
-            --bg-page: #f6f1e7;
-            --bg-surface: #fbf8f1;
-            --bg-surface-solid: #fbf8f1;
-            --bg-subtle: #ede6d8;
-            --bg-stage: linear-gradient(180deg, #efe8da 0%, #e5dccb 100%);
-            --text-primary: #1c1917;
-            --text-secondary: #575049;
-            --text-muted: #857b70;
-            --border-color: rgba(28, 25, 23, 0.22);
-            --border-strong: rgba(28, 25, 23, 0.55);
+            --bg-page: #f5f0e6;
+            --bg-surface: #fbf8f2;
+            --bg-surface-solid: #fbf8f2;
+            --bg-subtle: #ede6d9;
+            --bg-stage: linear-gradient(180deg, #efe8db 0%, #e5dccb 100%);
+            --text-primary: #1a1715;
+            --text-secondary: #5a524a;
+            --text-muted: #8a8075;
+            --border-color: rgba(26, 23, 21, 0.20);
+            --border-strong: rgba(26, 23, 21, 0.52);
             --accent: #9a3412;
             --accent-hover: #7c2d12;
-            --accent-soft: rgba(154, 52, 18, 0.12);
-            --radius-card: 3px;
-            --radius-panel: 3px;
+            --accent-soft: rgba(154, 52, 18, 0.11);
+            --radius-card: 2px;
+            --radius-panel: 2px;
             --radius-pill: 2px;
-            --shadow-soft: 0 2px 0 rgba(28, 25, 23, 0.10);
-            --palette-gap-bg: rgba(28, 25, 23, 0.18);
+            --shadow-soft: 0 2px 0 rgba(26, 23, 21, 0.09);
+            --palette-gap-bg: rgba(26, 23, 21, 0.18);
+            /* Warm ivory ink-ruled floating controls */
+            --stage-btn-bg: rgba(251, 248, 242, 0.92);
+            --stage-btn-primary-bg: #1a1715;
+            --stage-btn-fg: #1a1715;
+            --stage-btn-border: rgba(26, 23, 21, 0.34);
+            --stage-btn-shadow: 0 3px 10px rgba(26, 23, 21, 0.12);
+            --dock-bg: rgba(251, 248, 242, 0.96);
+            --dock-fg: #1a1715;
+            --dock-border: rgba(26, 23, 21, 0.38);
+            --dock-btn-bg: rgba(26, 23, 21, 0.05);
+            --dock-btn-hover: rgba(154, 52, 18, 0.12);
         }
+        html[data-design="magazine"] .stage-mini-btn.primary-arrow { color: #fbf8f2; border-color: #1a1715; }
         html[data-design="magazine"] .top-header {
-            background: #fbf8f1;
-            color: #1c1917;
-            border-bottom: 1.5px solid #1c1917;
+            background: #fbf8f2;
+            color: #1a1715;
+            border-bottom: 1.5px solid #1a1715;
         }
-        html[data-design="magazine"] .header-banner-img {
-            opacity: 0.20;
-            filter: saturate(1.35) sepia(0.28) contrast(1.08);
-        }
-        html[data-design="magazine"] .header-scrim {
-            background: linear-gradient(90deg, rgba(251, 248, 241, 0.88) 0%, rgba(251, 248, 241, 0.55) 52%, rgba(251, 248, 241, 0.86) 100%);
-        }
-        html[data-design="magazine"] .brand-name { color: #1c1917; letter-spacing: 0.04em; }
-        html[data-design="magazine"] .brand-tagline { color: #575049; }
-        html[data-design="magazine"] .brand-crest {
-            background: #1c1917;
-            color: #fbf8f1;
-            border-color: #1c1917;
-            border-radius: 3px;
-        }
-        html[data-design="magazine"] .design-switcher {
-            background: rgba(28, 25, 23, 0.06);
-            border: 1px solid rgba(28, 25, 23, 0.25);
-        }
-        html[data-design="magazine"] .design-chip { color: #575049; }
-        html[data-design="magazine"] .design-chip:hover { color: #1c1917; background: rgba(28, 25, 23, 0.08); }
-        html[data-design="magazine"] .design-chip.active { background: #1c1917; color: #fbf8f1; }
-        html[data-design="magazine"] .hdr-btn {
-            background: transparent;
-            border: 1px solid rgba(28, 25, 23, 0.30);
-            color: #1c1917;
-        }
-        html[data-design="magazine"] .hdr-btn:hover { background: rgba(28, 25, 23, 0.08); }
-        html[data-design="magazine"] .sec-title,
-        html[data-design="magazine"] .tab-btn {
-            font-family: 'Gowun Batang', 'Noto Serif KR', serif;
-            letter-spacing: 0.01em;
-        }
-        html[data-design="magazine"] .card-section {
-            border-width: 1px;
-            border-color: rgba(28, 25, 23, 0.22);
-            box-shadow: none;
-        }
+        html[data-design="magazine"] .header-banner-img { opacity: 0.08; filter: grayscale(1) contrast(1.2); }
+        html[data-design="magazine"] .header-scrim { background: rgba(251, 248, 242, 0.92); }
+        html[data-design="magazine"] .brand-name { color: #1a1715; letter-spacing: 0.04em; }
+        html[data-design="magazine"] .brand-tagline { color: #5a524a; }
+        html[data-design="magazine"] .brand-crest { background: #1a1715; color: #fbf8f2; border-color: #1a1715; border-radius: 2px; }
+        html[data-design="magazine"] .design-switcher { background: rgba(26, 23, 21, 0.05); border: 1px solid rgba(26, 23, 21, 0.28); }
+        html[data-design="magazine"] .design-chip { color: #5a524a; }
+        html[data-design="magazine"] .design-chip:hover { color: #1a1715; background: rgba(26, 23, 21, 0.08); }
+        html[data-design="magazine"] .design-chip.active { background: #1a1715; color: #fbf8f2; }
+        html[data-design="magazine"] .hdr-btn { background: transparent; border: 1px solid rgba(26, 23, 21, 0.30); color: #1a1715; }
+        html[data-design="magazine"] .hdr-btn:hover { background: rgba(26, 23, 21, 0.08); }
+        /* Clean modern editorial sans-serif UI (zero dated serif tabs/bottom buttons!) */
+        html[data-design="magazine"] .sec-title { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 700; }
+        html[data-design="magazine"] .tab-btn,
+        html[data-design="magazine"] .pq-btn { font-family: 'SUIT Variable', 'Inter', sans-serif; font-weight: 600; letter-spacing: 0.01em; }
+        html[data-design="magazine"] .card-section { border: 1px solid rgba(26, 23, 21, 0.22); box-shadow: none; }
+        html[data-design="magazine"] .seg-pill { background: #fbf8f2; border: 1px solid rgba(26, 23, 21, 0.32); box-shadow: none; }
 
-        /* Theme 3: Studio Left Pro (Structural Layout Flip — Left Inspector + Drafting Dot-Grid Stage + Monochrome Ink) */
+        /* ---------------------------------------------------------
+           THEME 3: PHOTO PRO (Darkroom / VSCO / Lightroom Studio —
+           LEFT Inspector + Dark Neutral Photo Canvas + Tactile Dark Chrome)
+        --------------------------------------------------------- */
         html[data-design="studio"] {
-            --bg-page: #eceef2;
-            --bg-surface: #ffffff;
-            --bg-surface-solid: #ffffff;
-            --bg-subtle: #f3f4f6;
-            --bg-stage: radial-gradient(rgba(15, 23, 42, 0.13) 1px, transparent 1px), #e9ecf1;
-            --text-primary: #111318;
-            --text-secondary: #525866;
-            --text-muted: #868e9c;
-            --border-color: rgba(17, 19, 24, 0.11);
-            --border-strong: rgba(17, 19, 24, 0.24);
-            --accent: #18181b;
-            --accent-hover: #27272a;
-            --accent-soft: rgba(24, 24, 27, 0.10);
-            --radius-card: 8px;
-            --radius-panel: 6px;
-            --radius-pill: 5px;
-            --shadow-soft: 0 4px 16px rgba(17, 19, 24, 0.07);
-            --palette-gap-bg: rgba(17, 19, 24, 0.14);
+            --bg-page: #181a1f;
+            --bg-surface: #20232a;
+            --bg-surface-solid: #20232a;
+            --bg-subtle: #2a2e38;
+            --bg-stage: radial-gradient(circle at 50% 45%, #1c1f26 0%, #111318 100%);
+            --text-primary: #f1f3f7;
+            --text-secondary: #9ba3b4;
+            --text-muted: #6c7486;
+            --border-color: rgba(255, 255, 255, 0.09);
+            --border-strong: rgba(255, 255, 255, 0.22);
+            --accent: #f59e0b;
+            --accent-hover: #d97706;
+            --accent-soft: rgba(245, 158, 11, 0.16);
+            --accent-text: #111318;
+            --radius-card: 6px;
+            --radius-panel: 5px;
+            --radius-pill: 4px;
+            --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.32);
+            --palette-gap-bg: rgba(255, 255, 255, 0.14);
+            --stage-btn-bg: rgba(28, 31, 38, 0.86);
+            --stage-btn-primary-bg: rgba(38, 42, 52, 0.94);
+            --stage-btn-fg: #f3f4f6;
+            --stage-btn-border: rgba(255, 255, 255, 0.14);
+            --stage-btn-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+            --dock-bg: rgba(24, 27, 34, 0.92);
+            --dock-fg: #e5e7eb;
+            --dock-border: rgba(255, 255, 255, 0.12);
+            --dock-btn-bg: rgba(255, 255, 255, 0.06);
+            --dock-btn-hover: rgba(245, 158, 11, 0.22);
         }
-        html[data-design="studio"] .preview-pane {
-            background-size: 20px 20px, 100% 100%;
+        html[data-design="studio"] .top-header {
+            background: #14161b;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.09);
         }
+        html[data-design="studio"] .header-banner-img { opacity: 0.28; filter: grayscale(0.45) brightness(0.75); }
+        html[data-design="studio"] .header-scrim { background: linear-gradient(90deg, rgba(16,18,23,0.88), rgba(16,18,23,0.58), rgba(16,18,23,0.88)); }
+        html[data-design="studio"] .seg-pill { background: rgba(30, 34, 43, 0.92); border-color: rgba(255,255,255,0.12); }
+        html[data-design="studio"] .seg-btn { color: #cbd5e1; }
+        html[data-design="studio"] .seg-btn.active { background: #f59e0b; color: #111318; }
         @media (min-width: 861px) {
             html[data-design="studio"] .workspace {
                 grid-template-columns: 405px minmax(0, 1fr);
@@ -145,58 +171,133 @@
             }
         }
 
-        /* Theme 4: Aura Mesh Glass (Luminous Neo-Korean Pastel Aurora Backdrop + Floating Frosted Inspector) */
-        html[data-design="aura"] {
-            --bg-page: #f4f1fb;
-            --bg-surface: rgba(255, 255, 255, 0.72);
-            --bg-surface-solid: rgba(255, 255, 255, 0.86);
-            --bg-subtle: rgba(124, 58, 237, 0.07);
-            --bg-stage:
-                radial-gradient(circle at 18% 20%, rgba(251, 191, 211, 0.62) 0%, transparent 48%),
-                radial-gradient(circle at 84% 16%, rgba(186, 230, 253, 0.68) 0%, transparent 46%),
-                radial-gradient(circle at 65% 84%, rgba(221, 214, 254, 0.72) 0%, transparent 52%),
-                linear-gradient(135deg, #fdf2f8 0%, #eff6ff 52%, #f5f3ff 100%);
-            --text-primary: #221c35;
-            --text-secondary: #5d5378;
-            --text-muted: #8c82a8;
-            --border-color: rgba(124, 58, 237, 0.15);
-            --border-strong: rgba(124, 58, 237, 0.30);
-            --accent: #7c3aed;
-            --accent-hover: #6d28d9;
-            --accent-soft: rgba(124, 58, 237, 0.13);
-            --radius-card: 12px;
-            --radius-panel: 10px;
-            --radius-pill: 8px;
-            --shadow-soft: 0 12px 32px rgba(109, 40, 217, 0.10);
-            --glass-blur: blur(22px);
-            --palette-gap-bg: rgba(124, 58, 237, 0.16);
+        /* ---------------------------------------------------------
+           THEME 4: TOSS CLEAN (Modern Korean Fintech / Mobile-First App UI —
+           Pure Crisp White Header & Elevated White Floating Controls,
+           Airy 14px Soft Cards, Electric Toss Blue #3182f6)
+        --------------------------------------------------------- */
+        html[data-design="fintech"] {
+            --bg-page: #f2f4f6;
+            --bg-surface: #ffffff;
+            --bg-surface-solid: #ffffff;
+            --bg-subtle: #f2f4f6;
+            --bg-stage: #f2f4f6;
+            --text-primary: #191f28;
+            --text-secondary: #4e5968;
+            --text-muted: #8b95a1;
+            --border-color: rgba(25, 31, 40, 0.07);
+            --border-strong: rgba(25, 31, 40, 0.14);
+            --accent: #3182f6;
+            --accent-hover: #1b64da;
+            --accent-soft: rgba(49, 130, 246, 0.12);
+            --accent-text: #ffffff;
+            --radius-card: 16px;
+            --radius-panel: 14px;
+            --radius-pill: 10px;
+            --shadow-soft: 0 2px 12px rgba(25, 31, 40, 0.05);
+            --palette-gap-bg: rgba(25, 31, 40, 0.09);
+            /* Elevated pure-white tactile floating buttons & dock */
+            --stage-btn-bg: #ffffff;
+            --stage-btn-primary-bg: #ffffff;
+            --stage-btn-fg: #333d4b;
+            --stage-btn-border: rgba(25, 31, 40, 0.08);
+            --stage-btn-shadow: 0 4px 16px rgba(25, 31, 40, 0.10), 0 1px 3px rgba(25, 31, 40, 0.06);
+            --dock-bg: #ffffff;
+            --dock-fg: #333d4b;
+            --dock-border: rgba(25, 31, 40, 0.08);
+            --dock-btn-bg: #f2f4f6;
+            --dock-btn-hover: #e5e8eb;
         }
-        @media (min-width: 861px) {
-            html[data-design="aura"] .workspace {
-                background: var(--bg-stage);
-                padding: 12px 12px 12px 0;
-                gap: 0;
-            }
-            html[data-design="aura"] .preview-pane {
-                background: transparent;
-            }
-            html[data-design="aura"] .settings-pane {
-                border: 1px solid rgba(255, 255, 255, 0.72);
-                border-radius: 14px;
-                background: rgba(255, 255, 255, 0.74);
-                backdrop-filter: blur(22px);
-                box-shadow: 0 16px 44px rgba(109, 40, 217, 0.11);
-                overflow: hidden;
-            }
-            html[data-design="aura"] .inspector-footer {
-                background: rgba(255, 255, 255, 0.76);
-            }
+        html[data-design="fintech"] .top-header {
+            background: #ffffff;
+            color: #191f28;
+            border-bottom: 1px solid rgba(25, 31, 40, 0.07);
         }
+        html[data-design="fintech"] .header-banner-img,
+        html[data-design="fintech"] .header-scrim { display: none; }
+        html[data-design="fintech"] .brand-name { font-family: 'SUIT Variable', 'Plus Jakarta Sans', sans-serif; font-weight: 800; letter-spacing: -0.02em; color: #191f28; }
+        html[data-design="fintech"] .brand-tagline { color: #6b7684; font-weight: 500; }
+        html[data-design="fintech"] .brand-crest { background: #3182f6; color: #ffffff; border: none; border-radius: 10px; }
+        html[data-design="fintech"] .design-switcher { background: #f2f4f6; border: none; border-radius: 10px; }
+        html[data-design="fintech"] .design-chip { color: #4e5968; font-weight: 600; }
+        html[data-design="fintech"] .design-chip.active { background: #ffffff; color: #191f28; box-shadow: 0 2px 6px rgba(25, 31, 40, 0.08); }
+        html[data-design="fintech"] .hdr-btn { background: #f2f4f6; border: none; color: #333d4b; font-weight: 600; }
+        html[data-design="fintech"] .hdr-btn:hover { background: #e5e8eb; }
+        html[data-design="fintech"] .card-section { border: none; background: #ffffff; box-shadow: 0 2px 12px rgba(25, 31, 40, 0.05); }
+        html[data-design="fintech"] .settings-pane { background: #f9fafb; border-left: 1px solid rgba(25, 31, 40, 0.06); }
+        html[data-design="fintech"] .opt-btn { background: #f2f4f6; border-color: transparent; font-weight: 600; }
+        html[data-design="fintech"] .opt-btn.active { background: #3182f6; color: #ffffff; }
+        html[data-design="fintech"] .stage-mini-btn { border-radius: 12px; }
+        html[data-design="fintech"] .preview-bottom-tools { box-shadow: 0 8px 28px rgba(25, 31, 40, 0.11); border-radius: 14px; }
 
-        /* Explicit Dark Mode Override — works cleanly on ALL 4 architectural themes! */
+        /* ---------------------------------------------------------
+           THEME 5: RETRO OS (Light = Classic Mac System 7 White OS Chrome /
+           Dark = Authentic Green-Phosphor CRT Retro Computer Terminal!)
+        --------------------------------------------------------- */
+        html[data-design="retro"] {
+            --bg-page: #ececec;
+            --bg-surface: #ffffff;
+            --bg-surface-solid: #ffffff;
+            --bg-subtle: #f4f4f4;
+            --bg-stage: radial-gradient(#111111 0.85px, transparent 0.85px), #e8e8e8;
+            --text-primary: #111111;
+            --text-secondary: #333333;
+            --text-muted: #666666;
+            --border-color: #111111;
+            --border-strong: #111111;
+            --accent: #111111;
+            --accent-hover: #333333;
+            --accent-soft: rgba(17, 17, 17, 0.10);
+            --accent-text: #ffffff;
+            --radius-card: 0px;
+            --radius-panel: 0px;
+            --radius-pill: 0px;
+            --shadow-soft: 3px 3px 0 #111111;
+            --palette-gap-bg: #111111;
+            --stage-btn-bg: #ffffff;
+            --stage-btn-primary-bg: #ffffff;
+            --stage-btn-fg: #111111;
+            --stage-btn-border: #111111;
+            --stage-btn-shadow: 2px 2px 0 #111111;
+            --dock-bg: #ffffff;
+            --dock-fg: #111111;
+            --dock-border: #111111;
+            --dock-btn-bg: #f4f4f4;
+            --dock-btn-hover: #111111;
+        }
+        html[data-design="retro"] body { font-family: 'JetBrains Mono', 'SUIT Variable', monospace; }
+        html[data-design="retro"] .preview-pane { background-size: 8px 8px, 100% 100%; }
+        html[data-design="retro"] .top-header {
+            background: #ffffff;
+            color: #111111;
+            border-bottom: 2px solid #111111;
+        }
+        html[data-design="retro"] .header-banner-img,
+        html[data-design="retro"] .header-scrim { display: none; }
+        html[data-design="retro"] .brand-name { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: #111111; letter-spacing: 0.04em; text-transform: uppercase; font-size: 14.5px; }
+        html[data-design="retro"] .brand-tagline { color: #444444; font-size: 11px; }
+        html[data-design="retro"] .brand-crest { background: #111111; color: #ffffff; border: 2px solid #111111; border-radius: 0; }
+        html[data-design="retro"] .design-switcher { background: #ffffff; border: 2px solid #111111; border-radius: 0; box-shadow: 2px 2px 0 #111111; }
+        html[data-design="retro"] .design-chip { color: #111111; border-radius: 0; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+        html[data-design="retro"] .design-chip.active { background: #111111; color: #ffffff; }
+        html[data-design="retro"] .hdr-btn { background: #ffffff; border: 2px solid #111111; border-radius: 0; color: #111111; box-shadow: 2px 2px 0 #111111; }
+        html[data-design="retro"] .card-section { border: 2px solid #111111; border-radius: 0; box-shadow: 3px 3px 0 #111111; }
+        html[data-design="retro"] .settings-pane { border-left: 2px solid #111111; }
+        html[data-design="retro"] .opt-btn,
+        html[data-design="retro"] .ctrl-select,
+        html[data-design="retro"] .ctrl-input,
+        html[data-design="retro"] .foot-btn { border: 1.5px solid #111111; border-radius: 0; }
+        html[data-design="retro"] .stage-mini-btn { border-width: 2px; border-radius: 0; }
+        html[data-design="retro"] .preview-bottom-tools { border: 2px solid #111111; border-radius: 0; box-shadow: 3px 3px 0 #111111; }
+        html[data-design="retro"] .pq-btn { border-radius: 0; border: 1px solid #111111; }
+        html[data-design="retro"] .pq-btn:hover { background: #111111; color: #ffffff; }
+        html[data-design="retro"] .seg-pill { background: #ffffff; border: 2px solid #111111; border-radius: 0; box-shadow: 2px 2px 0 #111111; }
+        html[data-design="retro"] .seg-btn { border-radius: 0; }
+
+        /* Explicit Dark Mode Override — works cleanly across ALL 5 architectural themes! */
         html[data-theme="dark"] {
             --bg-page: #10131b;
-            --bg-surface: rgba(22, 27, 39, 0.90);
+            --bg-surface: rgba(22, 27, 39, 0.92);
             --bg-surface-solid: #171d2a;
             --bg-subtle: #21293b;
             --bg-stage: radial-gradient(circle at 40% 20%, #20283c 0%, #131824 70%, #0d1018 100%);
@@ -208,6 +309,15 @@
             --accent-soft: rgba(116, 143, 252, 0.18);
             --palette-gap-bg: rgba(255, 255, 255, 0.14);
             --scrollbar-thumb: rgba(148, 163, 184, 0.35);
+            --stage-btn-bg: rgba(15, 23, 42, 0.78);
+            --stage-btn-primary-bg: rgba(30, 41, 59, 0.90);
+            --stage-btn-fg: #f8fafc;
+            --stage-btn-border: rgba(255, 255, 255, 0.16);
+            --dock-bg: rgba(15, 23, 42, 0.88);
+            --dock-fg: #f1f5f9;
+            --dock-border: rgba(255, 255, 255, 0.14);
+            --dock-btn-bg: rgba(255, 255, 255, 0.08);
+            --dock-btn-hover: rgba(255, 255, 255, 0.18);
         }
         html[data-theme="dark"][data-design="magazine"] {
             --bg-page: #161310;
@@ -217,19 +327,22 @@
             --bg-stage: linear-gradient(180deg, #1a1612 0%, #120f0c 100%);
             --text-primary: #f5efe6;
             --text-secondary: #b5a99a;
-            --border-color: rgba(245, 239, 230, 0.18);
-            --border-strong: rgba(245, 239, 230, 0.42);
+            --border-color: rgba(245, 239, 230, 0.20);
+            --border-strong: rgba(245, 239, 230, 0.45);
             --accent: #ea580c;
             --accent-hover: #c2410c;
+            --stage-btn-bg: rgba(29, 25, 21, 0.92);
+            --stage-btn-primary-bg: #f5efe6;
+            --stage-btn-fg: #f5efe6;
+            --stage-btn-border: rgba(245, 239, 230, 0.28);
+            --dock-bg: rgba(29, 25, 21, 0.95);
+            --dock-fg: #f5efe6;
+            --dock-border: rgba(245, 239, 230, 0.28);
+            --dock-btn-bg: rgba(245, 239, 230, 0.07);
         }
-        html[data-theme="dark"][data-design="magazine"] .top-header {
-            background: #1b1713;
-            color: #f5efe6;
-            border-bottom: 1.5px solid rgba(245, 239, 230, 0.28);
-        }
-        html[data-theme="dark"][data-design="magazine"] .header-scrim {
-            background: linear-gradient(90deg, rgba(27, 23, 19, 0.88) 0%, rgba(27, 23, 19, 0.62) 52%, rgba(27, 23, 19, 0.88) 100%);
-        }
+        html[data-theme="dark"][data-design="magazine"] .stage-mini-btn.primary-arrow { color: #1a1715; }
+        html[data-theme="dark"][data-design="magazine"] .top-header { background: #1b1713; color: #f5efe6; border-bottom: 1.5px solid rgba(245, 239, 230, 0.28); }
+        html[data-theme="dark"][data-design="magazine"] .header-scrim { background: rgba(27, 23, 19, 0.92); }
         html[data-theme="dark"][data-design="magazine"] .brand-name { color: #f5efe6; }
         html[data-theme="dark"][data-design="magazine"] .brand-tagline { color: #b5a99a; }
         html[data-theme="dark"][data-design="magazine"] .brand-crest { background: #f5efe6; color: #1b1713; border-color: #f5efe6; }
@@ -237,32 +350,84 @@
         html[data-theme="dark"][data-design="magazine"] .design-chip { color: #c7bdb0; }
         html[data-theme="dark"][data-design="magazine"] .design-chip.active { background: #f5efe6; color: #1b1713; }
         html[data-theme="dark"][data-design="magazine"] .hdr-btn { border-color: rgba(245,239,230,0.28); color: #f5efe6; }
-        html[data-theme="dark"][data-design="studio"] {
-            --bg-stage: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px), #0f1116;
-            --accent: #f4f4f5;
-            --accent-hover: #e4e4e7;
-            --accent-text: #111318;
+        html[data-theme="dark"][data-design="magazine"] .seg-pill { background: #1d1915; border-color: rgba(245, 239, 230, 0.28); }
+
+        html[data-theme="dark"][data-design="fintech"] {
+            --bg-page: #101012;
+            --bg-surface: #17171c;
+            --bg-surface-solid: #17171c;
+            --bg-subtle: #202027;
+            --bg-stage: #101012;
+            --text-primary: #f2f4f6;
+            --text-secondary: #9e9ea7;
+            --accent: #3182f6;
+            --stage-btn-bg: #202027;
+            --stage-btn-primary-bg: #272730;
+            --stage-btn-fg: #f2f4f6;
+            --stage-btn-border: rgba(255,255,255,0.08);
+            --dock-bg: #1c1c22;
+            --dock-fg: #f2f4f6;
+            --dock-border: rgba(255,255,255,0.08);
+            --dock-btn-bg: #272730;
+            --dock-btn-hover: #32323d;
         }
-        html[data-theme="dark"][data-design="aura"] {
-            --bg-stage:
-                radial-gradient(circle at 20% 22%, rgba(219, 39, 119, 0.26) 0%, transparent 50%),
-                radial-gradient(circle at 82% 18%, rgba(56, 189, 248, 0.22) 0%, transparent 48%),
-                radial-gradient(circle at 60% 82%, rgba(124, 58, 237, 0.28) 0%, transparent 54%),
-                linear-gradient(135deg, #131020 0%, #0f1628 52%, #181129 100%);
-            --accent: #a78bfa;
-            --accent-hover: #8b5cf6;
-            --accent-text: #140f24;
+        html[data-theme="dark"][data-design="fintech"] .top-header { background: #17171c; color: #f2f4f6; border-bottom-color: rgba(255,255,255,0.08); }
+        html[data-theme="dark"][data-design="fintech"] .brand-name { color: #f2f4f6; }
+        html[data-theme="dark"][data-design="fintech"] .design-switcher,
+        html[data-theme="dark"][data-design="fintech"] .hdr-btn { background: #24242c; color: #e5e8eb; }
+        html[data-theme="dark"][data-design="fintech"] .design-chip.active { background: #3182f6; color: #ffffff; }
+        html[data-theme="dark"][data-design="fintech"] .card-section { background: #1c1c22; }
+        html[data-theme="dark"][data-design="fintech"] .settings-pane { background: #141418; }
+        html[data-theme="dark"][data-design="fintech"] .opt-btn { background: #24242c; color: #e5e8eb; }
+
+        /* Retro OS DARK MODE = Authentic Green-Phosphor CRT Retro Terminal! */
+        html[data-theme="dark"][data-design="retro"] {
+            --bg-page: #040a06;
+            --bg-surface: #07120a;
+            --bg-surface-solid: #07120a;
+            --bg-subtle: #0c1f11;
+            --bg-stage: repeating-linear-gradient(0deg, rgba(51, 255, 102, 0.045) 0px, rgba(51, 255, 102, 0.045) 1px, transparent 1px, transparent 3px), #040906;
+            --text-primary: #39ff6e;
+            --text-secondary: #22c55e;
+            --text-muted: #15803d;
+            --border-color: #22c55e;
+            --border-strong: #39ff6e;
+            --accent: #39ff6e;
+            --accent-hover: #22c55e;
+            --accent-soft: rgba(57, 255, 110, 0.16);
+            --accent-text: #040a06;
+            --shadow-soft: 0 0 12px rgba(57, 255, 110, 0.16);
+            --palette-gap-bg: #22c55e;
+            --stage-btn-bg: #07120a;
+            --stage-btn-primary-bg: #0b2011;
+            --stage-btn-fg: #39ff6e;
+            --stage-btn-border: #22c55e;
+            --stage-btn-shadow: 0 0 10px rgba(57, 255, 110, 0.22);
+            --dock-bg: #07120a;
+            --dock-fg: #39ff6e;
+            --dock-border: #22c55e;
+            --dock-btn-bg: #0c1f11;
+            --dock-btn-hover: #39ff6e;
         }
-        @media (min-width: 861px) {
-            html[data-theme="dark"][data-design="aura"] .settings-pane {
-                border-color: rgba(167, 139, 250, 0.22);
-                background: rgba(20, 18, 34, 0.78);
-                box-shadow: 0 18px 48px rgba(0, 0, 0, 0.48);
-            }
-            html[data-theme="dark"][data-design="aura"] .inspector-footer {
-                background: rgba(20, 18, 34, 0.84);
-            }
-        }
+        html[data-theme="dark"][data-design="retro"] .top-header { background: #061009; color: #39ff6e; border-bottom: 1.5px solid #22c55e; }
+        html[data-theme="dark"][data-design="retro"] .brand-name { color: #39ff6e; text-shadow: 0 0 8px rgba(57, 255, 110, 0.45); }
+        html[data-theme="dark"][data-design="retro"] .brand-tagline { color: #22c55e; }
+        html[data-theme="dark"][data-design="retro"] .brand-crest { background: #0b2011; color: #39ff6e; border-color: #39ff6e; }
+        html[data-theme="dark"][data-design="retro"] .design-switcher,
+        html[data-theme="dark"][data-design="retro"] .hdr-btn,
+        html[data-theme="dark"][data-design="retro"] .seg-pill { background: #07120a; border-color: #22c55e; color: #39ff6e; box-shadow: 0 0 8px rgba(57,255,110,0.16); }
+        html[data-theme="dark"][data-design="retro"] .design-chip { color: #22c55e; }
+        html[data-theme="dark"][data-design="retro"] .design-chip.active { background: #39ff6e; color: #040a06; font-weight: 700; }
+        html[data-theme="dark"][data-design="retro"] .card-section { border-color: #22c55e; box-shadow: 0 0 12px rgba(57, 255, 110, 0.10); }
+        html[data-theme="dark"][data-design="retro"] .settings-pane { border-left-color: #22c55e; }
+        html[data-theme="dark"][data-design="retro"] .opt-btn,
+        html[data-theme="dark"][data-design="retro"] .ctrl-select,
+        html[data-theme="dark"][data-design="retro"] .ctrl-input,
+        html[data-theme="dark"][data-design="retro"] .foot-btn { border-color: #22c55e; color: #39ff6e; background: #07120a; }
+        html[data-theme="dark"][data-design="retro"] .opt-btn.active,
+        html[data-theme="dark"][data-design="retro"] .pq-btn:hover { background: #39ff6e; color: #040a06; }
+        html[data-theme="dark"][data-design="retro"] .preview-bottom-tools { border-color: #22c55e; box-shadow: 0 0 14px rgba(57, 255, 110, 0.20); }
+        html[data-theme="dark"][data-design="retro"] .pq-btn { border-color: rgba(57, 255, 110, 0.45); color: #39ff6e; }
 
         /* Standard CSS Scrollbar (Modern Web Guidance) */
         * {
@@ -294,7 +459,7 @@
         }
 
         /* =========================================================
-           2. FIXED SINGLE-ROW VIBRANT HEADER BANNER
+           2. FIXED SINGLE-ROW DARK BOKEH HEADER BANNER
         ========================================================= */
         .app-shell {
             display: flex;
@@ -316,8 +481,8 @@
             gap: 10px;
             padding: 0 16px;
             overflow: hidden;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-            background: #101935;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+            background: #070b14;
             color: #ffffff;
             z-index: 40;
             user-select: none;
@@ -329,16 +494,16 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            object-position: center 51%;
-            opacity: 0.90;
-            filter: saturate(1.28) contrast(1.06) brightness(0.95);
+            object-position: center 74%;
+            opacity: 0.94;
+            filter: saturate(1.18) contrast(1.12) brightness(0.84);
             pointer-events: none;
         }
 
         .header-scrim {
             position: absolute;
             inset: 0;
-            background: linear-gradient(90deg, rgba(10, 17, 40, 0.56) 0%, rgba(16, 22, 48, 0.18) 46%, rgba(10, 17, 40, 0.52) 100%);
+            background: linear-gradient(90deg, rgba(6, 10, 20, 0.56) 0%, rgba(8, 12, 24, 0.26) 48%, rgba(6, 10, 20, 0.56) 100%);
             pointer-events: none;
         }
 
@@ -597,7 +762,8 @@
             align-items: center;
             gap: 10px;
             pointer-events: none;
-            will-change: transform;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
         }
 
         .target-quote-ko, #target-quote-ko, .target-quote-en, #target-quote-en {
@@ -608,17 +774,20 @@
             font-size: 22px;
             line-height: 1.68;
             letter-spacing: -0.01em;
-            font-family: 'Gowun Batang', serif;
+            font-family: 'SUIT Variable', 'SUIT', sans-serif;
             color: #ffffff;
             text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
         }
 
         .target-quote-en, #target-quote-en {
-            font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-            font-size: 16px;
-            line-height: 1.56;
-            letter-spacing: 0.01em;
-            opacity: 0.94;
+            font-family: 'Inter', sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.54;
+            letter-spacing: 0.005em;
+            opacity: 1;
         }
 
         .bilingual-divider {
@@ -634,13 +803,13 @@
             font-size: 13px;
             font-weight: 500;
             letter-spacing: 0.04em;
-            opacity: 0.88;
+            opacity: 0.90;
             margin-top: 4px;
-            font-family: 'Gowun Batang', serif;
+            font-family: 'SUIT Variable', 'Inter', sans-serif;
             text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
         }
 
-        /* Bottom-Center Bespoke Quote Atelier Watermark (well below text safe zone) */
+        /* Bespoke Quote Atelier Watermark — adjustable size & position, refined 5px color shadow on bright cards */
         .card-watermark, #card-watermark {
             position: absolute;
             left: 50%;
@@ -650,30 +819,38 @@
             display: inline-flex;
             align-items: center;
             gap: 5px;
-            opacity: 0.72;
+            opacity: 0.78;
             pointer-events: none;
             white-space: nowrap;
             color: #ffffff;
-            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+            text-shadow: 0 1px 5px rgba(15, 23, 42, 0.48);
         }
         .card-watermark.dark-ink, #card-watermark.dark-ink {
             color: #1f2937;
-            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.55);
+            opacity: 0.88;
+            text-shadow: 0 1px 5px rgba(82, 72, 62, 0.24), 0 0 4px rgba(255, 255, 255, 0.65);
         }
+        .card-watermark.pos-bottom-left { left: 14px; right: auto; transform: none; }
+        .card-watermark.pos-bottom-center { left: 50%; right: auto; transform: translateX(-50%); }
+        .card-watermark.pos-bottom-right { left: auto; right: 14px; transform: none; }
         .card-watermark .wm-icon, #card-watermark .wm-icon {
             width: 14px;
             height: 14px;
             flex-shrink: 0;
+            filter: drop-shadow(0 1px 4px rgba(15, 23, 42, 0.35));
+        }
+        .card-watermark.dark-ink .wm-icon, #card-watermark.dark-ink .wm-icon {
+            filter: drop-shadow(0 1px 5px rgba(82, 72, 62, 0.28));
         }
         .card-watermark .wm-text, #card-watermark .wm-text {
-            font-family: 'Cormorant Garamond', 'Gowun Batang', serif;
+            font-family: 'Lora', 'Playfair Display', 'Gowun Batang', serif;
             font-size: 10px;
             font-weight: 600;
             letter-spacing: 0.14em;
             text-transform: uppercase;
         }
 
-        /* Traditional Red/Vermilion Seal — pinned lower-right so it NEVER collides with bottom text */
+        /* Traditional Red/Vermilion Seal — customizable size & 4-corner placement */
         .card-seal, #card-seal {
             position: absolute;
             right: 14px;
@@ -685,8 +862,8 @@
             border: 1.5px solid rgba(214, 62, 54, 0.88);
             border-radius: 4px;
             background: rgba(214, 62, 54, 0.14);
-            color: #f05a52;
-            font-family: 'Gowun Batang', 'Song Myung', serif;
+            color: #e04a42;
+            font-family: 'Gowun Batang', serif;
             font-size: 9.5px;
             font-weight: 700;
             letter-spacing: 0.04em;
@@ -695,19 +872,24 @@
             justify-content: center;
             pointer-events: none;
             line-height: 1;
+            box-shadow: 0 1px 5px rgba(180, 48, 42, 0.22);
         }
+        .card-seal.pos-bottom-right { right: 14px; bottom: 10px; left: auto; top: auto; }
+        .card-seal.pos-bottom-left  { left: 14px; bottom: 10px; right: auto; top: auto; }
+        .card-seal.pos-top-right    { right: 14px; top: 12px; left: auto; bottom: auto; }
+        .card-seal.pos-top-left     { left: 14px; top: 12px; right: auto; bottom: auto; }
         .card-seal.hidden, #card-seal.hidden, .card-watermark.hidden, #card-watermark.hidden { display: none !important; }
 
-        /* Bible-style Vertical Side Controls (Top: Prev/Next Image, Below: Prev/Next Theme, Gap: Tools) */
+        /* Top-Anchored Vertical Side Controls — Left/Right arrows & A-/A+ share EXACT horizontal height! */
         .stage-side-stack {
             position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
+            top: 76px;
+            transform: none;
             z-index: 22;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 5px;
+            gap: 6px;
         }
         .stage-side-stack.left { left: 12px; }
         .stage-side-stack.right { right: 12px; }
@@ -716,34 +898,57 @@
             position: relative;
             width: 36px;
             height: 36px;
-            border-radius: 7px;
-            border: 1px solid var(--border-color);
-            background: rgba(15, 23, 42, 0.62);
-            color: rgba(255, 255, 255, 0.94);
+            border-radius: var(--radius-pill);
+            border: 1px solid var(--stage-btn-border);
+            background: var(--stage-btn-bg);
+            color: var(--stage-btn-fg);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+            box-shadow: var(--stage-btn-shadow);
             font-size: 12px;
             font-weight: 700;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: background 0.15s, border-color 0.15s, transform 0.12s;
+            transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.12s;
         }
         .stage-mini-btn.primary-arrow {
-            width: 38px;
-            height: 38px;
-            background: rgba(15, 23, 42, 0.72);
-            border-color: rgba(255, 255, 255, 0.24);
+            width: 36px;
+            height: 36px;
+            background: var(--stage-btn-primary-bg);
+            border-color: var(--stage-btn-border);
         }
         .stage-mini-btn.group-gap { margin-top: 10px; }
         .stage-mini-btn:hover {
             background: var(--accent);
-            color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.35);
+            color: var(--accent-text);
+            border-color: var(--accent);
         }
         .stage-mini-btn:active { transform: scale(0.93); }
+
+        /* Prominent full-width My Photo button */
+        .upload-photo-bar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            width: 100%;
+            padding: 9px 12px;
+            border-radius: var(--radius-pill);
+            border: 1.5px dashed var(--border-strong);
+            background: var(--bg-subtle);
+            color: var(--text-primary);
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.15s, border-color 0.15s, color 0.15s;
+        }
+        .upload-photo-bar:hover {
+            border-color: var(--accent);
+            background: var(--accent-soft);
+            color: var(--accent);
+        }
 
         /* Sleek Inward-Facing Floating Hover Tooltip (NEVER clips outside viewport) */
         .stage-hover-tip {
@@ -805,7 +1010,7 @@
             line-height: 1.2;
         }
 
-        /* Spacious Bottom 6-Option Quick Bar (Wide horizontal utilization like Bible) */
+        /* Spacious Theme-Aware Bottom 6-Option Quick Bar */
         .preview-bottom-tools {
             position: absolute;
             bottom: 12px;
@@ -817,14 +1022,14 @@
             justify-content: space-between;
             gap: 6px;
             padding: 5px 6px;
-            border-radius: 8px;
+            border-radius: var(--radius-panel);
             width: calc(100% - 28px);
             max-width: 610px;
-            background: rgba(15, 23, 42, 0.78);
-            border: 1px solid rgba(255, 255, 255, 0.18);
+            background: var(--dock-bg);
+            border: 1px solid var(--dock-border);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
             overflow-x: auto;
             scrollbar-width: none;
         }
@@ -833,13 +1038,13 @@
         .pq-btn {
             flex: 1 1 0;
             height: 33px;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            background: rgba(255, 255, 255, 0.06);
-            color: rgba(248, 250, 252, 0.92);
+            border: 1px solid transparent;
+            background: var(--dock-btn-bg);
+            color: var(--dock-fg);
             font-size: 12px;
             font-weight: 600;
             padding: 0 10px;
-            border-radius: 6px;
+            border-radius: var(--radius-pill);
             cursor: pointer;
             white-space: nowrap;
             display: inline-flex;
@@ -847,8 +1052,8 @@
             justify-content: center;
             transition: background 0.15s, color 0.15s, border-color 0.15s;
         }
-        .pq-btn:hover { color: #ffffff; background: rgba(255, 255, 255, 0.18); border-color: rgba(255, 255, 255, 0.28); }
-        .pq-btn.active { background: var(--accent); color: var(--accent-text); border-color: rgba(255, 255, 255, 0.28); }
+        .pq-btn:hover { background: var(--dock-btn-hover); border-color: var(--dock-border); }
+        .pq-btn.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
 
         /* Focused Live-Adjustment Floating Popover */
         .preview-quick-popover {
@@ -1401,9 +1606,9 @@
 
         .toast {
             position: fixed;
-            top: 62px;
+            bottom: 76px;
             left: 50%;
-            transform: translateX(-50%) translateY(-10px);
+            transform: translateX(-50%) translateY(8px);
             z-index: 120;
             padding: 8px 14px;
             border-radius: 7px;
@@ -1451,10 +1656,11 @@
                 z-index: 5;
             }
 
+            .stage-side-stack { top: 52px; gap: 5px; }
             .stage-side-stack.left { left: 6px; }
             .stage-side-stack.right { right: 6px; }
             .stage-mini-btn { width: 32px; height: 32px; font-size: 11px; border-radius: 6px; }
-            .stage-mini-btn.primary-arrow { width: 34px; height: 34px; }
+            .stage-mini-btn.primary-arrow { width: 32px; height: 32px; }
             .stage-mini-btn.group-gap { margin-top: 7px; }
 
             .preview-bottom-tools {
@@ -1546,7 +1752,7 @@
 
         <div class="header-brand">
             <span class="brand-crest" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M20.2 3.8c-4.5.3-9.2 3-12 6.8-1.8 2.4-2.8 5.2-3.2 8.4l5.2-1.4c3.3-1 6-3.1 7.9-6.2 1.4-2.2 2.1-4.8 2.1-7.6Z"/>
                     <path d="M5 19l8-8"/>
                 </svg>
@@ -1561,8 +1767,9 @@
             <div class="design-switcher" role="group" aria-label="UI Design Theme">
                 <button type="button" class="design-chip active" data-design-btn="atelier" id="dsn-btn-atelier">Atelier</button>
                 <button type="button" class="design-chip" data-design-btn="magazine" id="dsn-btn-magazine">Editorial</button>
-                <button type="button" class="design-chip" data-design-btn="studio" id="dsn-btn-studio">Left Pro</button>
-                <button type="button" class="design-chip" data-design-btn="aura" id="dsn-btn-aura">Aura</button>
+                <button type="button" class="design-chip" data-design-btn="studio" id="dsn-btn-studio">Photo Pro</button>
+                <button type="button" class="design-chip" data-design-btn="fintech" id="dsn-btn-fintech">Toss</button>
+                <button type="button" class="design-chip" data-design-btn="retro" id="dsn-btn-retro">Retro OS</button>
             </div>
             <button type="button" class="hdr-btn hdr-design-cycle-mobile" id="mobile-design-cycle-btn" aria-label="Switch UI Theme">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -1599,7 +1806,7 @@
                 </div>
             </div>
 
-            <!-- Left Vertical Stack (Top: Prev Image in Theme, Below: Prev Theme, Gap: A-, Document Align) -->
+            <!-- Left Vertical Stack (Row1: Prev BG, Row2: Prev Theme, Row3: A-, Row4: Align, Row5: Random Quote) -->
             <div class="stage-side-stack left">
                 <button type="button" class="stage-mini-btn primary-arrow" id="stage-prev-bg" data-tip="prevBg" data-tip-side="left" aria-label="Previous Background">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
@@ -1609,7 +1816,6 @@
                 </button>
                 <button type="button" class="stage-mini-btn group-gap" id="stage-font-dec" data-tip="fontDec" data-tip-side="left" aria-label="Decrease Font Size">A-</button>
                 <button type="button" class="stage-mini-btn group-gap" id="stage-align-pop" data-tip="align" data-tip-side="left" aria-label="Text Alignment">
-                    <!-- Modern Document-Editor Alignment SVG -->
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round">
                         <line x1="4" y1="6" x2="20" y2="6"/>
                         <line x1="7" y1="10.5" x2="17" y2="10.5"/>
@@ -1617,9 +1823,15 @@
                         <line x1="8" y1="19.5" x2="16" y2="19.5"/>
                     </svg>
                 </button>
+                <button type="button" class="stage-mini-btn" id="stage-rand-quote" data-tip="randQuote" data-tip-side="left" aria-label="Random Quote">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/>
+                        <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/>
+                    </svg>
+                </button>
             </div>
 
-            <!-- Right Vertical Stack (Top: Next Image in Theme, Below: Next Theme, Gap: A+, Gap: Random, Preview, Download) -->
+            <!-- Right Vertical Stack (Row1: Next BG, Row2: Next Theme, Row3: A+, Row4: Random BG, Row5: Preview, Row6: Save, Row7: Kakao) -->
             <div class="stage-side-stack right">
                 <button type="button" class="stage-mini-btn primary-arrow" id="stage-next-bg" data-tip="nextBg" data-tip-side="right" aria-label="Next Background">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
@@ -1628,13 +1840,11 @@
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>
                 </button>
                 <button type="button" class="stage-mini-btn group-gap" id="stage-font-inc" data-tip="fontInc" data-tip-side="right" aria-label="Increase Font Size">A+</button>
-                <button type="button" class="stage-mini-btn group-gap" id="stage-random-btn" data-tip="random" data-tip-side="right" aria-label="Random Combination">
+                <button type="button" class="stage-mini-btn group-gap" id="stage-rand-bg" data-tip="randBg" data-tip-side="right" aria-label="Random Background">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="16 3 21 3 21 8"/>
-                        <line x1="4" y1="20" x2="21" y2="3"/>
-                        <polyline points="21 16 21 21 16 21"/>
-                        <line x1="15" y1="15" x2="21" y2="21"/>
-                        <line x1="4" y1="4" x2="9" y2="9"/>
+                        <rect x="3" y="3" width="18" height="18" rx="2.5" ry="2.5"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <polyline points="21 15 16 10 5 21"/>
                     </svg>
                 </button>
                 <button type="button" class="stage-mini-btn" id="stage-fullscreen" data-tip="preview" data-tip-side="right" aria-label="Fullscreen Preview">
@@ -1772,16 +1982,21 @@
                     <div class="card-section">
                         <div class="sec-header">
                             <span class="sec-title" id="lbl-bg-theme">배경 테마</span>
-                            <label class="opt-btn" style="padding:4px 9px; font-size:11px; cursor:pointer;">
-                                <span id="lbl-upload-photo">+ 내 사진</span>
-                                <input type="file" id="custom-bg-upload" accept="image/*" style="display:none;">
-                            </label>
                         </div>
+                        <label class="upload-photo-bar" for="custom-bg-upload" id="upload-photo-bar">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+                                <circle cx="8.5" cy="8.5" r="1.5"/>
+                                <polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                            <span id="lbl-upload-photo">내 사진 배경 이용하기</span>
+                            <input type="file" id="custom-bg-upload" accept="image/*" style="display:none;">
+                        </label>
                         <div class="chip-grid-3" id="bg-category-grid">
-                            <button type="button" class="opt-btn active" data-cat="design" id="cat-btn-design">디자인</button>
+                            <button type="button" class="opt-btn active" data-cat="design" id="cat-btn-design">그림자</button>
                             <button type="button" class="opt-btn" data-cat="city" id="cat-btn-city">도시</button>
                             <button type="button" class="opt-btn" data-cat="landscape" id="cat-btn-landscape">풍경</button>
-                            <button type="button" class="opt-btn" data-cat="tiny_life" id="cat-btn-tiny_life">작은일상</button>
+                            <button type="button" class="opt-btn" data-cat="tiny_life" id="cat-btn-tiny_life">생명 · 식물</button>
                             <button type="button" class="opt-btn" data-cat="invitation" id="cat-btn-invitation">초대장</button>
                             <button type="button" class="opt-btn" data-cat="color_palette" id="cat-btn-color_palette">팔레트</button>
                         </div>
@@ -1805,7 +2020,7 @@
                     <div class="mobile-fx-launcher" id="mobile-fx-launcher">
                         <button type="button" class="fx-launch-tile" data-pq-launch="font">
                             <strong id="mfx-font-t">글꼴 선택</strong>
-                            <span id="mfx-font-s">18종 감성 서체</span>
+                            <span id="mfx-font-s">한글 8종 · 영문 8종</span>
                         </button>
                         <button type="button" class="fx-launch-tile" data-pq-launch="size">
                             <strong id="mfx-size-t">크기 · 줄간격</strong>
@@ -1829,7 +2044,7 @@
                         </button>
                         <button type="button" class="fx-launch-tile" data-pq-launch="brand" style="grid-column: span 2;">
                             <strong id="mfx-brand-t">워터마크 · 도장</strong>
-                            <span id="mfx-brand-s">하단 로고 및 낙관 도장 설정</span>
+                            <span id="mfx-brand-s">로고 · 낙관 크기 및 위치 조절</span>
                         </button>
                     </div>
 
@@ -1837,7 +2052,14 @@
                     <div class="desktop-fx-sections" style="display:flex; flex-direction:column; gap:12px;">
                         <div class="card-section">
                             <div class="sec-header"><span class="sec-title" id="lbl-font-section">글꼴 · 크기</span></div>
-                            <select class="ctrl-select" id="font-preset"></select>
+                            <div id="font-ko-wrap" style="display:flex; flex-direction:column; gap:4px;">
+                                <span id="lbl-font-ko-sub" style="font-size:11px; color:var(--text-muted); font-weight:600; display:none;">한글 글꼴</span>
+                                <select class="ctrl-select" id="font-preset"></select>
+                            </div>
+                            <div id="font-en-wrap" style="display:none; flex-direction:column; gap:4px;">
+                                <span id="lbl-font-en-sub" style="font-size:11px; color:var(--text-muted); font-weight:600;">영어 글꼴</span>
+                                <select class="ctrl-select" id="font-en-preset"></select>
+                            </div>
                             <div class="slider-row">
                                 <div class="slider-head">
                                     <span id="lbl-font-size">글자 크기</span>
@@ -1947,11 +2169,36 @@
                                 <span id="lbl-wm-toggle">하단 워터마크 표시</span>
                                 <button type="button" class="switch-btn on" id="toggle-wm-btn" aria-pressed="true"></button>
                             </div>
-                            <div class="toggle-row">
-                                <span id="lbl-seal-toggle">우측 하단 낙관 도장</span>
+                            <div class="slider-row" id="wm-extra-controls">
+                                <div class="slider-head">
+                                    <span id="lbl-wm-size">워터마크 크기</span>
+                                    <span class="slider-val" id="wm-size-val">10px</span>
+                                </div>
+                                <input type="range" class="styled-range" id="wm-size-slider" min="8" max="18" value="10">
+                                <div class="chip-grid-3" style="margin-top:4px;">
+                                    <button type="button" class="opt-btn" data-wmpos="bottom-left" id="wmpos-bottom-left">좌하단</button>
+                                    <button type="button" class="opt-btn active" data-wmpos="bottom-center" id="wmpos-bottom-center">중앙</button>
+                                    <button type="button" class="opt-btn" data-wmpos="bottom-right" id="wmpos-bottom-right">우하단</button>
+                                </div>
+                            </div>
+                            <div class="toggle-row" style="margin-top:6px;">
+                                <span id="lbl-seal-toggle">낙관 도장 표시</span>
                                 <button type="button" class="switch-btn" id="toggle-seal-btn" aria-pressed="false"></button>
                             </div>
                             <input type="text" class="ctrl-input" id="input-seal-text" maxlength="6" value="여운" placeholder="도장 글자 (2~4자)">
+                            <div class="slider-row" id="seal-extra-controls">
+                                <div class="slider-head">
+                                    <span id="lbl-seal-size">낙관 크기</span>
+                                    <span class="slider-val" id="seal-size-val">24px</span>
+                                </div>
+                                <input type="range" class="styled-range" id="seal-size-slider" min="18" max="42" value="24">
+                                <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:4px; margin-top:4px;">
+                                    <button type="button" class="opt-btn" style="padding:5px 4px; font-size:11px;" data-sealpos="top-left" id="sealpos-top-left">좌상</button>
+                                    <button type="button" class="opt-btn" style="padding:5px 4px; font-size:11px;" data-sealpos="top-right" id="sealpos-top-right">우상</button>
+                                    <button type="button" class="opt-btn" style="padding:5px 4px; font-size:11px;" data-sealpos="bottom-left" id="sealpos-bottom-left">좌하</button>
+                                    <button type="button" class="opt-btn active" style="padding:5px 4px; font-size:11px;" data-sealpos="bottom-right" id="sealpos-bottom-right">우하</button>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -2050,11 +2297,12 @@
             dimSns: '패드 · 1:1',
             dimPc: 'PC 16:9',
             bgTheme: '배경 테마',
-            uploadPhoto: '+ 내 사진',
-            catDesign: '디자인',
+            uploadPhoto: '내 사진 배경 이용하기',
+            uploadPhotoMobile: '내 갤러리 사진 불러오기',
+            catDesign: '그림자',
             catCity: '도시',
             catLandscape: '풍경',
-            catTiny: '작은일상',
+            catTiny: '생명 · 식물',
             catInvitation: '초대장',
             catPalette: '팔레트',
             palSolid: '선명한 단색',
@@ -2065,6 +2313,8 @@
             brightLight: (p) => `${p}% 밝게`,
             brightDark: (p) => `${p}% 어둡게`,
             fontSection: '글꼴 · 크기',
+            fontKoSub: '한글 글꼴',
+            fontEnSub: '영어 글꼴',
             fontSize: '글자 크기',
             lineHeight: '줄 간격',
             letterSpacing: '자간',
@@ -2089,7 +2339,11 @@
             wIntensity: '강도 (선명도)',
             brandSection: '워터마크 · 낙관 도장',
             wmToggle: '하단 워터마크 표시',
-            sealToggle: '우측 하단 낙관 도장',
+            wmSize: '워터마크 크기',
+            wmPosL: '좌하단', wmPosC: '중앙', wmPosR: '우하단',
+            sealToggle: '낙관 도장 표시',
+            sealSize: '낙관 크기',
+            sealPosTL: '좌상', sealPosTR: '우상', sealPosBL: '좌하', sealPosBR: '우하',
             sealPh: '도장 글자 (2~4자)',
             previewBtn: '미리보기',
             saveBtn: '저장하기',
@@ -2108,16 +2362,17 @@
             dbFallbackMsg: '외부 글귀 DB(./quotes/quotes_db.js)를 찾지 못해 기본 12테마 샘플이 표시됩니다. quotes 폴더가 같은 위치에 있는지 확인하거나 [DB 열기]로 quotes_db.json을 선택해 주세요.',
             emptyGalleryHint: (cat) => `이미지 폴더(./image/${cat}/)를 찾을 수 없습니다. quotemaker.html과 같은 폴더에 image 폴더가 있는지 확인해 주세요.`,
             toastDbLoaded: '글귀 DB를 불러왔습니다.',
-            mfxFontT: '글꼴 선택', mfxFontS: '13종 검증 서체',
+            mfxFontT: '글꼴 선택', mfxFontS: '한글 8종 · 영문 8종',
             mfxSizeT: '크기 · 줄간격', mfxSizeS: '글자 크기와 자간 조절',
             mfxAlignT: '글자 정렬', mfxAlignS: '9방향 정밀 배치',
             mfxColorT: '글자 색상', mfxColorS: '화이트 · 블랙 · 스펙트럼',
             mfxShadowT: '쉐도우 · 네온', mfxShadowS: '그림자 & 네온 글로우',
             mfxWeatherT: '감성 효과', mfxWeatherS: '보케 · 눈 · 햇살 · 비',
-            mfxBrandT: '워터마크 · 도장', mfxBrandS: '하단 로고 및 낙관 도장',
+            mfxBrandT: '워터마크 · 도장', mfxBrandS: '로고 · 낙관 크기 및 위치',
             toastSaved: '고화질 PNG 카드를 저장했습니다.',
             toastSaving: '고화질 카드 렌더링 중...',
-            toastRandom: '새 글귀 · 배경 · 감성효과를 조합했습니다.',
+            toastRandQuote: '새 글귀를 골랐습니다.',
+            toastRandBg: '현 테마에서 새 배경을 골랐습니다.',
             toastReset: '배경 및 글자 위치를 초기화했습니다.',
             toastPaletteDrag: '단색 팔레트는 배경 이동이 필요 없어요. 글자 이동 모드를 써보세요.',
             toastFileOriginWarn: '로컬 파일(file://) 보안 제한 안내를 확인해 주세요.',
@@ -2130,7 +2385,7 @@
             toastKakaoSdkMissing: '카카오 SDK를 불러오지 못했습니다. 네트워크를 확인해 주세요.',
             toastKakaoErr: '카카오톡 공유 중 오류가 발생했습니다. 카카오 디벨로퍼스에 도메인이 등록되어 있는지 확인해 주세요.',
             noQuotes: '검색된 글귀가 없습니다.',
-            designLabels: { atelier: 'Atelier', magazine: 'Editorial', studio: 'Left Pro', aura: 'Aura' },
+            designLabels: { atelier: 'Atelier', magazine: 'Editorial', studio: 'Photo Pro', fintech: 'Toss', retro: 'Retro OS' },
             tips: {
                 prevBg: '이전 배경',
                 nextBg: '다음 배경',
@@ -2139,7 +2394,8 @@
                 fontDec: '글자 작게',
                 fontInc: '글자 크게',
                 align: '글자 정렬',
-                random: '랜덤 조합',
+                randQuote: '글귀 랜덤',
+                randBg: '배경 랜덤',
                 preview: '미리보기',
                 download: '이미지 저장',
                 kakao: '카카오톡 공유'
@@ -2190,11 +2446,12 @@
             dimSns: 'Pad · 1:1',
             dimPc: 'PC 16:9',
             bgTheme: 'Background Theme',
-            uploadPhoto: '+ Upload',
-            catDesign: 'Design',
+            uploadPhoto: 'Use My Photo Background',
+            uploadPhotoMobile: 'Pick from Photo Gallery',
+            catDesign: 'Shadow',
             catCity: 'City',
             catLandscape: 'Landscape',
-            catTiny: 'Tiny Life',
+            catTiny: 'Botanical',
             catInvitation: 'Invitation',
             catPalette: 'Palette',
             palSolid: 'Solid Colors',
@@ -2205,6 +2462,8 @@
             brightLight: (p) => `+${p}% Bright`,
             brightDark: (p) => `-${p}% Dark`,
             fontSection: 'Typography & Scale',
+            fontKoSub: 'Korean Font',
+            fontEnSub: 'English Font',
             fontSize: 'Font Size',
             lineHeight: 'Line Height',
             letterSpacing: 'Letter Spacing',
@@ -2229,7 +2488,11 @@
             wIntensity: 'Intensity',
             brandSection: 'Watermark & Stamp Seal',
             wmToggle: 'Show Bottom Watermark',
-            sealToggle: 'Show Corner Stamp Seal',
+            wmSize: 'Watermark Size',
+            wmPosL: 'Left', wmPosC: 'Center', wmPosR: 'Right',
+            sealToggle: 'Show Stamp Seal',
+            sealSize: 'Seal Size',
+            sealPosTL: 'Top-L', sealPosTR: 'Top-R', sealPosBL: 'Bot-L', sealPosBR: 'Bot-R',
             sealPh: 'Seal text (1-4 chars)',
             previewBtn: 'Preview',
             saveBtn: 'Save PNG',
@@ -2248,16 +2511,17 @@
             dbFallbackMsg: 'External quote DB (./quotes/quotes_db.js) was not found, showing built-in 12-theme sample. Keep the quotes/ folder next to quotemaker.html or click [Open DB].',
             emptyGalleryHint: (cat) => `Could not find images in ./image/${cat}/. Make sure the image/ folder sits next to quotemaker.html.`,
             toastDbLoaded: 'Quote database loaded.',
-            mfxFontT: 'Font Family', mfxFontS: '13 verified typefaces',
+            mfxFontT: 'Font Family', mfxFontS: '8 KO · 8 EN curated fonts',
             mfxSizeT: 'Size & Spacing', mfxSizeS: 'Font size, leading & tracking',
             mfxAlignT: 'Alignment', mfxAlignS: '9-point precision grid',
             mfxColorT: 'Text Color', mfxColorS: 'White, Black & Spectrum',
             mfxShadowT: 'Shadow & Neon', mfxShadowS: 'Drop shadow & neon glow',
             mfxWeatherT: 'Atmospheric FX', mfxWeatherS: 'Bokeh, Snow, Sunlight, Rain',
-            mfxBrandT: 'Watermark & Seal', mfxBrandS: 'Footer mark & stamp seal',
+            mfxBrandT: 'Watermark & Seal', mfxBrandS: 'Logo & seal size and position',
             toastSaved: 'High-res PNG card saved.',
             toastSaving: 'Rendering high-res card...',
-            toastRandom: 'Shuffled quote, background & effect.',
+            toastRandQuote: 'Picked a fresh random quote.',
+            toastRandBg: 'Picked a fresh background in theme.',
             toastReset: 'Reset background & text positions.',
             toastPaletteDrag: 'Solid palettes do not pan. Switch to Move Text mode.',
             toastFileOriginWarn: 'Please check the local file:// save guide.',
@@ -2270,7 +2534,7 @@
             toastKakaoSdkMissing: 'Could not load Kakao SDK. Please check your network.',
             toastKakaoErr: 'KakaoTalk share failed. Please verify the web domain is registered in Kakao Developers.',
             noQuotes: 'No matching quotes found.',
-            designLabels: { atelier: 'Atelier', magazine: 'Editorial', studio: 'Left Pro', aura: 'Aura' },
+            designLabels: { atelier: 'Atelier', magazine: 'Editorial', studio: 'Photo Pro', fintech: 'Toss', retro: 'Retro OS' },
             tips: {
                 prevBg: 'Prev Background',
                 nextBg: 'Next Background',
@@ -2279,7 +2543,8 @@
                 fontDec: 'Smaller Text',
                 fontInc: 'Larger Text',
                 align: 'Alignment',
-                random: 'Shuffle Combo',
+                randQuote: 'Random Quote',
+                randBg: 'Random BG',
                 preview: 'Preview',
                 download: 'Save Image',
                 kakao: 'Share to KakaoTalk'
@@ -2314,19 +2579,25 @@
     const RANDOM_WEATHER_POOL = ['bokeh', 'snow', 'snowflake', 'sun'];
 
     const FONT_OPTIONS = [
-        { value: "'SUIT Variable', 'SUIT', sans-serif", ko: '수트체 (깔끔한 기본)', en: 'SUIT (Clean Modern Sans)' },
-        { value: "'Gowun Batang', serif", ko: '고운바탕 (감성 명조)', en: 'Gowun Batang (Lyrical Serif)' },
-        { value: "'Nanum Myeongjo', serif", ko: '나눔명조 (정통 명조)', en: 'Nanum Myeongjo (Traditional Serif)' },
-        { value: "'Noto Serif KR', serif", ko: '본명조 (우아한 세리프)', en: 'Noto Serif KR (Elegant Serif)' },
-        { value: "'Gowun Dodum', sans-serif", ko: '고운돋움 (단정한 돋움)', en: 'Gowun Dodum (Soft Classic Sans)' },
-        { value: "'IBM Plex Sans KR', sans-serif", ko: 'IBM 플렉스 (모던 고딕)', en: 'IBM Plex Sans (Crisp Geometric)' },
-        { value: "'Sunflower', sans-serif", ko: '해바라기 (맑고 단아함)', en: 'Sunflower (Bright Minimal)' },
-        { value: "'Jua', sans-serif", ko: '배민 주아체 (동글동글)', en: 'Jua (Rounded Display)' },
-        { value: "'Gaegu', cursive", ko: '개구쟁이체 (다정한 손글씨)', en: 'Gaegu (Cute Handwritten)' },
-        { value: "'Hi Melody', cursive", ko: '하이멜로디 (따뜻한 손글씨)', en: 'Hi Melody (Warm Hand Lettering)' },
-        { value: "'Nanum Pen Script', cursive", ko: '나눔 손글씨 펜 (감성 펜)', en: 'Nanum Pen Script (Expressive Pen)' },
-        { value: "'Poor Story', cursive", ko: '동화체 · 서툰이야기', en: 'Poor Story (Storybook Hand)' },
-        { value: "'Nanum Brush Script', cursive", ko: '나눔 붓글씨 (감성 캘리)', en: 'Nanum Brush Script (Calligraphy)' }
+        { value: "'SUIT Variable', 'SUIT', sans-serif", ko: '수트체 (깔끔 모던)', en: 'SUIT (Clean Modern Sans)', pairEn: "'Inter', sans-serif" },
+        { value: "'Sunflower', sans-serif", ko: '해바라기 (감성 포인트)', en: 'Sunflower (Bright Minimal)', pairEn: "'Plus Jakarta Sans', sans-serif" },
+        { value: "'Jua', sans-serif", ko: '배민 주아체 (볼드 레트로)', en: 'Jua (Rounded Bold)', pairEn: "'Fredoka', sans-serif" },
+        { value: "'Poor Story', cursive", ko: '동화책 (따뜻한 손글씨)', en: 'Poor Story (Storybook Hand)', pairEn: "'Patrick Hand', cursive" },
+        { value: "'Gaegu', cursive", ko: '개구쟁이체 (다정한 필기)', en: 'Gaegu (Cute Handwritten)', pairEn: "'Patrick Hand', cursive" },
+        { value: "'Nanum Pen Script', cursive", ko: '나눔 손글씨 펜 (감성 펜)', en: 'Nanum Pen Script (Expressive Pen)', pairEn: "'Caveat', cursive" },
+        { value: "'IBM Plex Sans KR', sans-serif", ko: 'IBM 플렉스 (정돈된 고딕)', en: 'IBM Plex Sans (Geometric Sans)', pairEn: "'Space Grotesk', sans-serif" },
+        { value: "'Gowun Batang', serif", ko: '고운바탕 (클래식 명조)', en: 'Gowun Batang (Lyrical Serif)', pairEn: "'Lora', serif" }
+    ];
+
+    const EN_FONT_OPTIONS = [
+        { value: "'Inter', sans-serif", ko: 'Inter (모던 클린 산세리프)', en: 'Inter (Modern Clean Sans)' },
+        { value: "'Plus Jakarta Sans', sans-serif", ko: 'Plus Jakarta Sans (트렌디 SNS)', en: 'Plus Jakarta Sans (Trendy SNS)' },
+        { value: "'Fredoka', sans-serif", ko: 'Fredoka (둥근 볼드)', en: 'Fredoka (Rounded Bold)' },
+        { value: "'Patrick Hand', cursive", ko: 'Patrick Hand (따뜻한 손글씨)', en: 'Patrick Hand (Warm Hand Lettering)' },
+        { value: "'Caveat', cursive", ko: 'Caveat (감성 필기체)', en: 'Caveat (Expressive Script)' },
+        { value: "'Lora', serif", ko: 'Lora (시집 감성 세리프)', en: 'Lora (Poetic Literary Serif)' },
+        { value: "'Playfair Display', serif", ko: 'Playfair Display (에디토리얼 세리프)', en: 'Playfair Display (Editorial Serif)' },
+        { value: "'Space Grotesk', sans-serif", ko: 'Space Grotesk (모던 스튜디오)', en: 'Space Grotesk (Modern Studio)' }
     ];
 
     const KNOWN_CATEGORY_IMAGES = {
@@ -2412,7 +2683,7 @@
         { id: 'bottom-left', sym: '↙' }, { id: 'bottom-center', sym: '↓' }, { id: 'bottom-right', sym: '↘' }
     ];
 
-    const DESIGN_ORDER = ['atelier', 'magazine', 'studio', 'aura'];
+    const DESIGN_ORDER = ['atelier', 'magazine', 'studio', 'fintech', 'retro'];
 
     /* =========================================================
        3. APPLICATION STATE
@@ -2431,8 +2702,9 @@
         bgPosY: 50,
         textOffX: 0,
         textOffY: 0,
-        bgBrightness: 16, // -60 (brighter) .. 0 (original) .. +65 (darker)
-        fontFamily: FONT_OPTIONS[1].value,
+        bgBrightness: 14, // -60 (brighter) .. 0 (original) .. +65 (darker)
+        fontFamily: FONT_OPTIONS[0].value,
+        enFontFamily: EN_FONT_OPTIONS[0].value,
         fontSize: 22,
         lineHeight: 1.68,
         letterSpacing: -0.01,
@@ -2447,8 +2719,12 @@
         shadowStrength: 55,
         textShadowCss: '',
         showWatermark: true,
+        wmSize: 10,              // 8..18 px
+        wmPos: 'bottom-center',  // 'bottom-left' | 'bottom-center' | 'bottom-right'
         showSeal: false,
         sealText: '여운',
+        sealSize: 24,            // 18..42 px
+        sealPos: 'bottom-right', // 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right'
         weather: {
             type: 'none',
             amount: 45,
@@ -2479,8 +2755,19 @@
     const t = (key) => (I18N[state.uiLang] && I18N[state.uiLang][key] !== undefined) ? I18N[state.uiLang][key] : key;
     const isFileProtocol = () => window.location.protocol === 'file:';
 
+    function getLayoutMode() {
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        if (h <= 520 && w > h) return 'mobile-landscape';
+        if (w <= 767) return 'mobile-portrait';
+        if (w <= 1023) return 'tablet';
+        return 'desktop';
+    }
+
     function isRealMobileDevice() {
-        return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '') && (navigator.maxTouchPoints || 0) > 1;
+        const uaMobile = navigator.userAgentData ? navigator.userAgentData.mobile : /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+        const coarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+        return Boolean(uaMobile || (coarsePointer && (navigator.maxTouchPoints || 0) > 0));
     }
 
     let toastTimer = null;
@@ -2683,16 +2970,16 @@
     }
 
     async function loadQuoteDatabases() {
-        let koData = window.QUOTES_DB_KO || null;
-        let enData = window.QUOTES_DB_EN || null;
+        let koData = window.QUOTE_ATELIER_DB_KO || window.QUOTES_DB_KO || null;
+        let enData = window.QUOTE_ATELIER_DB_EN || window.QUOTES_DB_EN || null;
 
         if (!koData) {
             await loadScriptIfMissing('./quotes_db.js');
-            koData = window.QUOTES_DB_KO || null;
+            koData = window.QUOTE_ATELIER_DB_KO || window.QUOTES_DB_KO || null;
         }
         if (!enData) {
             await loadScriptIfMissing('./quotes_db_en.js');
-            enData = window.QUOTES_DB_EN || null;
+            enData = window.QUOTE_ATELIER_DB_EN || window.QUOTES_DB_EN || null;
         }
 
         if (!isFileProtocol()) {
@@ -2717,7 +3004,7 @@
             const text = await f.text();
             let parsed = null;
             try {
-                const cleaned = text.replace(/^\s*window\.QUOTES_DB_(?:KO|EN)\s*=\s*/, '').replace(/;\s*$/, '');
+                const cleaned = text.replace(/^\s*window\.(?:QUOTE_ATELIER_DB|QUOTES_DB)_(?:KO|EN)\s*=\s*/, '').replace(/;\s*$/, '');
                 parsed = JSON.parse(cleaned);
             } catch (_) { continue; }
             const isEn = /_en\./i.test(f.name) || (parsed && parsed.meta && parsed.meta.language === 'en');
@@ -3567,13 +3854,97 @@
         }
     }
 
+    function getCardPadding(dim, isInv) {
+        if (dim === 'mobile') return isInv ? [42, 24, 62, 102] : [42, 32, 62, 32];
+        if (dim === 'sns') return isInv ? [36, 28, 56, 128] : [36, 38, 56, 38];
+        return isInv ? [28, 42, 50, 190] : [28, 54, 50, 54];
+    }
+
+    function applyCardPaddingNow() {
+        const target = document.getElementById('render-target');
+        if (!target) return;
+        const isInv = state.activeCategory === 'invitation' && !state.customBgUrl;
+        const [pt, pr, pb, pl] = getCardPadding(state.dim, isInv);
+        target.style.padding = `${pt}px ${pr}px ${pb}px ${pl}px`;
+        target.classList.toggle('is-invitation', isInv);
+    }
+
+    function syncFontDropdownVisibility() {
+        const koWrap = document.getElementById('font-ko-wrap');
+        const enWrap = document.getElementById('font-en-wrap');
+        const koSub = document.getElementById('lbl-font-ko-sub');
+        const enSub = document.getElementById('lbl-font-en-sub');
+        if (koSub) koSub.textContent = t('fontKoSub');
+        if (enSub) enSub.textContent = t('fontEnSub');
+        if (state.cardLang === 'en') {
+            if (koWrap) koWrap.style.display = 'none';
+            if (enWrap) enWrap.style.display = 'flex';
+            if (enSub) enSub.style.display = 'none';
+        } else if (state.cardLang === 'both') {
+            if (koWrap) koWrap.style.display = 'flex';
+            if (enWrap) enWrap.style.display = 'flex';
+            if (koSub) koSub.style.display = 'block';
+            if (enSub) enSub.style.display = 'block';
+        } else {
+            if (koWrap) koWrap.style.display = 'flex';
+            if (enWrap) enWrap.style.display = 'none';
+            if (koSub) koSub.style.display = 'none';
+        }
+    }
+
+    function applyBrandVisuals() {
+        const wmEl = document.getElementById('card-watermark');
+        const sealEl = document.getElementById('card-seal');
+        const isInv = state.activeCategory === 'invitation' && !state.customBgUrl;
+        const isLightPal = state.activeCategory === 'color_palette' && !state.customBgUrl && PALETTES[state.bgIndex % PALETTES.length]?.light;
+        const useDarkInk = Boolean((isInv || isLightPal) && (state.bgBrightness ?? 0) < 25);
+
+        if (wmEl) {
+            wmEl.classList.toggle('hidden', !state.showWatermark);
+            wmEl.classList.toggle('dark-ink', useDarkInk);
+            wmEl.classList.remove('pos-bottom-left', 'pos-bottom-center', 'pos-bottom-right');
+            wmEl.classList.add(`pos-${state.wmPos || 'bottom-center'}`);
+            const wmSz = Math.max(8, Math.min(18, Number(state.wmSize) || 10));
+            const wmIcon = wmEl.querySelector('.wm-icon');
+            const wmTxt = wmEl.querySelector('.wm-text');
+            if (wmIcon) {
+                const icoPx = Math.round(wmSz * 1.35);
+                wmIcon.style.width = `${icoPx}px`;
+                wmIcon.style.height = `${icoPx}px`;
+            }
+            if (wmTxt) wmTxt.style.fontSize = `${wmSz}px`;
+        }
+        if (sealEl) {
+            sealEl.classList.toggle('hidden', !state.showSeal);
+            sealEl.textContent = state.sealText.trim() || '여운';
+            sealEl.classList.remove('pos-top-left', 'pos-top-right', 'pos-bottom-left', 'pos-bottom-right');
+            sealEl.classList.add(`pos-${state.sealPos || 'bottom-right'}`);
+            const sSz = Math.max(18, Math.min(42, Number(state.sealSize) || 24));
+            sealEl.style.minWidth = `${sSz}px`;
+            sealEl.style.height = `${sSz}px`;
+            sealEl.style.fontSize = `${Math.max(8, Math.round(sSz * 0.40))}px`;
+            sealEl.style.padding = `0 ${Math.max(4, Math.round(sSz * 0.22))}px`;
+        }
+
+        // Sync desktop brand controls
+        const wmVal = document.getElementById('wm-size-val'); if (wmVal) wmVal.textContent = `${state.wmSize}px`;
+        const wmS = document.getElementById('wm-size-slider'); if (wmS) wmS.value = state.wmSize;
+        ['bottom-left', 'bottom-center', 'bottom-right'].forEach((p) => {
+            document.getElementById(`wmpos-${p}`)?.classList.toggle('active', state.wmPos === p);
+        });
+        const sVal = document.getElementById('seal-size-val'); if (sVal) sVal.textContent = `${state.sealSize}px`;
+        const sS = document.getElementById('seal-size-slider'); if (sS) sS.value = state.sealSize;
+        ['top-left', 'top-right', 'bottom-left', 'bottom-right'].forEach((p) => {
+            document.getElementById(`sealpos-${p}`)?.classList.toggle('active', state.sealPos === p);
+        });
+    }
+
     function applyTypographyAndColor() {
         const koEl = document.getElementById('target-quote-ko');
         const enEl = document.getElementById('target-quote-en');
         const auEl = document.getElementById('target-author');
         const target = document.getElementById('render-target');
         const content = document.getElementById('render-content');
-        const wmEl = document.getElementById('card-watermark');
 
         if (state.textColorMode === 'white') {
             state.textColor = '#ffffff';
@@ -3588,7 +3959,6 @@
             const tone = Math.max(15, Math.min(85, state.tonePos));
             const finalRGB = tone <= 50 ? mixRGB(deep, base, (tone - 15) / 35) : mixRGB(base, bright, (tone - 50) / 35);
             state.baseRGB = finalRGB;
-            // In Neon mode, preserve 82% of original chosen color + 18% inner luminous lift (authentic glowing tube!)
             const displayRGB = state.shadowMode === 'neon' ? mixRGB(finalRGB, [255, 255, 255], 0.18) : finalRGB;
             state.textColor = `rgb(${displayRGB[0]},${displayRGB[1]},${displayRGB[2]})`;
             const lightSlider = document.getElementById('text-light-slider');
@@ -3604,7 +3974,7 @@
 
         const isDual = state.cardLang === 'both';
         const koSize = isDual ? Math.max(14, Math.round(state.fontSize * 0.88)) : state.fontSize;
-        const enSize = isDual ? Math.max(12, Math.round(state.fontSize * 0.72)) : Math.max(15, Math.round(state.fontSize * 0.94));
+        const enSize = isDual ? Math.max(13, Math.round(state.fontSize * 0.76)) : Math.max(16, Math.round(state.fontSize * 0.96));
         const auSize = Math.max(11, Math.round(state.fontSize * 0.58));
 
         if (koEl) {
@@ -3616,13 +3986,15 @@
             koEl.style.textShadow = state.textShadowCss;
         }
         if (enEl) {
+            enEl.style.fontFamily = state.enFontFamily;
             enEl.style.fontSize = `${enSize}px`;
-            enEl.style.lineHeight = String(Math.max(1.35, state.lineHeight - 0.10));
+            enEl.style.lineHeight = String(Math.max(1.38, state.lineHeight - 0.10));
+            enEl.style.letterSpacing = `${(state.letterSpacing * 0.5).toFixed(3)}em`;
             enEl.style.color = state.textColor;
             enEl.style.textShadow = state.textShadowCss;
         }
         if (auEl) {
-            auEl.style.fontFamily = state.fontFamily;
+            auEl.style.fontFamily = state.cardLang === 'en' ? state.enFontFamily : state.fontFamily;
             auEl.style.fontSize = `${auSize}px`;
             auEl.style.color = state.textColor;
             auEl.style.textShadow = state.textShadowCss;
@@ -3630,11 +4002,8 @@
         if (target) target.style.color = state.textColor;
         if (content) content.style.transform = `translate(${state.textOffX}px, ${state.textOffY}px)`;
 
-        // Watermark ink contrast
-        if (wmEl) {
-            const isLightPal = state.activeCategory === 'color_palette' && !state.customBgUrl && PALETTES[state.bgIndex % PALETTES.length]?.light;
-            wmEl.classList.toggle('dark-ink', Boolean(isLightPal && (state.bgBrightness ?? 0) < 25));
-        }
+        applyBrandVisuals();
+        syncFontDropdownVisibility();
 
         // Sync desktop shadow UI (3 clean modes: none | shadow | neon)
         ['none', 'shadow', 'neon'].forEach((m) => {
@@ -3662,13 +4031,24 @@
         const lsV = document.getElementById('letterspacing-val'); if (lsV) lsV.textContent = `${state.letterSpacing.toFixed(2)}em`;
         const lsS = document.getElementById('letterspacing-slider'); if (lsS) lsS.value = Math.round(state.letterSpacing * 100);
         const fSel = document.getElementById('font-preset'); if (fSel) fSel.value = state.fontFamily;
+        const fEnSel = document.getElementById('font-en-preset'); if (fEnSel) fEnSel.value = state.enFontFamily;
 
-        ensureQmFontLoaded(state.fontFamily, (state.quoteKo || '') + ' ' + (state.quoteEn || '')).then((loaded) => {
-            if (!loaded || !koEl) return;
-            koEl.style.fontFamily = state.fontFamily;
-            if (auEl) auEl.style.fontFamily = state.fontFamily;
-            void koEl.offsetHeight;
-        });
+        if (state.cardLang !== 'en') {
+            ensureQmFontLoaded(state.fontFamily, state.quoteKo || '오늘도 충분히 잘하고 있어').then((loaded) => {
+                if (!loaded || !koEl) return;
+                koEl.style.fontFamily = state.fontFamily;
+                if (auEl && state.cardLang !== 'en') auEl.style.fontFamily = state.fontFamily;
+                void koEl.offsetHeight;
+            });
+        }
+        if (state.cardLang !== 'ko') {
+            ensureQmFontLoaded(state.enFontFamily, state.quoteEn || 'Even the darkest night will end.').then((loaded) => {
+                if (!loaded || !enEl) return;
+                enEl.style.fontFamily = state.enFontFamily;
+                if (auEl && state.cardLang === 'en') auEl.style.fontFamily = state.enFontFamily;
+                void enEl.offsetHeight;
+            });
+        }
     }
 
     const loadedQmFonts = new Set();
@@ -3677,9 +4057,10 @@
         if (!primary || loadedQmFonts.has(primary) || !document.fonts || typeof document.fonts.load !== 'function') {
             return Promise.resolve(false);
         }
-        const sample = (sampleText || '오늘도 충분히 잘하고 있어 가나다라마바사 123').slice(0, 48);
+        const sample = (sampleText || '오늘도 충분히 잘하고 있어 ABCabc 123').slice(0, 48);
         return Promise.all([
             document.fonts.load(`400 24px "${primary}"`, sample).catch(() => []),
+            document.fonts.load(`600 24px "${primary}"`, sample).catch(() => []),
             document.fonts.load(`700 24px "${primary}"`, sample).catch(() => [])
         ]).then(() => {
             loadedQmFonts.add(primary);
@@ -3691,11 +4072,14 @@
         if (!document.fonts || typeof document.fonts.load !== 'function') return;
         const run = () => {
             FONT_OPTIONS.forEach((f, idx) => {
-                setTimeout(() => ensureQmFontLoaded(f.value, '오늘도 괜찮아 내일의 나에게 사랑 위로 가나다라'), idx * 120);
+                setTimeout(() => ensureQmFontLoaded(f.value, '오늘도 괜찮아 내일의 나에게 사랑 위로 가나다라'), idx * 80);
+            });
+            EN_FONT_OPTIONS.forEach((f, idx) => {
+                setTimeout(() => ensureQmFontLoaded(f.value, 'Even the darkest night will end and the sun will rise.'), idx * 70 + 160);
             });
         };
         if (typeof requestIdleCallback === 'function') requestIdleCallback(run, { timeout: 2500 });
-        else setTimeout(run, 800);
+        else setTimeout(run, 600);
     }
 
     function applyAlignment(resetOffset = false) {
@@ -3765,15 +4149,6 @@
             auEl.style.display = authorStr ? 'block' : 'none';
         }
 
-        // Watermark & Seal
-        const wmEl = document.getElementById('card-watermark');
-        const sealEl = document.getElementById('card-seal');
-        if (wmEl) wmEl.classList.toggle('hidden', !state.showWatermark);
-        if (sealEl) {
-            sealEl.classList.toggle('hidden', !state.showSeal);
-            sealEl.textContent = state.sealText.trim() || '여운';
-        }
-
         applyTypographyAndColor();
         applyAlignment(false);
     }
@@ -3782,6 +4157,8 @@
         const bgEl = document.getElementById('render-bg');
         const dimEl = document.getElementById('render-dim');
         if (!bgEl) return;
+
+        applyCardPaddingNow();
 
         if (state.activeCategory === 'color_palette' && !state.customBgUrl) {
             const pal = PALETTES[state.bgIndex % PALETTES.length] || PALETTES[0];
@@ -3825,19 +4202,17 @@
         if (state.dim === 'mobile') {
             target.style.width = '360px';
             target.style.height = '640px';
-            target.style.padding = '42px 32px 62px';
             if (badge) badge.textContent = '1080 × 1920';
         } else if (state.dim === 'sns') {
             target.style.width = '450px';
             target.style.height = '450px';
-            target.style.padding = '36px 38px 56px';
             if (badge) badge.textContent = '1080 × 1080';
         } else {
             target.style.width = '640px';
             target.style.height = '360px';
-            target.style.padding = '28px 54px 50px';
             if (badge) badge.textContent = '1920 × 1080';
         }
+        applyCardPaddingNow();
 
         ['mobile', 'sns', 'pc'].forEach((d) => {
             document.getElementById(`dim-btn-${d}`)?.classList.toggle('active', state.dim === d);
@@ -4107,10 +4482,37 @@
             }));
         } else if (type === 'font') {
             titleEl.textContent = t('pqFont');
-            const opts = FONT_OPTIONS.map((f) => `<option value="${f.value}" ${f.value === state.fontFamily ? 'selected' : ''}>${state.uiLang === 'en' ? f.en : f.ko}</option>`).join('');
-            bodyEl.innerHTML = `<select class="ctrl-select" id="pq-font-sel">${opts}</select>`;
+            const koOpts = FONT_OPTIONS.map((f) => `<option value="${f.value}" ${f.value === state.fontFamily ? 'selected' : ''}>${state.uiLang === 'en' ? f.en : f.ko}</option>`).join('');
+            const enOpts = EN_FONT_OPTIONS.map((f) => `<option value="${f.value}" ${f.value === state.enFontFamily ? 'selected' : ''}>${state.uiLang === 'en' ? f.en : f.ko}</option>`).join('');
+            if (state.cardLang === 'en') {
+                bodyEl.innerHTML = `<select class="ctrl-select" id="pq-font-en-sel">${enOpts}</select>`;
+            } else if (state.cardLang === 'both') {
+                bodyEl.innerHTML = `
+                    <div style="display:flex; flex-direction:column; gap:8px;">
+                        <div style="display:flex; flex-direction:column; gap:3px;">
+                            <span style="font-size:11px; color:var(--text-muted); font-weight:600;">${t('fontKoSub')}</span>
+                            <select class="ctrl-select" id="pq-font-sel">${koOpts}</select>
+                        </div>
+                        <div style="display:flex; flex-direction:column; gap:3px;">
+                            <span style="font-size:11px; color:var(--text-muted); font-weight:600;">${t('fontEnSub')}</span>
+                            <select class="ctrl-select" id="pq-font-en-sel">${enOpts}</select>
+                        </div>
+                    </div>`;
+            } else {
+                bodyEl.innerHTML = `<select class="ctrl-select" id="pq-font-sel">${koOpts}</select>`;
+            }
             document.getElementById('pq-font-sel')?.addEventListener('change', (e) => {
                 state.fontFamily = e.target.value;
+                const matched = FONT_OPTIONS.find((f) => f.value === state.fontFamily);
+                if (matched && matched.pairEn && EN_FONT_OPTIONS.some((x) => x.value === matched.pairEn)) {
+                    state.enFontFamily = matched.pairEn;
+                    const pqEn = document.getElementById('pq-font-en-sel');
+                    if (pqEn) pqEn.value = state.enFontFamily;
+                }
+                applyTypographyAndColor();
+            });
+            document.getElementById('pq-font-en-sel')?.addEventListener('change', (e) => {
+                state.enFontFamily = e.target.value;
                 applyTypographyAndColor();
             });
         } else if (type === 'size') {
@@ -4296,11 +4698,30 @@
                         <span>${t('wmToggle')}</span>
                         <button type="button" class="switch-btn ${state.showWatermark ? 'on' : ''}" id="pq-wm-sw"></button>
                     </div>
+                    <div class="slider-row">
+                        <div class="slider-head"><span>${t('wmSize')}</span><span class="slider-val" id="pq-wmsz-v">${state.wmSize}px</span></div>
+                        <input type="range" class="styled-range" id="pq-wmsz-s" min="8" max="18" value="${state.wmSize}">
+                        <div class="chip-grid-3" style="margin-top:4px;">
+                            <button type="button" class="opt-btn ${state.wmPos === 'bottom-left' ? 'active' : ''}" data-pq-wmpos="bottom-left">${t('wmPosL')}</button>
+                            <button type="button" class="opt-btn ${state.wmPos === 'bottom-center' ? 'active' : ''}" data-pq-wmpos="bottom-center">${t('wmPosC')}</button>
+                            <button type="button" class="opt-btn ${state.wmPos === 'bottom-right' ? 'active' : ''}" data-pq-wmpos="bottom-right">${t('wmPosR')}</button>
+                        </div>
+                    </div>
                     <div class="toggle-row">
                         <span>${t('sealToggle')}</span>
                         <button type="button" class="switch-btn ${state.showSeal ? 'on' : ''}" id="pq-seal-sw"></button>
                     </div>
                     <input type="text" class="ctrl-input" id="pq-seal-in" maxlength="6" value="${state.sealText}" placeholder="${t('sealPh')}">
+                    <div class="slider-row">
+                        <div class="slider-head"><span>${t('sealSize')}</span><span class="slider-val" id="pq-ssz-v">${state.sealSize}px</span></div>
+                        <input type="range" class="styled-range" id="pq-ssz-s" min="18" max="42" value="${state.sealSize}">
+                        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:4px; margin-top:4px;">
+                            <button type="button" class="opt-btn ${state.sealPos === 'top-left' ? 'active' : ''}" style="padding:5px 4px; font-size:11px;" data-pq-spos="top-left">${t('sealPosTL')}</button>
+                            <button type="button" class="opt-btn ${state.sealPos === 'top-right' ? 'active' : ''}" style="padding:5px 4px; font-size:11px;" data-pq-spos="top-right">${t('sealPosTR')}</button>
+                            <button type="button" class="opt-btn ${state.sealPos === 'bottom-left' ? 'active' : ''}" style="padding:5px 4px; font-size:11px;" data-pq-spos="bottom-left">${t('sealPosBL')}</button>
+                            <button type="button" class="opt-btn ${state.sealPos === 'bottom-right' ? 'active' : ''}" style="padding:5px 4px; font-size:11px;" data-pq-spos="bottom-right">${t('sealPosBR')}</button>
+                        </div>
+                    </div>
                 </div>`;
             document.getElementById('pq-wm-sw')?.addEventListener('click', () => {
                 state.showWatermark = !state.showWatermark;
@@ -4308,6 +4729,16 @@
                 renderCardContent();
                 renderQuickPopoverBody();
             });
+            document.getElementById('pq-wmsz-s')?.addEventListener('input', (e) => {
+                state.wmSize = Number(e.target.value);
+                document.getElementById('pq-wmsz-v').textContent = `${state.wmSize}px`;
+                applyBrandVisuals();
+            });
+            bodyEl.querySelectorAll('[data-pq-wmpos]').forEach((b) => b.addEventListener('click', () => {
+                state.wmPos = b.dataset.pqWmpos;
+                applyBrandVisuals();
+                renderQuickPopoverBody();
+            }));
             document.getElementById('pq-seal-sw')?.addEventListener('click', () => {
                 state.showSeal = !state.showSeal;
                 syncBrandControls();
@@ -4319,6 +4750,16 @@
                 document.getElementById('input-seal-text').value = state.sealText;
                 renderCardContent();
             });
+            document.getElementById('pq-ssz-s')?.addEventListener('input', (e) => {
+                state.sealSize = Number(e.target.value);
+                document.getElementById('pq-ssz-v').textContent = `${state.sealSize}px`;
+                applyBrandVisuals();
+            });
+            bodyEl.querySelectorAll('[data-pq-spos]').forEach((b) => b.addEventListener('click', () => {
+                state.sealPos = b.dataset.pqSpos;
+                applyBrandVisuals();
+                renderQuickPopoverBody();
+            }));
         }
     }
 
@@ -4354,7 +4795,7 @@
     }
 
     /* =========================================================
-       10. MOBILE BOTTOM SHEET EXPAND / COLLAPSE
+       10. MOBILE BOTTOM SHEET EXPAND / COLLAPSE & CATEGORY SWITCH
     ========================================================= */
     function expandMobileSheet() {
         const pane = document.getElementById('settings-pane');
@@ -4367,11 +4808,42 @@
         if (pane && window.innerWidth <= 860) pane.classList.add('mobile-collapsed');
     }
 
+    function selectCategory(cat) {
+        const prevCat = state.activeCategory;
+        state.activeCategory = cat;
+        state.customBgUrl = null;
+        state.bgIndex = 0;
+        state.bgPosX = 50;
+        state.bgPosY = 50;
+        if (cat === 'invitation') {
+            // Preserve pure original vivid colors on bright Invitation artwork!
+            state.bgBrightness = 0;
+            if (state.textColorMode === 'white') {
+                state.textColorMode = 'black';
+                state.shadowMode = 'shadow';
+                state.shadowStrength = -24;
+            }
+        } else if (prevCat === 'invitation' && cat !== 'color_palette') {
+            state.bgBrightness = 14;
+            if (state.textColorMode === 'black') {
+                state.textColorMode = 'white';
+                state.shadowMode = 'shadow';
+                state.shadowStrength = 55;
+            }
+        } else if (cat === 'color_palette') {
+            state.bgBrightness = 0;
+            const pal = PALETTES[0];
+            if (pal && pal.light && state.textColorMode === 'white') setTextColorMode('black');
+        }
+        renderGallery();
+        updateBackgroundVisual();
+        if (state.activePopover === 'dim') renderQuickPopoverBody();
+    }
+
     /* =========================================================
-       11. RANDOM COMBINATION (QUOTE + CURRENT-THEME BG + EFFECT FROM [BOKEH, SNOW, SNOWFLAKE, SUN])
+       11. SPLIT RANDOM BUTTONS (QUOTE ONLY vs BACKGROUND ONLY)
     ========================================================= */
-    function randomizeAll() {
-        // 1) Pick a DIFFERENT random quote from current theme/filter
+    function randomizeQuoteOnly() {
         const pool = getFilteredQuotes();
         const qList = pool.length ? pool : quotesKo;
         if (qList.length > 1) {
@@ -4383,8 +4855,10 @@
             }
             selectQuoteById(nextQ.id, true);
         }
+        showToast(t('toastRandQuote'));
+    }
 
-        // 2) Pick a DIFFERENT random background inside the active theme category
+    function randomizeBgOnly() {
         const bgList = getCurrentCategoryList();
         if (bgList.length > 1) {
             let nextIdx = Math.floor(Math.random() * bgList.length);
@@ -4403,18 +4877,7 @@
             renderGallery();
             updateBackgroundVisual();
         }
-
-        // 3) Pick a random atmospheric effect strictly from [bokeh, snow, snowflake, sun]
-        const effPick = RANDOM_WEATHER_POOL[Math.floor(Math.random() * RANDOM_WEATHER_POOL.length)];
-        state.weather.type = effPick;
-        state.weather.seed = (Math.floor(Math.random() * 999999) + 1) >>> 0;
-        const wSel = document.getElementById('weather-type-preset');
-        if (wSel) wSel.value = effPick;
-        generateWeatherParticles();
-        updateWeatherCanvas();
-        if (state.activePopover === 'weather') renderQuickPopoverBody();
-
-        showToast(t('toastRandom'));
+        showToast(t('toastRandBg'));
     }
 
     /* =========================================================
@@ -4470,9 +4933,9 @@
         clone.style.borderRadius = '0';
         clone.style.boxShadow = 'none';
 
-        if (state.dim === 'mobile') clone.style.padding = `${Math.round(42 * sizeRatio)}px ${Math.round(32 * sizeRatio)}px ${Math.round(62 * sizeRatio)}px`;
-        else if (state.dim === 'sns') clone.style.padding = `${Math.round(36 * sizeRatio)}px ${Math.round(38 * sizeRatio)}px ${Math.round(56 * sizeRatio)}px`;
-        else clone.style.padding = `${Math.round(28 * sizeRatio)}px ${Math.round(54 * sizeRatio)}px ${Math.round(50 * sizeRatio)}px`;
+        const isInv = state.activeCategory === 'invitation' && !state.customBgUrl;
+        const [pt, pr, pb, pl] = getCardPadding(state.dim, isInv);
+        clone.style.padding = `${Math.round(pt * sizeRatio)}px ${Math.round(pr * sizeRatio)}px ${Math.round(pb * sizeRatio)}px ${Math.round(pl * sizeRatio)}px`;
 
         const cloneContent = clone.querySelector('#render-content');
         if (cloneContent) {
@@ -4482,7 +4945,7 @@
 
         const isDual = state.cardLang === 'both';
         const koSize = (isDual ? Math.max(14, Math.round(state.fontSize * 0.88)) : state.fontSize) * sizeRatio;
-        const enSize = (isDual ? Math.max(12, Math.round(state.fontSize * 0.72)) : Math.max(15, Math.round(state.fontSize * 0.94))) * sizeRatio;
+        const enSize = (isDual ? Math.max(13, Math.round(state.fontSize * 0.76)) : Math.max(16, Math.round(state.fontSize * 0.96))) * sizeRatio;
         const auSize = Math.max(11, Math.round(state.fontSize * 0.58)) * sizeRatio;
 
         const cKo = clone.querySelector('#target-quote-ko');
@@ -4502,27 +4965,38 @@
 
         const cWm = clone.querySelector('#card-watermark');
         if (cWm) {
+            const wmSz = Math.max(8, Math.min(18, Number(state.wmSize) || 10));
             cWm.style.bottom = `${Math.round(10 * sizeRatio)}px`;
             cWm.style.gap = `${Math.round(5 * sizeRatio)}px`;
+            if (state.wmPos === 'bottom-left') { cWm.style.left = `${Math.round(14 * sizeRatio)}px`; cWm.style.right = 'auto'; cWm.style.transform = 'none'; }
+            else if (state.wmPos === 'bottom-right') { cWm.style.left = 'auto'; cWm.style.right = `${Math.round(14 * sizeRatio)}px`; cWm.style.transform = 'none'; }
+            else { cWm.style.left = '50%'; cWm.style.right = 'auto'; cWm.style.transform = 'translateX(-50%)'; }
             const wmIcon = cWm.querySelector('.wm-icon');
             const wmTxt = cWm.querySelector('.wm-text');
             if (wmIcon) {
-                wmIcon.style.width = `${Math.round(14 * sizeRatio)}px`;
-                wmIcon.style.height = `${Math.round(14 * sizeRatio)}px`;
+                const icoPx = Math.round(wmSz * 1.35 * sizeRatio);
+                wmIcon.style.width = `${icoPx}px`;
+                wmIcon.style.height = `${icoPx}px`;
             }
-            if (wmTxt) wmTxt.style.fontSize = `${Math.round(10 * sizeRatio)}px`;
+            if (wmTxt) wmTxt.style.fontSize = `${Math.round(wmSz * sizeRatio)}px`;
         }
 
         const cSeal = clone.querySelector('#card-seal');
         if (cSeal) {
-            cSeal.style.right = `${Math.round(14 * sizeRatio)}px`;
-            cSeal.style.bottom = `${Math.round(10 * sizeRatio)}px`;
-            cSeal.style.minWidth = `${Math.round(24 * sizeRatio)}px`;
-            cSeal.style.height = `${Math.round(24 * sizeRatio)}px`;
-            cSeal.style.padding = `0 ${Math.round(5 * sizeRatio)}px`;
+            const sSz = Math.max(18, Math.min(42, Number(state.sealSize) || 24));
+            const mX = `${Math.round(14 * sizeRatio)}px`;
+            const mY = `${Math.round(11 * sizeRatio)}px`;
+            cSeal.style.left = 'auto'; cSeal.style.right = 'auto'; cSeal.style.top = 'auto'; cSeal.style.bottom = 'auto';
+            if (state.sealPos === 'top-left') { cSeal.style.left = mX; cSeal.style.top = mY; }
+            else if (state.sealPos === 'top-right') { cSeal.style.right = mX; cSeal.style.top = mY; }
+            else if (state.sealPos === 'bottom-left') { cSeal.style.left = mX; cSeal.style.bottom = mY; }
+            else { cSeal.style.right = mX; cSeal.style.bottom = mY; }
+            cSeal.style.minWidth = `${Math.round(sSz * sizeRatio)}px`;
+            cSeal.style.height = `${Math.round(sSz * sizeRatio)}px`;
+            cSeal.style.padding = `0 ${Math.round(Math.max(4, sSz * 0.22) * sizeRatio)}px`;
             cSeal.style.borderWidth = `${Math.max(2, Math.round(1.5 * sizeRatio))}px`;
             cSeal.style.borderRadius = `${Math.round(4 * sizeRatio)}px`;
-            cSeal.style.fontSize = `${Math.round(9.5 * sizeRatio)}px`;
+            cSeal.style.fontSize = `${Math.round(Math.max(8, sSz * 0.40) * sizeRatio)}px`;
         }
 
         const cloneWeather = clone.querySelector('#render-weather-canvas');
@@ -4744,7 +5218,7 @@
         setTxt('dim-btn-sns', 'dimSns');
         setTxt('dim-btn-pc', 'dimPc');
         setTxt('lbl-bg-theme', 'bgTheme');
-        setTxt('lbl-upload-photo', 'uploadPhoto');
+        setTxt('lbl-upload-photo', (isRealMobileDevice() || getLayoutMode().startsWith('mobile')) ? 'uploadPhotoMobile' : 'uploadPhoto');
         setTxt('cat-btn-design', 'catDesign');
         setTxt('cat-btn-city', 'catCity');
         setTxt('cat-btn-landscape', 'catLandscape');
@@ -4756,6 +5230,8 @@
         setTxt('ui-pal-twotone', 'palTwotone');
 
         setTxt('lbl-font-section', 'fontSection');
+        setTxt('lbl-font-ko-sub', 'fontKoSub');
+        setTxt('lbl-font-en-sub', 'fontEnSub');
         setTxt('lbl-font-size', 'fontSize');
         setTxt('lbl-line-height', 'lineHeight');
         setTxt('lbl-letter-spacing', 'letterSpacing');
@@ -4780,7 +5256,16 @@
         setTxt('lbl-w-intensity', 'wIntensity');
         setTxt('lbl-brand-section', 'brandSection');
         setTxt('lbl-wm-toggle', 'wmToggle');
+        setTxt('lbl-wm-size', 'wmSize');
+        setTxt('wmpos-bottom-left', 'wmPosL');
+        setTxt('wmpos-bottom-center', 'wmPosC');
+        setTxt('wmpos-bottom-right', 'wmPosR');
         setTxt('lbl-seal-toggle', 'sealToggle');
+        setTxt('lbl-seal-size', 'sealSize');
+        setTxt('sealpos-top-left', 'sealPosTL');
+        setTxt('sealpos-top-right', 'sealPosTR');
+        setTxt('sealpos-bottom-left', 'sealPosBL');
+        setTxt('sealpos-bottom-right', 'sealPosBR');
         setPh('input-seal-text', 'sealPh');
 
         setTxt('mfx-font-t', 'mfxFontT'); setTxt('mfx-font-s', 'mfxFontS');
@@ -4815,9 +5300,16 @@
 
     function populateFontSelect() {
         const sel = document.getElementById('font-preset');
-        if (!sel) return;
-        sel.innerHTML = FONT_OPTIONS.map((f) => `<option value="${f.value}">${state.uiLang === 'en' ? f.en : f.ko}</option>`).join('');
-        sel.value = state.fontFamily;
+        if (sel) {
+            sel.innerHTML = FONT_OPTIONS.map((f) => `<option value="${f.value}">${state.uiLang === 'en' ? f.en : f.ko}</option>`).join('');
+            sel.value = state.fontFamily;
+        }
+        const enSel = document.getElementById('font-en-preset');
+        if (enSel) {
+            enSel.innerHTML = EN_FONT_OPTIONS.map((f) => `<option value="${f.value}">${state.uiLang === 'en' ? f.en : f.ko}</option>`).join('');
+            enSel.value = state.enFontFamily;
+        }
+        syncFontDropdownVisibility();
     }
 
     function populateWeatherSelect() {
@@ -4957,6 +5449,7 @@
                 document.querySelectorAll('[data-card-lang]').forEach((b) => b.classList.toggle('active', b.dataset.cardLang === state.cardLang));
                 syncQuoteInputsFromState();
                 renderCardContent();
+                if (state.activePopover === 'font') renderQuickPopoverBody();
             });
         });
 
@@ -4965,7 +5458,7 @@
             btn.addEventListener('click', () => setDragMode(btn.dataset.dragMode));
         });
 
-        // Stage side stacks: prev/next BG, prev/next theme, font +/-, align, random, preview, download
+        // Stage side stacks: prev/next BG, prev/next theme, font +/-, align, split random, preview, download
         const cycleBg = (delta) => {
             const list = getCurrentCategoryList();
             if (!list.length) return;
@@ -4980,12 +5473,8 @@
 
         const cycleCategory = (delta) => {
             const idx = CATEGORY_ORDER.indexOf(state.activeCategory);
-            state.activeCategory = CATEGORY_ORDER[((idx + delta) % CATEGORY_ORDER.length + CATEGORY_ORDER.length) % CATEGORY_ORDER.length];
-            state.customBgUrl = null;
-            state.bgIndex = 0;
-            state.bgPosX = 50; state.bgPosY = 50;
-            renderGallery();
-            updateBackgroundVisual();
+            const nextCat = CATEGORY_ORDER[((idx + delta) % CATEGORY_ORDER.length + CATEGORY_ORDER.length) % CATEGORY_ORDER.length];
+            selectCategory(nextCat);
         };
         document.getElementById('stage-prev-cat')?.addEventListener('click', () => { cycleCategory(-1); showStageHoverTip(document.getElementById('stage-prev-cat')); });
         document.getElementById('stage-next-cat')?.addEventListener('click', () => { cycleCategory(1); showStageHoverTip(document.getElementById('stage-next-cat')); });
@@ -5002,7 +5491,8 @@
             e.stopPropagation();
             openQuickPopover('align');
         });
-        document.getElementById('stage-random-btn')?.addEventListener('click', randomizeAll);
+        document.getElementById('stage-rand-quote')?.addEventListener('click', randomizeQuoteOnly);
+        document.getElementById('stage-rand-bg')?.addEventListener('click', randomizeBgOnly);
         document.getElementById('stage-fullscreen')?.addEventListener('click', openFullscreenPreview);
         document.getElementById('stage-download-btn')?.addEventListener('click', downloadCardImage);
 
@@ -5074,16 +5564,7 @@
             state.quoteSearch = e.target.value;
             renderQuoteList();
         });
-        document.getElementById('shuffle-quote-btn')?.addEventListener('click', () => {
-            const pool = getFilteredQuotes();
-            const qList = pool.length ? pool : quotesKo;
-            if (!qList.length) return;
-            let pick = qList[Math.floor(Math.random() * qList.length)];
-            if (qList.length > 1 && pick.id === state.selectedQuoteId) {
-                pick = qList[(qList.indexOf(pick) + 1) % qList.length];
-            }
-            selectQuoteById(pick.id, true);
-        });
+        document.getElementById('shuffle-quote-btn')?.addEventListener('click', randomizeQuoteOnly);
         document.getElementById('clear-quote-btn')?.addEventListener('click', () => {
             state.selectedQuoteId = null;
             state.quoteKo = ''; state.quoteEn = ''; state.authorKo = ''; state.authorEn = '';
@@ -5114,14 +5595,7 @@
 
         // Background Categories & Custom Photo Upload
         document.querySelectorAll('#bg-category-grid [data-cat]').forEach((btn) => {
-            btn.addEventListener('click', () => {
-                state.activeCategory = btn.dataset.cat;
-                state.customBgUrl = null;
-                state.bgIndex = 0;
-                state.bgPosX = 50; state.bgPosY = 50;
-                renderGallery();
-                updateBackgroundVisual();
-            });
+            btn.addEventListener('click', () => selectCategory(btn.dataset.cat));
         });
 
         document.getElementById('custom-bg-upload')?.addEventListener('change', (e) => {
@@ -5141,6 +5615,14 @@
         // Desktop Typography, Color, Shadow/Neon, Weather, Brand controls
         document.getElementById('font-preset')?.addEventListener('change', (e) => {
             state.fontFamily = e.target.value;
+            const matched = FONT_OPTIONS.find((f) => f.value === state.fontFamily);
+            if (matched && matched.pairEn && EN_FONT_OPTIONS.some((x) => x.value === matched.pairEn)) {
+                state.enFontFamily = matched.pairEn;
+            }
+            applyTypographyAndColor();
+        });
+        document.getElementById('font-en-preset')?.addEventListener('change', (e) => {
+            state.enFontFamily = e.target.value;
             applyTypographyAndColor();
         });
         document.getElementById('fontsize-slider')?.addEventListener('input', (e) => {
@@ -5218,16 +5700,36 @@
         document.getElementById('toggle-wm-btn')?.addEventListener('click', () => {
             state.showWatermark = !state.showWatermark;
             syncBrandControls();
-            renderCardContent();
+            applyBrandVisuals();
+        });
+        document.getElementById('wm-size-slider')?.addEventListener('input', (e) => {
+            state.wmSize = Number(e.target.value);
+            applyBrandVisuals();
+        });
+        document.querySelectorAll('[data-wmpos]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                state.wmPos = btn.dataset.wmpos;
+                applyBrandVisuals();
+            });
         });
         document.getElementById('toggle-seal-btn')?.addEventListener('click', () => {
             state.showSeal = !state.showSeal;
             syncBrandControls();
-            renderCardContent();
+            applyBrandVisuals();
         });
         document.getElementById('input-seal-text')?.addEventListener('input', (e) => {
             state.sealText = e.target.value;
-            renderCardContent();
+            applyBrandVisuals();
+        });
+        document.getElementById('seal-size-slider')?.addEventListener('input', (e) => {
+            state.sealSize = Number(e.target.value);
+            applyBrandVisuals();
+        });
+        document.querySelectorAll('[data-sealpos]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                state.sealPos = btn.dataset.sealpos;
+                applyBrandVisuals();
+            });
         });
 
         // Footer, Fullscreen & File Save Helper Modal buttons
@@ -5257,6 +5759,8 @@
 
         window.addEventListener('resize', () => {
             hideStageHoverTip();
+            const upLbl = document.getElementById('lbl-upload-photo');
+            if (upLbl) upLbl.textContent = t((isRealMobileDevice() || getLayoutMode().startsWith('mobile')) ? 'uploadPhotoMobile' : 'uploadPhoto');
             fitPreviewToContainer();
         });
     }
@@ -5266,6 +5770,11 @@
             const savedDsn = localStorage.getItem('qm_design_theme');
             if (savedDsn && DESIGN_ORDER.includes(savedDsn)) applyDesignTheme(savedDsn);
         } catch (_) {}
+
+        // Bible-style device detection -> smart default layout mode & mobile photo gallery prompt
+        const mode = getLayoutMode();
+        if (mode === 'tablet') state.dim = 'sns';
+        else state.dim = 'mobile';
 
         ensureKakaoInit();
         initAlignMatrix();

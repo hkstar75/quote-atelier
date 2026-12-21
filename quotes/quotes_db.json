@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "4.4.0",
+    "version": "5.0.0",
     "language": "ko",
-    "updatedAt": "2026-12-18",
-    "totalQuotes": 4030,
+    "updatedAt": "2026-12-21",
+    "totalQuotes": 4050,
     "previousQuotes": 393,
     "addedQuotes": 3391,
-    "verifiedAuthoredQuotes": 285,
-    "originalBlankAuthorQuotes": 3499,
+    "verifiedAuthoredQuotes": 278,
+    "originalBlankAuthorQuotes": 3772,
     "keywordPool": [
       "city",
       "coffee",
@@ -28,38 +28,38 @@
       "imagekeywords",
       "mood"
     ],
-    "qualityAuditedAt": "2026-12-18"
+    "qualityAuditedAt": "2026-12-21"
   },
   "themes": [
     {
       "id": "도전",
       "label": "도전",
-      "count": 347
+      "count": 348
     },
     {
       "id": "아침",
       "label": "아침",
-      "count": 343
+      "count": 331
     },
     {
       "id": "사랑",
       "label": "사랑",
-      "count": 344
+      "count": 347
     },
     {
       "id": "가족",
       "label": "가족",
-      "count": 341
+      "count": 350
     },
     {
       "id": "관계",
       "label": "관계",
-      "count": 339
+      "count": 343
     },
     {
       "id": "저녁",
       "label": "저녁",
-      "count": 337
+      "count": 346
     },
     {
       "id": "휴식",
@@ -74,22 +74,22 @@
     {
       "id": "위로",
       "label": "위로",
-      "count": 336
+      "count": 337
     },
     {
       "id": "시작",
       "label": "시작",
-      "count": 329
+      "count": 334
     },
     {
       "id": "rainy_and_monday",
       "label": "비 오는 날 · 월요일",
-      "count": 326
+      "count": 335
     },
     {
       "id": "rest_and_reflection",
       "label": "휴식 · 사색",
-      "count": 324
+      "count": 315
     }
   ],
   "moods": [
@@ -331,212 +331,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "도전,시작_i_2",
-      "theme": "도전",
-      "themes": [
-        "도전",
-        "시작"
-      ],
-      "quote": "어제의 내가 망친 도화지는 미련 없이 찢어버리자.\n다행히 오늘이라는 새 종이는 방금 막 배송되었다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침_i_3",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "지하철 차창 밖으로 스쳐 지나가는 무수한 불빛들.\n저마다의 아침을 짊어지고 달리는 이 기차 안에서 나 또한 조용히 엔진을 켠다.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "window"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,시작_i_5",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "시작"
-      ],
-      "quote": "모닝커피의 첫 모금,\n머릿속에 안개처럼 껴있던 졸음이 걷히며\n비로소 세상의 선명한 윤곽이 드러난다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn",
-        "ocean"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "도전_i_6",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "두려움은 문을 열기 전이 가장 크다.\n막상 현관문을 박차고 나가면, 뺨을 스치는 새벽 바람은 생각보다 상쾌하다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,도전_i_8",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "도전"
-      ],
-      "quote": "아직 아무도 밟지 않은 출근길의 서리가 기분 좋은 긴장감을 준다.\n어디 한번, 오늘도 잘 버텨보자.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "city",
-        "forest"
-      ],
-      "mood": "grayscale",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침_i_9",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "달걀 프라이 가장자리가 바삭하게 익어가는 소리.\n별것 아닌 이 평화가 아침의 유일한 사치다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,시작,도전_i_12",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "시작",
-        "도전"
-      ],
-      "quote": "태양이 뜨는 것을 막을 수 없듯,\n내 삶의 새로운 페이지가 넘어가는 것 또한 막을 수 없다.\n어차피 쓰일 이야기라면, 내가 직접 펜을 쥐겠다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "coffee",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,시작_i_14",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "시작"
-      ],
-      "quote": "덜 마른 머리카락에 닿는 차가운 바람.\n출근길의 이 익숙한 감각이 오히려 나를 단단하게 무장시킨다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn",
-        "city"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "도전_i_15",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "가보지 않은 길을 걷는 두려움보다, 평생 제자리에 머물지도 모른다는 공포가 나를 움직이게 한다.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "dim",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침_i_16",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "밤새 어지럽혀진 생각들을 이불과 함께 반듯하게 개어버린다.\n오늘의 공간은 새롭게 세팅되었다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "도전,시작_i_17",
-      "theme": "도전",
-      "themes": [
-        "도전",
-        "시작"
-      ],
-      "quote": "넘어졌다고 그 자리에 주저앉아 있을 필요는 없다.\n툭툭 털고 일어나는 법을 배웠으니, 다음번엔 조금 더 멋지게 넘어지면 그만이다.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "sunrise"
-      ],
-      "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "시작_i_18",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "빈 캔버스 앞에서 붓을 들고 망설이는 시간.\n첫 획을 긋는 순간, 두려움은 거짓말처럼 사라진다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,도전_i_19",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "도전"
-      ],
-      "quote": "어제의 내가 남겨둔 숙제들이 산더미지만,\n모닝커피 한 잔의 여유만큼은 기어코 사수하고야 만다.\n이 작은 승리가 오늘 하루 전체를 지배할 테니까.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "저녁,위로_i_21",
       "theme": "저녁",
       "themes": [
@@ -587,22 +381,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "휴식_i_25",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "무거운 외투를 벗어던지고 가장 편안한 잠옷으로 갈아입는다.\n이제부터는 온전히 나로만 존재해도 되는 안전한 시간이다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "coffee",
-        "dawn"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "휴식,위로_i_26",
       "theme": "휴식",
       "themes": [
@@ -650,20 +428,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "휴식_i_29",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "따뜻한 물로 샤워를 하고 나온 뒤의 노곤함.\n세상의 모든 날카로운 모서리들이 둥글게 깎여나간 기분이다.",
-      "author": "",
-      "imagekeywords": [
-        "ocean"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "위로_i_30",
       "theme": "위로",
       "themes": [
@@ -695,67 +459,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "위로_i_32",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "눈물이 날 것 같으면 억지로 참지 말고 펑펑 울어버리자.\n눈물은 마음속에 고인 먼지를 씻어내는 가장 투명한 정화 작업이다.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "window"
-      ],
-      "mood": "dim",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식_i_33",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "좋아하는 인센스 스틱에 불을 붙인다.\n피어오르는 하얀 연기를 멍하니 바라보는 것, 이보다 더 훌륭한 명상이 있을까.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "ocean"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "저녁_i_34",
-      "theme": "저녁",
-      "themes": [
-        "저녁"
-      ],
-      "quote": "거리의 가로등이 일제히 켜지는 찰나의 순간.\n낮 동안의 팽팽했던 긴장감이 스위치를 내린 듯 탁 풀어진다.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "dawn"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "위로,휴식_i_35",
-      "theme": "위로",
-      "themes": [
-        "위로",
-        "휴식"
-      ],
-      "quote": "타인의 시선에 맞추느라 삐걱거렸던 마음의 관절들에\n부드러운 재즈 선율이라는 기름칠을 해준다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "저녁,위로_i_36",
       "theme": "저녁",
       "themes": [
@@ -770,37 +473,6 @@
         "dawn"
       ],
       "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식_i_37",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "아무 생각 없이 실없는 예능 프로그램을 보며 낄낄거리는 시간.\n비우는 것도 대단한 능력이다.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "flower",
-        "coffee"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식,위로_i_38",
-      "theme": "휴식",
-      "themes": [
-        "휴식",
-        "위로"
-      ],
-      "quote": "세상에서 가장 무거운 것은 지친 눈꺼풀이다.\n더 이상 억지로 버티지 말고 기꺼이 어둠 속으로 항복하라.",
-      "author": "",
-      "imagekeywords": [
-        "night"
-      ],
-      "mood": "grayscale",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -821,36 +493,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "위로_i_40",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "마음이 완전히 바닥을 쳤다면,\n이제는 그 바닥을 딛고 다시 올라갈 일만 남은 것이다.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "sunrise"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식,저녁_i_41",
-      "theme": "휴식",
-      "themes": [
-        "휴식",
-        "저녁"
-      ],
-      "quote": "오늘 치의 방전된 체력을 이불 속에 아무렇게나 구겨 넣는다.\n내일의 내가 알아서 충전해 주겠지.",
-      "author": "",
-      "imagekeywords": [
-        "night"
-      ],
-      "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "가족,사랑_i_42",
       "theme": "가족",
       "themes": [
@@ -867,21 +509,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "사랑_i_43",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "네가 없는 나의 우주는 지독하게도 고요하다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "dim",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "관계_i_44",
       "theme": "관계",
       "themes": [
@@ -894,22 +521,6 @@
         "forest"
       ],
       "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑_i_45",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "사랑은 눈으로 보는 것이 아니라 마음으로 보는 것이다.",
-      "author": "윌리엄 셰익스피어",
-      "imagekeywords": [
-        "flower",
-        "ocean",
-        "sunrise"
-      ],
-      "mood": "bloom",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -946,52 +557,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "관계_i_48",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "완벽한 타인이었던 우리가 서로의 세계에 닻을 내리는 기적.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "flower"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "가족,사랑_i_49",
-      "theme": "가족",
-      "themes": [
-        "가족",
-        "사랑"
-      ],
-      "quote": "아무 조건 없이 내 편이 되어주는 거대한 울타리.\n집이라는 단어는 언제나 묵직한 안도감을 동반한다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "city"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑_i_50",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "지워진 줄 알았던 너의 전화번호가\n술 취한 새벽, 손가락 끝의 기억으로 다시 살아난다.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "night"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "관계_i_51",
       "theme": "관계",
       "themes": [
@@ -1004,20 +569,6 @@
         "coffee"
       ],
       "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑_i_52",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "사랑받고 싶다면 사랑하라, 그리고 사랑스럽게 행동하라.",
-      "author": "벤자민 프랭클린",
-      "imagekeywords": [
-        "flower"
-      ],
-      "mood": "contrast",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -1081,21 +632,6 @@
         "flower"
       ],
       "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑,관계_i_57",
-      "theme": "사랑",
-      "themes": [
-        "사랑",
-        "관계"
-      ],
-      "quote": "너의 결핍마저 사랑할 수 있을 때,\n우리는 비로소 '우리'가 된다.",
-      "author": "",
-      "imagekeywords": [
-        "flower"
-      ],
-      "mood": "soft",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -1217,21 +753,6 @@
         "coffee"
       ],
       "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rainy_m_i_103",
-      "theme": "rainy_and_monday",
-      "themes": [
-        "rainy_and_monday"
-      ],
-      "quote": "폭풍우 속에서도 춤추는 법을 배우는 것이\n삶을 즐기는 비결이다.",
-      "author": "빅토르 위고",
-      "imagekeywords": [
-        "rain",
-        "sunrise"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -1655,21 +1176,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "dawn_c_i_107",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "스스로에게 너무 깐깐한 리뷰어가 되지 마.\n오늘 하루도 별점 네 개 반쯤은\n충분히 받을 만했어.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
       "id": "dawn_c_i_108",
       "theme": "dawn_and_comfort",
       "themes": [
@@ -1745,51 +1251,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "dawn_c_i_113",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "새벽 하늘이 보라색에서 분홍색으로 번질 때,\n내 기분도 그라데이션으로 풀린다.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "sunrise"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_114",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "아무도 보지 않는 곳에서\n조용히 피어나는 꽃이\n사실 제일 단단하다.",
-      "author": "",
-      "imagekeywords": [
-        "flower",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_115",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "오늘의 실수는 내일의 에피소드.\n나중에 웃으며 풀 이야깃거리\n하나 미리 적립했다 치자.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "dawn_c_i_116",
       "theme": "dawn_and_comfort",
       "themes": [
@@ -1820,126 +1281,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "dawn_c_i_118",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "힘들 땐 억지로 긍정하지 말고\n그냥 '오늘은 좀 힘드네'라고\n솔직하게 인정해도 돼.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "dawn"
-      ],
-      "mood": "grayscale",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_119",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "당신의 속도는 틀리지 않았다.\n지구도 계절을 서둘러 바꾸지 않듯\n너에게도 네 계절이 온다.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_120",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "지친 마음에 필요한 건 거창한 조언이 아니라\n따뜻한 차 한 잔과\n'괜찮아' 한마디.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_121",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "밤이 깊을수록\n작은 스탠드 불빛 하나도\n등대처럼 든든해진다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "vignette",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_122",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "오늘 하루, 남과 비교하느라 닳은 마음은\n새벽 이슬에 조용히 씻어내자.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "flower"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_123",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "넘어진 자리에서 하늘을 올려다보면\n서 있을 땐 안 보이던 구름이 보인다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_124",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "내일 아침의 너는\n오늘 밤의 네가 견뎌준 덕분에\n다시 한 번 웃을 수 있을 거야.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_100",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "휴식은 게으름의 반대말이 아니라\n다음을 위해 숨을 고르는\n가장 지적인 전략이다.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "window"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "rest_r_i_101",
       "theme": "rest_and_reflection",
       "themes": [
@@ -1952,21 +1293,6 @@
         "rain"
       ],
       "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_102",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "고요함이 주는 기쁨을 아는 사람은\n어디에 있어도 외롭지 않다.",
-      "author": "블레즈 파스칼",
-      "imagekeywords": [
-        "window",
-        "ocean"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -1985,21 +1311,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "rest_r_i_104",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "멈추지 않고 달리는 자동차는 결국 고장 난다.\n사람도 가끔은 주차하고\n엔진을 식혀야 한다.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "ocean"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "rest_r_i_105",
       "theme": "rest_and_reflection",
       "themes": [
@@ -2012,81 +1323,6 @@
         "dawn"
       ],
       "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_106",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "사색은 거창한 철학이 아니다.\n커피가 식어가는 5분 동안\n창밖을 멍하니 보는 일.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_107",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "나를 가장 잘 아는 사람은 나 자신이어야 하는데,\n가끔은 나에게 안부 묻는 걸 까먹는다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_108",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "자신을 알라.",
-      "author": "소크라테스",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_109",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "인생의 쉼표는 다음 문장을\n더 예쁘게 읽기 위해\n꼭 필요한 여백이다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_110",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "바쁜 건 능력일 수 있지만\n여유로운 건 품격이다.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "sunrise"
-      ],
-      "mood": "vignette",
       "source": "expanded_v2"
     },
     {
@@ -2105,66 +1341,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "rest_r_i_112",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "나무가 겨울에 잎을 떨구는 건\n포기가 아니라\n봄을 기다리는 지혜다.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "grayscale",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_113",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "조용한 밤, 나와의 대화에는\n오해도 과장도 필요 없다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_114",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "느리게 걸어야 보이는 꽃들이 있다.\n급하게 지나친 계절에게\n잠깐 인사하자.",
-      "author": "",
-      "imagekeywords": [
-        "flower",
-        "forest"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_115",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "행복은 목적지가 아니라\n여행하는 방식이다.",
-      "author": "마거릿 리 런벡",
-      "imagekeywords": [
-        "ocean",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "rest_r_i_116",
       "theme": "rest_and_reflection",
       "themes": [
@@ -2177,81 +1353,6 @@
         "city"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_117",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "고요한 호수에만 달이 선명하게 비친다.\n마음의 물결을 잠깐 재워두자.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "night"
-      ],
-      "mood": "vignette",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_118",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "타인의 속도에 맞추다 보면\n내 발이 어디를 걷는지 잊는다.\n가끔은 지도 없이 쉬어가자.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "ocean"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_119",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "책 한 페이지, 따뜻한 차 한 모금,\n그리고 아무것도 요구하지 않는 오후.\n이보다 완벽한 사치는 없다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_120",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "과거는 이미 지나간 영화고\n미래는 아직 예고편이다.\n지금 상영 중인 장면에 집중하자.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "window"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_121",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "비우는 연습이 채우는 연습보다 어렵지만,\n비워야 새바람이 들어온다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -2270,36 +1371,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "rest_r_i_123",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "하루 끝의 침묵은\n내가 오늘 세상과 잘 화해했다는\n조용한 신호.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_124",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "오늘은 '더 잘하기' 대신\n'편안하기'를 목표로 삼았다.\n아주 훌륭한 성공이다.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
       "id": "아침_i_100",
       "theme": "아침",
       "themes": [
@@ -2315,141 +1386,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "아침_i_101",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "아침에 눈을 떴다면\n오늘의 첫 번째 미션은 이미 클리어.\n보상은 따뜻한 커피 한 잔.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_102",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "매일 아침 우리는 새롭게 태어난다.\n결국 가장 중요한 것은\n오늘 우리가 무엇을 하느냐다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_103",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "햇살이 커튼 사이로 틈입하면\n게으른 이불도 항복을 선언한다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_104",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "아침 공기는 세수보다 먼저\n기분을 맑게 깨워주는 천연 토너.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "forest"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_105",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "토스트 굽는 냄새만으로\n평범한 화요일이 영화 오프닝처럼 변한다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_106",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "어제의 피로는 밤새 빨래처럼 말랐기를.\n오늘은 새 옷처럼 뽀송하게 시작하자.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_107",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "아침 7시의 지하철은\n모두가 반쯤 잠든 채로\n열심히 살아가는 멋진 행성.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "dawn"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_108",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "일찍 일어나는 새가 피곤하다는 농담도 있지만,\n아침의 고요함은 먼저 깬 사람만 누리는 보너스.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "city"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_109",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "모닝 루틴은 거창하지 않아도 돼.\n물 한 잔, 기지개 한 번,\n오늘도 잘 부탁한다는 인사.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "아침_i_110",
       "theme": "아침",
       "themes": [
@@ -2460,96 +1396,6 @@
       "imagekeywords": [
         "sunrise",
         "forest"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_111",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "잠깐 열린 창문으로 들어온 새소리,\n오늘의 첫 번째 무료 콘서트.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "forest"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_112",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "머리가 헝클어졌어도 괜찮아.\n오늘의 메인 스타일은 '자연스러움'이니까.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "coffee"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_113",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "아침 하늘의 색깔은 매일 다르다.\n어제와 똑같은 하루는\n단 하루도 없다는 증거.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "ocean"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_114",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "따뜻한 햇볕 한 줌이 책상에 닿을 때\n가장 평범한 아침도 작품이 된다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_115",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "출근 전 5분의 여유가\n하루 종일의 표정을 바꾼다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_116",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "어젯밤의 걱정은 아침 햇살 아래\n생각보다 작아져 있었다.\n빛이 가진 힘이다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "window"
       ],
       "mood": "contrast",
       "source": "expanded_v2"
@@ -2582,21 +1428,6 @@
         "sunrise"
       ],
       "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_119",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "하루의 성패는 아침 한 시간에 달려 있다.",
-      "author": "리처드 웨이틀리",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -2660,21 +1491,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "도전_i_100",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "우리가 두려워해야 할 유일한 것은\n두려움 그 자체다.",
-      "author": "프랭클린 D. 루스벨트",
-      "imagekeywords": [
-        "sunrise",
-        "forest"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
       "id": "도전_i_101",
       "theme": "도전",
       "themes": [
@@ -2702,21 +1518,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "도전_i_103",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "가장 큰 위험은 아무 위험도 감수하지 않는 것이다.",
-      "author": "마크 저커버그",
-      "imagekeywords": [
-        "city",
-        "sunrise"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -2780,21 +1581,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "도전_i_108",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "나는 실패한 적이 없다.\n잘 작동하지 않는 방법 만 가지를 발견했을 뿐이다.",
-      "author": "토머스 에디슨",
-      "imagekeywords": [
-        "city",
-        "night"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "도전_i_109",
       "theme": "도전",
       "themes": [
@@ -2837,21 +1623,6 @@
         "rain"
       ],
       "mood": "vignette",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "도전_i_112",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "불가능이라는 단어는\n어리석은 자들의 사전에만 존재한다.",
-      "author": "나폴레옹 보나파르트",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -2972,21 +1743,6 @@
         "coffee"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "도전_i_121",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "천 리 길도 한 걸음부터.",
-      "author": "노자",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -3185,21 +1941,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "시작_i_110",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "미래는 오늘 당신이 무엇을 하느냐에 달려 있다.",
-      "author": "마하트마 간디",
-      "imagekeywords": [
-        "sunrise",
-        "window"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "시작_i_111",
       "theme": "시작",
       "themes": [
@@ -3317,21 +2058,6 @@
         "forest"
       ],
       "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "시작_i_119",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "당신이 할 수 있다고 믿든 못 한다고 믿든,\n당신이 옳다.",
-      "author": "헨리 포드",
-      "imagekeywords": [
-        "city",
-        "sunrise"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -3467,21 +2193,6 @@
         "city"
       ],
       "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "저녁_i_104",
-      "theme": "저녁",
-      "themes": [
-        "저녁"
-      ],
-      "quote": "하루의 끝이 완벽할 필요는 없다.\n따뜻한 저녁밥 한 끼면 충분하다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
       "source": "expanded_v2"
     },
     {
@@ -3875,21 +2586,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "위로_i_106",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "때로는 아무것도 해결되지 않은 채로\n하루를 끝내도 괜찮다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "위로_i_107",
       "theme": "위로",
       "themes": [
@@ -3917,21 +2613,6 @@
         "coffee"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "위로_i_109",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "비 온 뒤에 땅이 굳듯\n울고 난 마음도 조금 더 단단해진다.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "forest"
-      ],
-      "mood": "dim",
       "source": "expanded_v2"
     },
     {
@@ -4127,21 +2808,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "위로_i_123",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "버텨낸 하루마다 네 마음속에\n작은 훈장 하나씩이 조용히 달리고 있다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "sunrise"
-      ],
-      "mood": "vignette",
       "source": "expanded_v2"
     },
     {
@@ -4655,21 +3321,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "가족_i_108",
-      "theme": "가족",
-      "themes": [
-        "가족"
-      ],
-      "quote": "가족은 자연이 만든 걸작이다.",
-      "author": "조지 산타야나",
-      "imagekeywords": [
-        "forest",
-        "flower"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "가족_i_109",
       "theme": "가족",
       "themes": [
@@ -5075,21 +3726,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "사랑_i_111",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "사랑이란 두 몸에 깃든 하나의 영혼이다.",
-      "author": "아리스토텔레스",
-      "imagekeywords": [
-        "night",
-        "flower"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
       "id": "사랑_i_112",
       "theme": "사랑",
       "themes": [
@@ -5447,21 +4083,6 @@
         "dawn"
       ],
       "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "관계_i_111",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "상처 주는 말에는 칼날이 없지만\n지우개도 없다는 걸 기억하자.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "window"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -6722,21 +5343,6 @@
         "sunrise"
       ],
       "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
-      "id": "challenge_v4_72",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "멋지게 시작하려는 욕심을 버리면\n신기하게도\n바로 오늘 시작할 수 있다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "coffee"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -9590,21 +8196,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "challenge_v4_263",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "일기장에만 쓰던 문장을\n오늘 처음으로 소리 내어 읽어 보았다.\n내 목소리를 들으니 진짜 할 수 있을 것 같다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "coffee"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
       "id": "challenge_v4_264",
       "theme": "도전",
       "themes": [
@@ -10900,22 +9491,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "comfort_v4_55",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "마음이 바닥난 날에는\n억지로 긍정적인 문장을 외우지 마.\n'오늘은 진짜 힘들었다'고 인정하는 게 훨씬 시원해.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window",
-        "rain"
-      ],
-      "mood": "grayscale",
-      "source": "curated_v4"
-    },
-    {
       "id": "comfort_v4_56",
       "theme": "위로",
       "themes": [
@@ -11005,21 +9580,6 @@
         "night"
       ],
       "mood": "vignette",
-      "source": "curated_v4"
-    },
-    {
-      "id": "comfort_v4_62",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "완벽한 대답을 찾지 못한 채 보낸 침묵도\n때로는 가장 정직한 태도였다.\n모든 순간에 명쾌할 수 있는 사람은 없으니까.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "curated_v4"
     },
     {
@@ -12033,21 +10593,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "comfort_v4_129",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "스스로를 다그치는 목소리가 너무 커지면\n그 말 그대로 가장 아끼는 친구에게 할 수 있는지 물어봐.\n못 할 말이라면 나에게도 하지 말자.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "comfort_v4_130",
       "theme": "위로",
       "themes": [
@@ -12107,21 +10652,6 @@
         "window"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "comfort_v4_134",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "세상이 자꾸 빠른 답을 요구할 때\n'조금 더 생각해 볼게요'라고 말할 수 있는 여유.\n느리게 고른 답이 대개 나를 덜 다치게 해.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "window"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -13094,21 +11624,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "comfort_v4_199",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "차가운 밤공기를 마시며 걸어가는 집 앞 골목.\n주머니 속에 찔러 넣은 두 손이 따뜻해서\n이상하게 오늘 하루를 용서할 수 있을 것 같았다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "city"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -15829,21 +14344,6 @@
         "window"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "dawn_v4_100",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "인생은 마라톤이라지만\n가끔은 그냥 급수대 옆에 주저앉아\n이온음료 두 컵 마시고 구경해도 괜찮은 경기다.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "forest"
-      ],
-      "mood": "bloom",
       "source": "curated_v4"
     },
     {
@@ -20757,21 +19257,6 @@
         "night"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "evening_v4_149",
-      "theme": "저녁",
-      "themes": [
-        "저녁"
-      ],
-      "quote": "집 와이파이에 폰이 자동으로 연결되는 찰나.\n데이터보다 먼저\n내 마음의 평화가 100% 연결된다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "night"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -26011,21 +24496,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "family_v4_216",
-      "theme": "가족",
-      "themes": [
-        "가족"
-      ],
-      "quote": "부모님과 함께 식사할 수 있는 횟수를\n문득 손가락으로 세어보다가 멈추었다.\n남은 계절은 아끼지 말고 다정하게 써야겠다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "vignette",
-      "source": "curated_v4"
-    },
-    {
       "id": "family_v4_217",
       "theme": "가족",
       "themes": [
@@ -27997,21 +26467,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "love_v4_62",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "우리 사이에 흐르는 이 기분 좋은 긴장감이\n조금만 더 오래 머물다가\n천천히 사랑이 되었으면 좋겠다.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "love_v4_63",
       "theme": "사랑",
       "themes": [
@@ -29534,21 +27989,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "love_v4_164",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "네가 웃을 때면 나는\n세상에 나쁜 일이 하나도 없을 것 같은\n기분 좋은 착각에 빠진다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
       "id": "love_v4_165",
       "theme": "사랑",
       "themes": [
@@ -30690,21 +29130,6 @@
         "window"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "love_v4_241",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "화려한 말재주는 없지만\n네가 필요할 때 언제든 뒤돌아보면 서 있는 것.\n그게 내가 할 수 있는 가장 정직한 사랑이다.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "forest"
-      ],
-      "mood": "contrast",
       "source": "curated_v4"
     },
     {
@@ -39446,22 +37871,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rainy_v4_238",
-      "theme": "rainy_and_monday",
-      "themes": [
-        "rainy_and_monday"
-      ],
-      "quote": "우산을 챙겨 나왔는데 오후에 해가 쨍하게 떴다.\n손에 든 우산이 조금 거추장스럽지만\n그래도 비 안 맞고 맑아졌으니 기분 좋은 헛수고.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "sunrise",
-        "city"
-      ],
-      "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
       "id": "rainy_v4_239",
       "theme": "rainy_and_monday",
       "themes": [
@@ -39891,22 +38300,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rainy_v4_266",
-      "theme": "rainy_and_monday",
-      "themes": [
-        "rainy_and_monday"
-      ],
-      "quote": "월요일은 사실 나를 시험하는 날이 아니라\n내가 얼마나 유연하게 다시 시작할 수 있는지\n매주 연습시켜 주는 날.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "sunrise",
-        "ocean"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -40396,21 +38789,6 @@
         "night"
       ],
       "mood": "contrast",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rel_v4_25",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "선을 긋는 건 상대를 밀어내는 일이 아니다.\n\"여기까지가 내가 너를 미워하지 않고\n사랑할 수 있는 안전선이야\"라고 알려주는 친절이다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -40939,21 +39317,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rel_v4_61",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "계산대 앞에서 눈치 보지 않고\n\"오늘은 내가 살게, 다음엔 네가 사\" 할 수 있는 사이.\n관계의 건강함은 의외로 영수증 위에서 드러난다.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "night"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "rel_v4_62",
       "theme": "관계",
       "themes": [
@@ -41299,21 +39662,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rel_v4_85",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "눈치 보며 메뉴를 고르지 않고\n\"나 오늘 떡볶이 먹고 싶어\"라고 말할 수 있는 사이.\n소소한 취향을 숨기지 않아도 되는 게 진짜 친밀감이다.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "night"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "rel_v4_86",
       "theme": "관계",
       "themes": [
@@ -41369,21 +39717,6 @@
       "imagekeywords": [
         "rain",
         "sunrise"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rel_v4_90",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "가끔은 아무 말 없이 바닷바람만 맞다 돌아와도\n\"오늘 진짜 좋았다\"고 말할 수 있는 사이.\n편안함은 어떤 수식어보다 깊은 애정이다.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "dawn"
       ],
       "mood": "soft",
       "source": "curated_v4"
@@ -42724,21 +41057,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rel_v4_180",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "누군가의 성공을 진심으로 축복할 수 있는 마음은\n내가 그 사람을 경쟁자가 아니라\n내 인생의 자랑으로 여기고 있다는 증거다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
       "id": "rel_v4_181",
       "theme": "관계",
       "themes": [
@@ -43456,21 +41774,6 @@
         "rain"
       ],
       "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rel_v4_229",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "보내줄 줄 아는 사람만이\n더 좋은 인연을 두 손 벌려 맞이할 수 있다.\n이미 지난 표를 쥐고 있으면 새 열차에 못 탄다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -46155,21 +44458,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_122",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "어지러웠던 책상 위를 싹 비워 두니\n마음속에도 기분 좋은 여백이\n한 평쯤 새로 생겼다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "coffee"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_123",
       "theme": "휴식",
       "themes": [
@@ -46580,21 +44868,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_150",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "밤하늘의 별은 도시의 불빛을 조금 벗어나야 보인다.\n내 마음의 평화도 바쁜 일상을\n한 발짝 물러나야 비로소 보인다.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "city"
-      ],
-      "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_151",
       "theme": "휴식",
       "themes": [
@@ -46923,21 +45196,6 @@
         "sunrise"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rest_v4_173",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "인생은 마라톤이라면서\n왜 다들 100미터 달리기처럼 뛰는 걸까.\n나는 급수대에서 물 좀 천천히 마시고 가련다.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "dawn"
-      ],
-      "mood": "contrast",
       "source": "curated_v4"
     },
     {
@@ -47487,21 +45745,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_210",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "낮엔 미처 들리지 않던 냉장고의 낮은 웅웅거림.\n밤의 집이 나를 지키고 있다는\n기분 좋은 백색소음.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "grayscale",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_211",
       "theme": "휴식",
       "themes": [
@@ -47918,21 +46161,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_238",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "카페의 웅성거림이 기분 좋은 배경음이 될 때,\n혼자여도 외롭지 않고\n함께여도 피곤하지 않은 완벽한 거리.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "city"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_239",
       "theme": "휴식",
       "themes": [
@@ -48265,21 +46493,6 @@
         "sunrise"
       ],
       "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rest_v4_261",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "내 마음의 평화를 지키는 일에는\n약간의 이기심이 필요하다.\n오늘만큼은 나부터 먼저 챙기자.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "window"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -50846,21 +49059,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "restref_v4_154",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "어른이 되어 좋은 점 중 하나는\n지친 날 아무 이유 없이\n케이크 한 조각을 사 들고 귀가할 수 있다는 것.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "restref_v4_155",
       "theme": "rest_and_reflection",
       "themes": [
@@ -51807,21 +50005,6 @@
         "rain"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "restref_v4_218",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "남의 박수에 기대지 않아도\n조용히 스스로를 인정할 수 있는 밤.\n어른이 된다는 건 결국 그런 고요를 갖는 일.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "curated_v4"
     },
     {
@@ -53192,21 +51375,6 @@
         "window"
       ],
       "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
-      "id": "start_v4_38",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "새 폴더 이름을 짓는 일처럼\n인생의 다음 계절에도\n기분 좋은 이름 하나 붙여주고 싶다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "flower"
-      ],
-      "mood": "bloom",
       "source": "curated_v4"
     },
     {
@@ -55893,22 +54061,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "start_v4_216",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "밤늦게 책상 위를 정돈해 두고 잠든다.\n내일 아침의 내가\n기분 좋게 시작할 수 있도록 건네는 작은 배려.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window",
-        "coffee"
-      ],
-      "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
       "id": "start_v4_217",
       "theme": "시작",
       "themes": [
@@ -56044,21 +54196,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "start_v4_226",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "재능이 있는지 없는지는\n시작해 본 사람만 확인할 수 있는\n봉인된 편지 같은 것이다.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
       "id": "start_v4_227",
       "theme": "시작",
       "themes": [
@@ -56191,21 +54328,6 @@
         "ocean"
       ],
       "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "start_v4_236",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "'내가 감히?'라는 질문이 올라올 때마다\n'내가 아니면 누가?'로 받아쳐 본다.\n생각보다 기분 좋은 대답이다.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "contrast",
       "source": "curated_v4"
     },
     {
@@ -58920,7 +57042,1591 @@
       "quote": "가끔은\n아무 답도 내리지 않고\n하늘만 올려다보는 시간이 답이다.",
       "author": "",
       "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "도전_v50_1",
+      "theme": "도전",
+      "quote": "해볼까 말까\n고민하는 시간에\n이미 절반은 했다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "도전_v50_2",
+      "theme": "도전",
+      "quote": "완벽해지면 시작하려고\n기다리다가\n아무것도 못 해 봤다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_3",
+      "theme": "도전",
+      "quote": "남들이 안 된다고 해서\n포기했더니\n나중에 걔들이 하고 있더라.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_4",
+      "theme": "도전",
+      "quote": "실패가 무서워서\n아무것도 안 했더니\n그게 제일 큰 실패였다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "sunrise"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "도전_v50_5",
+      "theme": "도전",
+      "quote": "쫄리면 지는 게 아니라\n쫄려도 하는 게\n이기는 거더라.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "도전_v50_6",
+      "theme": "도전",
+      "quote": "열 번 찍어 안 넘어가는 나무\n열한 번째에 넘어가는 건\n앞선 열 번이 있었기 때문.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "도전_v50_7",
+      "theme": "도전",
+      "quote": "어제보다 1센티만\n앞으로 가도\n일 년이면 꽤 멀리 간다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "도전_v50_8",
+      "theme": "도전",
+      "quote": "안 해 보고 '역시 안 될 거야'\n하는 건\n점이 아니라 핑계다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_9",
+      "theme": "도전",
+      "quote": "넘어진 김에\n신발 끈 다시 묶고\n물도 한 모금 마셨다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "forest"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "도전_v50_10",
+      "theme": "도전",
+      "quote": "세상에서 제일 무거운 문은\n철문이 아니라\n'내일부터'라는 문이다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_11",
+      "theme": "도전",
+      "quote": "당신이 세상을 바꿀 수는 없어도,\n세상이 당신을 바꾸지 못하게\n버틸 수는 있다.",
+      "author": "파울로 코엘료",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "도전_v50_12",
+      "theme": "도전",
+      "quote": "날개가 부러진 새가 아니라면\n바람이 거셀수록\n더 높이 날아오른다.",
+      "author": "윈스턴 처칠",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "아침_v50_1",
+      "theme": "아침",
+      "quote": "눈은 떴는데\n영혼이 아직\n침대에 누워 있다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_2",
+      "theme": "아침",
+      "quote": "어젯밤의 다짐:\n'내일은 6시 기상!'\n오늘 아침의 나:\n'어젯밤 걔 누구야?'",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_3",
+      "theme": "아침",
+      "quote": "이불 밖은 위험한데\n월급날은\n이불 밖에 있더라.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_4",
+      "theme": "아침",
+      "quote": "아침에 일어나자마자\n거울 보고 한마디.\n'오늘도 잘 부탁한다.'",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_5",
+      "theme": "아침",
+      "quote": "커튼 틈으로\n햇살 한 줄기가\n내 하루를 깨운다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "아침_v50_6",
+      "theme": "아침",
+      "quote": "모닝커피 한 잔에\n사람 구실을\n다시 시작한다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_7",
+      "theme": "아침",
+      "quote": "어제 망친 하루도\n자고 일어나면\n새로고침이 된다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_8",
+      "theme": "아침",
+      "quote": "출근길 신호등이\n한 번에 초록불이면\n왠지 오늘 다 풀릴 것 같다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_9",
+      "theme": "아침",
+      "quote": "아침 밥상보다\n더 든든한 건\n'잘 다녀와' 한마디.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_10",
+      "theme": "아침",
+      "quote": "오늘 하루가\n대단하진 않아도\n괜히 기분 좋았으면.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "아침_v50_11",
+      "theme": "아침",
+      "quote": "어제는 이미 흘러간 강물이고,\n내일은 아직 오지 않은 바람이다.\n우리가 가진 건 지금 이 아침뿐이다.",
+      "author": "마더 테레사",
+      "imagekeywords": [
+        "sunrise",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_12",
+      "theme": "아침",
+      "quote": "해가 뜰 때마다\n세상은 우리에게\n다시 살아볼 기회를 건넨다.",
+      "author": "엘리너 루스벨트",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "사랑_v50_1",
+      "theme": "사랑",
+      "quote": "사랑한다는 말보다\n'밥 먹었어?'가\n더 자주 생각나는 사람.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_2",
+      "theme": "사랑",
+      "quote": "예쁜 걸 보면\n사진부터 찍는 이유.\n너한테 보여주고 싶어서.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_3",
+      "theme": "사랑",
+      "quote": "네가 웃으면\n별일 아닌 하루가\n기념일이 된다.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_4",
+      "theme": "사랑",
+      "quote": "바쁘다면서도\n네 카톡엔\n1초 만에 답장했다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "사랑_v50_5",
+      "theme": "사랑",
+      "quote": "보고 싶다는 말이\n목 끝까지 올라왔다가\n'잘 자'로 바뀌었다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "사랑_v50_6",
+      "theme": "사랑",
+      "quote": "완벽한 사람을 만난 게 아니라\n너를 만나고 나서\n하루가 좋아졌다.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_7",
+      "theme": "사랑",
+      "quote": "손잡고 걷는 길은\n왜 늘\n돌아올 때가 더 짧을까.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "사랑_v50_8",
+      "theme": "사랑",
+      "quote": "네가 내 편이라서\n세상이 좀 차가워도\n견딜 만했다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "rain"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_9",
+      "theme": "사랑",
+      "quote": "사랑은 거창한 약속이 아니라\n네 기분 나쁜 날\n말없이 맛있는 거 사 오는 일.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_10",
+      "theme": "사랑",
+      "quote": "수많은 사람 중에\n하필 너라서\n참 다행이다.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_11",
+      "theme": "사랑",
+      "quote": "자세히 보아야 예쁘다.\n오래 보아야 사랑스럽다.\n너도 그렇다.",
+      "author": "나태주",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_12",
+      "theme": "사랑",
+      "quote": "누군가를 깊이 사랑하면 힘을 얻고,\n누군가에게 깊이 사랑받으면\n용기를 얻는다.",
+      "author": "노자",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "가족_v50_1",
+      "theme": "가족",
+      "quote": "엄마의 '괜찮다'는\n한 번도 진짜로\n괜찮았던 적이 없다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_2",
+      "theme": "가족",
+      "quote": "전화 끊기 직전\n'돈은 있냐?'\n아빠식 사랑 고백.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_3",
+      "theme": "가족",
+      "quote": "집 밥이 그리운 날엔\n배가 고픈 게 아니라\n마음이 고픈 거더라.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_4",
+      "theme": "가족",
+      "quote": "어릴 땐 잔소리였던 말들이\n어른이 되고 나니\n전부 걱정이었다.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_5",
+      "theme": "가족",
+      "quote": "냉장고 가득 반찬을\n싸 보내시는 엄마.\n그 안에 사랑이 반이다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_6",
+      "theme": "가족",
+      "quote": "세상에서 제일 편한 말.\n'어디야? 얼른 들어와.'",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_7",
+      "theme": "가족",
+      "quote": "티격태격 싸우고도\n저녁 되면 '밥 먹어'\n부르는 게 가족이더라.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "가족_v50_8",
+      "theme": "가족",
+      "quote": "부모님 사진 속\n그 젊은 시절이\n나를 키우느라 다 갔다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "window"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "가족_v50_9",
+      "theme": "가족",
+      "quote": "아무 말 안 해도\n현관문 열면\n마음이 놓이는 곳.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "가족_v50_10",
+      "theme": "가족",
+      "quote": "있을 때 전화 한 통,\n그 짧은 3분이\n나중에 평생의 위로가 된다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_11",
+      "theme": "가족",
+      "quote": "가족이란 폭풍우 속의 피난처이자,\n지친 발걸음이 언제든\n돌아올 수 있는 항구다.",
+      "author": "마이클 J. 폭스",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_12",
+      "theme": "가족",
+      "quote": "어머니의 품은\n다정함으로 만들어져 있어\n아이는 그 안에서 가장 깊게 잠든다.",
+      "author": "빅토르 위고",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_1",
+      "theme": "관계",
+      "quote": "모두에게 좋은 사람이 되려다\n나한테만\n제일 나쁜 사람이 됐다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "관계_v50_2",
+      "theme": "관계",
+      "quote": "진짜 내 사람은\n잘될 때보다\n힘들 때 번호가 먼저 뜬다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "rain"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_3",
+      "theme": "관계",
+      "quote": "안 맞는 사람 붙잡고\n애쓰는 것보다\n잘 맞는 사람한테 잘하자.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "관계_v50_4",
+      "theme": "관계",
+      "quote": "오래 만났다고 가까운 게 아니라\n오래 안 봐도 어색하지 않은 게\n진짜 가까운 사이.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_5",
+      "theme": "관계",
+      "quote": "말을 예쁘게 하는 사람 곁엔\n이상하게\n좋은 일만 모이더라.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_6",
+      "theme": "관계",
+      "quote": "읽씹에 상처받지 말자.\n그 사람도 지금\n자기 인생 막느라 바쁘다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "관계_v50_7",
+      "theme": "관계",
+      "quote": "내 편이 단 한 명만 있어도\n인생은\n충분히 버틸 만하다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_8",
+      "theme": "관계",
+      "quote": "부탁할 때만 연락 오는 사람은\n친구가 아니라\n고객이다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "관계_v50_9",
+      "theme": "관계",
+      "quote": "고마우면 고맙다고,\n미안하면 미안하다고.\n관계는 그 두 마디로 지켜진다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "관계_v50_10",
+      "theme": "관계",
+      "quote": "만나고 돌아오는 길에\n기운이 빠지는 인연은\n이제 보내줄 때가 된 거다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "관계_v50_11",
+      "theme": "관계",
+      "quote": "사람은 누구에게나\n말하지 못한 슬픔 하나쯤은 품고 산다.\n그러니 만나는 모든 이에게 다정하라.",
+      "author": "이언 매클래런",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_12",
+      "theme": "관계",
+      "quote": "친구는 내 모든 결점을 알면서도\n여전히 나를 좋아해 주는\n세상에서 가장 기적 같은 사람이다.",
+      "author": "엘버트 허버드",
+      "imagekeywords": [
+        "coffee",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_1",
+      "theme": "저녁",
+      "quote": "퇴근길 노을이\n오늘따라 붉은 건\n수고했다고 박수 쳐주는 걸까.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_2",
+      "theme": "저녁",
+      "quote": "하루 종일 참았던 한숨을\n현관문 닫자마자\n길게 내쉬었다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "저녁_v50_3",
+      "theme": "저녁",
+      "quote": "오늘 저녁 메뉴:\n고민 40분,\n결국 늘 먹던 거.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "저녁_v50_4",
+      "theme": "저녁",
+      "quote": "해가 지고 나니\n낮엔 크게 보였던 걱정들이\n조금 작아져 있었다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_5",
+      "theme": "저녁",
+      "quote": "오늘도 완벽하진 않았지만\n어쨌든 여기까지\n무사히 도착했다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_6",
+      "theme": "저녁",
+      "quote": "저녁 7시 편의점 앞에서\n캔커피 하나 따며\n오늘 하루를 정산한다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_7",
+      "theme": "저녁",
+      "quote": "별일 없이 끝난 하루가\n사실은\n가장 감사한 하루다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_8",
+      "theme": "저녁",
+      "quote": "밤공기가 차가워질수록\n집으로 가는 발걸음이\n조금씩 빨라진다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "저녁_v50_9",
+      "theme": "저녁",
+      "quote": "오늘 못 끝낸 일은\n내일의 나에게\n정중히 인수인계했다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "저녁_v50_10",
+      "theme": "저녁",
+      "quote": "오늘 밤엔\n아무 생각 없이\n푹 잤으면 좋겠다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_11",
+      "theme": "저녁",
+      "quote": "하루를 마무리하며\n그날의 걱정은 그날에 두고 자라.\n내일은 내일의 빛이 감당할 것이다.",
+      "author": "랠프 월도 에머슨",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_12",
+      "theme": "저녁",
+      "quote": "밤하늘의 별은\n어둠이 내려와야 비로소\n제 빛을 드러낸다.",
+      "author": "마틴 루터 킹 주니어",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "휴식_v50_1",
+      "theme": "휴식",
+      "quote": "아무것도 안 하는 게 아니라\n지금 열심히\n쉬는 중이다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "휴식_v50_2",
+      "theme": "휴식",
+      "quote": "배터리도 10%면 충전하는데\n왜 내 마음은 1%까지\n버티려고만 했을까.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "휴식_v50_3",
+      "theme": "휴식",
+      "quote": "주말엔 알람을 끄고\n눈 떠지는 시간이\n곧 아침이다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "휴식_v50_4",
+      "theme": "휴식",
+      "quote": "잠깐 멈춘다고\n뒤처지는 거 아니다.\n숨 고르는 사람이 더 멀리 간다.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_5",
+      "theme": "휴식",
+      "quote": "따뜻한 물에 몸 담그고\n아무 연락도 안 받는 1시간.\n세상에서 제일 싼 호캉스.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "휴식_v50_6",
+      "theme": "휴식",
+      "quote": "열심히 산 날만큼이나\n잘 쉰 날도\n칭찬받아야 한다.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "휴식_v50_7",
+      "theme": "휴식",
+      "quote": "머리가 복잡할 땐\n답을 찾지 말고\n일단 낮잠부터 자자.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "rain"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "휴식_v50_8",
+      "theme": "휴식",
+      "quote": "가끔은 아무 계획 없이\n발길 닿는 카페에 앉는 게\n제일 완벽한 여행이다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_9",
+      "theme": "휴식",
+      "quote": "오늘의 목표:\n생산적이지 않아도\n죄책감 갖지 않기.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_10",
+      "theme": "휴식",
+      "quote": "숨 좀 돌리자.\n인생은 단거리 경주가 아니라\n산책이니까.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_11",
+      "theme": "휴식",
+      "quote": "쉬지 않고 활시위만 당기면\n활은 결국 부러진다.\n가끔은 시위를 풀어두어야 멀리 쏜다.",
+      "author": "오비디우스",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_12",
+      "theme": "휴식",
+      "quote": "잠시 멈춰 서서 숨을 고르는 시간은\n낭비가 아니라\n영혼이 몸을 따라잡는 시간이다.",
+      "author": "존 러벅",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_1",
+      "theme": "dawn_and_comfort",
+      "quote": "새벽 3시.\n괜찮은 척하던 낮의 내가\n슬슬 퇴근하는 시간.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "dawn_and_comfort_v50_2",
+      "theme": "dawn_and_comfort",
+      "quote": "남들 다 자는 새벽에\n혼자 깨어 있다고\n네 인생만 멈춘 건 아니다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_3",
+      "theme": "dawn_and_comfort",
+      "quote": "새벽에 떠오른 걱정들은\n대부분\n해 뜨면 80%는 거짓말이더라.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_4",
+      "theme": "dawn_and_comfort",
+      "quote": "울고 싶으면 울어도 돼.\n어른이라고 해서\n눈물샘까지 퇴사한 건 아니니까.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_5",
+      "theme": "dawn_and_comfort",
+      "quote": "지금 버티고 있는 것만으로도\n너는 이미\n충분히 대단한 일을 해내고 있다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_6",
+      "theme": "dawn_and_comfort",
+      "quote": "새벽 공기는 차갑지만\n그래서 오히려\n어지러운 마음이 맑아진다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_7",
+      "theme": "dawn_and_comfort",
+      "quote": "오늘 밤엔\n네가 너를\n제일 덜 혼냈으면 좋겠다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_8",
+      "theme": "dawn_and_comfort",
+      "quote": "긴 터널 같아 보여도\n터널의 유일한 특징은\n반드시 끝이 있다는 거다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_9",
+      "theme": "dawn_and_comfort",
+      "quote": "잠 안 오는 새벽엔\n내일 걱정 말고\n그냥 이불 따뜻함만 느끼자.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_10",
+      "theme": "dawn_and_comfort",
+      "quote": "아무도 몰라주는 눈물도\n결국엔 너를\n조금 더 깊은 사람으로 키운다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "night"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "dawn_and_comfort_v50_11",
+      "theme": "dawn_and_comfort",
+      "quote": "가장 어두운 시간에도\n기억하라.\n새벽은 언제나 밤의 끝에서 온다.",
+      "author": "빅토르 위고",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_12",
+      "theme": "dawn_and_comfort",
+      "quote": "아무리 긴 겨울이라도\n봄은 반드시\n자기 길을 찾아온다.",
+      "author": "할 볼랜드",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_1",
+      "theme": "위로",
+      "quote": "다 잘하려고 애쓰지 마.\n원래 인생은\n대충 해도 반은 간다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "위로_v50_2",
+      "theme": "위로",
+      "quote": "남들 속도에 맞추다 보면\n정작 내가 어디로 가는지\n잊어버린다.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "위로_v50_3",
+      "theme": "위로",
+      "quote": "오늘 좀 무너졌다고\n네가 약한 게 아니다.\n너무 오래 잘 버틴 거다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_4",
+      "theme": "위로",
+      "quote": "세상에서 제일 어려운 일:\n남에겐 관대하면서\n나한테만 엄격하지 않기.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "위로_v50_5",
+      "theme": "위로",
+      "quote": "꽃도 피는 계절이\n다 다른데,\n너라고 왜 남들과 같아야 해.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_6",
+      "theme": "위로",
+      "quote": "괜찮아.\n실수 한 번으로\n네 진심이 지워지진 않아.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_7",
+      "theme": "위로",
+      "quote": "어깨 힘 좀 빼.\n네가 다 짊어지지 않아도\n지구는 잘 돌아간다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "위로_v50_8",
+      "theme": "위로",
+      "quote": "지금 지친 건\n네가 게을러서가 아니라\n누구보다 진심이었기 때문이다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_9",
+      "theme": "위로",
+      "quote": "울고 난 뒤에\n배가 고파진다면\n마음이 다시 살아나고 있다는 신호다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_10",
+      "theme": "위로",
+      "quote": "당신은 지금도\n누군가에게는\n참 고마운 사람이다.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_11",
+      "theme": "위로",
+      "quote": "너무 애쓰지 마라.\n꽃이 피는 데는 꽃만의 시간이 있고,\n네가 피어날 시간도 분명 온다.",
+      "author": "랠프 월도 에머슨",
+      "imagekeywords": [
+        "flower",
+        "forest"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "위로_v50_12",
+      "theme": "위로",
+      "quote": "상처 없는 인생은 없다.\n다만 그 상처 사이로\n가장 따뜻한 빛이 스며들 뿐이다.",
+      "author": "레너드 코언",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "시작_v50_1",
+      "theme": "시작",
+      "quote": "늦었다고 생각할 때가\n진짜 늦은 건 맞지만,\n안 하는 것보단 천 배 빠르다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "시작_v50_2",
+      "theme": "시작",
+      "quote": "첫 페이지가 엉망이어도 괜찮아.\n원래 명작도\n초고는 다 어설프다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "시작_v50_3",
+      "theme": "시작",
+      "quote": "새 다이어리 첫 장에\n글씨 틀릴까 봐 망설이다가\n벌써 3월이 됐다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "시작_v50_4",
+      "theme": "시작",
+      "quote": "작게 시작해야\n오래 간다.\n거창한 계획은 3일 만에 지친다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "forest"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "시작_v50_5",
+      "theme": "시작",
+      "quote": "오늘이 내 남은 인생에서\n가장 젊은 날.\n그러니 뭐든 해볼 만하다.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "시작_v50_6",
+      "theme": "시작",
+      "quote": "어제의 내가 실패한 자리에서\n오늘의 나는\n경험치 +1로 다시 출발한다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "시작_v50_7",
+      "theme": "시작",
+      "quote": "바람이 불지 않으면\n노를 저으면 되고,\n길이 없으면 한 걸음 먼저 내디디면 된다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "시작_v50_8",
+      "theme": "시작",
+      "quote": "기분 전환이 필요할 땐\n방 구조만 살짝 바꿔도\n새 계절이 온 기분이다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "시작_v50_9",
+      "theme": "시작",
+      "quote": "망설임 끝에 내린 결정이\n나중에 돌아보면\n인생의 가장 좋은 턴이 되곤 한다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "시작_v50_10",
+      "theme": "시작",
+      "quote": "새로운 시작엔\n거창한 각오보다\n가벼운 호기심 하나면 충분하다.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "시작_v50_11",
+      "theme": "시작",
+      "quote": "앞으로 나아가는 비밀은\n단 하나,\n지금 바로 시작하는 것이다.",
+      "author": "마크 트웨인",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "시작_v50_12",
+      "theme": "시작",
+      "quote": "당신이 무엇이 될 수 있었을지\n꿈꾸기에\n너무 늦은 나이란 결코 없다.",
+      "author": "조지 엘리엇",
+      "imagekeywords": [
+        "sunrise",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_1",
+      "theme": "rainy_and_monday",
+      "quote": "월요일이 제일 신기한 점:\n일요일 밤에 눈 감았다 떴는데\n벌써 출근길이다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "rain"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_2",
+      "theme": "rainy_and_monday",
+      "quote": "비 오는 날엔\n파전에 막걸리도 좋지만\n그냥 아무 일 없이 쉬고 싶다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_3",
+      "theme": "rainy_and_monday",
+      "quote": "월요일 아침 출근길,\n내 표정은 이미\n금요일 저녁을 향해 있다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_4",
+      "theme": "rainy_and_monday",
+      "quote": "창문에 빗방울이\n주르륵 흐르는 날엔\n마음속 먼지도 같이 씻겨 내려간다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rainy_and_monday_v50_5",
+      "theme": "rainy_and_monday",
+      "quote": "우산 없는 날만 골라\n비가 오는 걸 보면\n하늘도 눈치가 좀 없다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "city"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_6",
+      "theme": "rainy_and_monday",
+      "quote": "월요일을 이기는\n가장 확실한 방법:\n점심 메뉴를 제일 맛있는 걸로 고르기.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "city"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_7",
+      "theme": "rainy_and_monday",
+      "quote": "비 오는 날의 빗소리는\n세상이 잠시\n'천천히 가도 돼' 속삭이는 소리.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "forest"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rainy_and_monday_v50_8",
+      "theme": "rainy_and_monday",
+      "quote": "비에 젖은 아스팔트 위로\n가로등 불빛이 번질 때,\n평범한 퇴근길도 영화가 된다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "city"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "rainy_and_monday_v50_9",
+      "theme": "rainy_and_monday",
+      "quote": "월요일을 버텨낸 것만으로도\n이번 주 절반은\n이미 성공이다.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_10",
+      "theme": "rainy_and_monday",
+      "quote": "비 내리는 오후엔\n따뜻한 커피 한 잔이\n작은 우산이 되어준다.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_11",
+      "theme": "rainy_and_monday",
+      "quote": "비가 내리지 않으면\n세상 어디에도\n무지개는 피어나지 않는다.",
+      "author": "돌리 파튼",
+      "imagekeywords": [
+        "rain",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_12",
+      "theme": "rainy_and_monday",
+      "quote": "폭풍우가 영원히 내리지는 않는다.\n구름 위에는 언제나\n맑은 하늘이 기다리고 있다.",
+      "author": "루이자 메이 올컷",
+      "imagekeywords": [
+        "rain",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_1",
+      "theme": "rest_and_reflection",
+      "quote": "행복은 거창한 곳에 있지 않다.\n내일 알람 안 맞춰도 되는 밤,\n딱 거기 있다.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rest_and_reflection_v50_2",
+      "theme": "rest_and_reflection",
+      "quote": "나이 들수록 깨닫는 것:\n특별한 날보다\n평온한 일상이 제일 귀하다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_3",
+      "theme": "rest_and_reflection",
+      "quote": "남의 시선 신경 쓰다 보면\n정작 내 인생의 주인공 자리를\n남한테 넘겨주게 된다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "rest_and_reflection_v50_4",
+      "theme": "rest_and_reflection",
+      "quote": "지나고 나면\n그때 그렇게 애태웠던 일들이\n별것 아니었던 적이 참 많다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_5",
+      "theme": "rest_and_reflection",
+      "quote": "인생에서 제일 잘한 투자:\n내 마음을 소모시키는 것들에서\n조용히 걸어 나온 일.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "rest_and_reflection_v50_6",
+      "theme": "rest_and_reflection",
+      "quote": "바다를 오래 보고 있으면\n마음속 파도도\n조금씩 잔잔해진다.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "rest_and_reflection_v50_7",
+      "theme": "rest_and_reflection",
+      "quote": "내가 나를 좋아해 주지 않으면\n세상 그 누가 와도\n빈자리가 채워지지 않는다.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "rest_and_reflection_v50_8",
+      "theme": "rest_and_reflection",
+      "quote": "가지지 못한 것 열 개보다\n이미 내 손에 있는 것 하나가\n오늘을 살게 한다.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rest_and_reflection_v50_9",
+      "theme": "rest_and_reflection",
+      "quote": "모든 질문에 지금 당장\n답이 나오지 않아도 괜찮다.\n살다 보면 시간표대로 풀린다.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_10",
+      "theme": "rest_and_reflection",
+      "quote": "조용히 차를 우려 마시는 10분.\n세상이 아무리 시끄러워도\n이 10분만큼은 온전히 내 것이다.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_11",
+      "theme": "rest_and_reflection",
+      "quote": "지금은 그 해답을 살 수 없기에\n질문 자체를 사랑하라.\n언젠가 어느 먼 날, 당신은 그 해답 속으로 살아 들어가게 될 것이다.",
+      "author": "라이너 마리아 릴케",
+      "imagekeywords": [
+        "window",
+        "forest"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "rest_and_reflection_v50_12",
+      "theme": "rest_and_reflection",
+      "quote": "행복은 우리가 쫓아가 잡는 나비가 아니라,\n잠시 고요히 앉아 있을 때\n어깨 위에 내려앉는 나비다.",
+      "author": "너새니얼 호손",
+      "imagekeywords": [
+        "flower",
+        "forest"
+      ],
+      "mood": "poetic"
     }
   ],
-  "version": "4.4.0"
+  "version": "5.0.0"
 }

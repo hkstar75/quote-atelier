@@ -1,13 +1,13 @@
 {
   "meta": {
-    "version": "4.4.0",
+    "version": "5.0.0",
     "language": "en",
-    "updatedAt": "2026-12-18",
-    "totalQuotes": 4030,
+    "updatedAt": "2026-12-21",
+    "totalQuotes": 4050,
     "previousQuotes": 393,
     "addedQuotes": 3391,
-    "verifiedAuthoredQuotes": 285,
-    "originalBlankAuthorQuotes": 3499,
+    "verifiedAuthoredQuotes": 278,
+    "originalBlankAuthorQuotes": 3772,
     "keywordPool": [
       "city",
       "coffee",
@@ -28,38 +28,38 @@
       "imagekeywords",
       "mood"
     ],
-    "qualityAuditedAt": "2026-12-18"
+    "qualityAuditedAt": "2026-12-21"
   },
   "themes": [
     {
       "id": "도전",
       "label": "Challenge",
-      "count": 347
+      "count": 348
     },
     {
       "id": "아침",
       "label": "Morning",
-      "count": 343
+      "count": 331
     },
     {
       "id": "사랑",
       "label": "Love",
-      "count": 344
+      "count": 347
     },
     {
       "id": "가족",
       "label": "Family",
-      "count": 341
+      "count": 350
     },
     {
       "id": "관계",
       "label": "Relationships",
-      "count": 339
+      "count": 343
     },
     {
       "id": "저녁",
       "label": "Evening",
-      "count": 337
+      "count": 346
     },
     {
       "id": "휴식",
@@ -74,22 +74,22 @@
     {
       "id": "위로",
       "label": "Comfort",
-      "count": 336
+      "count": 337
     },
     {
       "id": "시작",
       "label": "New Start",
-      "count": 329
+      "count": 334
     },
     {
       "id": "rainy_and_monday",
       "label": "Rainy Days & Mondays",
-      "count": 326
+      "count": 335
     },
     {
       "id": "rest_and_reflection",
       "label": "Rest & Reflection",
-      "count": 324
+      "count": 315
     }
   ],
   "moods": [
@@ -331,212 +331,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "도전,시작_i_2",
-      "theme": "도전",
-      "themes": [
-        "도전",
-        "시작"
-      ],
-      "quote": "Tear up yesterday's ruined canvas without regret.\nLuckily, a fresh sheet called today just arrived.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침_i_3",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Countless lights blur past the subway window.\nInside this train carrying everyone's morning, I start my engine too.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "window"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,시작_i_5",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "시작"
-      ],
-      "quote": "First sip of morning coffee:\nthe fog in my head lifts and the world snaps into focus.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn",
-        "ocean"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "도전_i_6",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "Fear is loudest before you open the door.\nOnce you step outside, the dawn breeze feels surprisingly crisp.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,도전_i_8",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "도전"
-      ],
-      "quote": "Untouched morning frost brings a pleasant spark of tension.\nAll right, let's get through today well.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "city",
-        "forest"
-      ],
-      "mood": "grayscale",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침_i_9",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "The crisp crackle at the edge of a fried egg—\nthis tiny peace is morning's only real luxury.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,시작,도전_i_12",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "시작",
-        "도전"
-      ],
-      "quote": "Just as you can't stop the sun from rising,\nyou can't stop your life from turning a new page.\nIf it's going to be written, I'll hold the pen myself.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "coffee",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,시작_i_14",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "시작"
-      ],
-      "quote": "Cool wind touching still-damp hair—\nthat familiar commute chill actually armors me up.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn",
-        "city"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "도전_i_15",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "More than the fear of walking an unknown road,\nit's the fear of standing still forever that moves me.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "dim",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침_i_16",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "I fold last night's tangled thoughts neatly with the blanket.\nToday's space is freshly reset.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "도전,시작_i_17",
-      "theme": "도전",
-      "themes": [
-        "도전",
-        "시작"
-      ],
-      "quote": "No need to stay down after a fall.\nNow that I know how to brush off the dust, next time I'll fall with better style.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "sunrise"
-      ],
-      "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "시작_i_18",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "Hesitating with a brush in front of a blank canvas—\nthe moment you draw the first stroke, fear vanishes.",
-      "author": "",
-      "imagekeywords": [
-        "coffee"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "아침,도전_i_19",
-      "theme": "아침",
-      "themes": [
-        "아침",
-        "도전"
-      ],
-      "quote": "Yesterday left a mountain of homework,\nyet I still defend one calm cup of morning coffee.\nThat small victory sets the tone for the whole day.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "저녁,위로_i_21",
       "theme": "저녁",
       "themes": [
@@ -587,22 +381,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "휴식_i_25",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "I shed the heavy coat and slip into the softest pajamas.\nFrom now on, it's safe to exist purely as myself.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "coffee",
-        "dawn"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "휴식,위로_i_26",
       "theme": "휴식",
       "themes": [
@@ -650,20 +428,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "휴식_i_29",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "That drowsy calm after a hot shower—\nevery sharp edge of the world feels sanded smooth.",
-      "author": "",
-      "imagekeywords": [
-        "ocean"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "위로_i_30",
       "theme": "위로",
       "themes": [
@@ -695,67 +459,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "위로_i_32",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "If tears are coming, don't hold them back.\nThey're the clearest way to rinse dust off the heart.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "window"
-      ],
-      "mood": "dim",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식_i_33",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "Lighting a favorite incense stick and zoning out at the rising smoke—\nwhat meditation could beat that?",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "ocean"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "저녁_i_34",
-      "theme": "저녁",
-      "themes": [
-        "저녁"
-      ],
-      "quote": "That split second when all the streetlights switch on at once—\nthe tension of the day flips right off with them.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "dawn"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "위로,휴식_i_35",
-      "theme": "위로",
-      "themes": [
-        "위로",
-        "휴식"
-      ],
-      "quote": "Pouring soft jazz like warm oil\nover joints that creaked from keeping up with everyone's gaze.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "저녁,위로_i_36",
       "theme": "저녁",
       "themes": [
@@ -770,37 +473,6 @@
         "dawn"
       ],
       "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식_i_37",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "Giggling mindlessly at a silly variety show—\nemptying your head is a real talent too.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "flower",
-        "coffee"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식,위로_i_38",
-      "theme": "휴식",
-      "themes": [
-        "휴식",
-        "위로"
-      ],
-      "quote": "The heaviest thing in the world is tired eyelids.\nStop resisting and gladly surrender to the dark.",
-      "author": "",
-      "imagekeywords": [
-        "night"
-      ],
-      "mood": "grayscale",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -821,36 +493,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "위로_i_40",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "If your heart has truly hit rock bottom,\nthe only direction left is pushing off it upward.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "sunrise"
-      ],
-      "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "휴식,저녁_i_41",
-      "theme": "휴식",
-      "themes": [
-        "휴식",
-        "저녁"
-      ],
-      "quote": "I stuff today's drained battery haphazardly under the blanket.\nTomorrow's me will figure out the charging.",
-      "author": "",
-      "imagekeywords": [
-        "night"
-      ],
-      "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "가족,사랑_i_42",
       "theme": "가족",
       "themes": [
@@ -867,21 +509,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "사랑_i_43",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "My universe without you is unbearably quiet.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "dim",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "관계_i_44",
       "theme": "관계",
       "themes": [
@@ -894,22 +521,6 @@
         "forest"
       ],
       "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑_i_45",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "Love looks not with the eyes, but with the mind.",
-      "author": "William Shakespeare",
-      "imagekeywords": [
-        "flower",
-        "ocean",
-        "sunrise"
-      ],
-      "mood": "bloom",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -946,52 +557,6 @@
       "source": "aethetic_quote_maker_v3"
     },
     {
-      "id": "관계_i_48",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "The miracle of two complete strangers dropping anchor in each other's worlds.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "flower"
-      ],
-      "mood": "contrast",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "가족,사랑_i_49",
-      "theme": "가족",
-      "themes": [
-        "가족",
-        "사랑"
-      ],
-      "quote": "A giant fence that takes my side with no conditions.\nThe word 'home' always carries a heavy, quiet relief.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "city"
-      ],
-      "mood": "warm",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑_i_50",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "The number I swore I deleted\ncomes back alive in my fingertips on a tipsy dawn.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "night"
-      ],
-      "mood": "vignette",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
       "id": "관계_i_51",
       "theme": "관계",
       "themes": [
@@ -1004,20 +569,6 @@
         "coffee"
       ],
       "mood": "soft",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑_i_52",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "If you would be loved, love and be lovable.",
-      "author": "Benjamin Franklin",
-      "imagekeywords": [
-        "flower"
-      ],
-      "mood": "contrast",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -1081,21 +632,6 @@
         "flower"
       ],
       "mood": "bloom",
-      "source": "aethetic_quote_maker_v3"
-    },
-    {
-      "id": "사랑,관계_i_57",
-      "theme": "사랑",
-      "themes": [
-        "사랑",
-        "관계"
-      ],
-      "quote": "Only when I can love your missing pieces too\ndo we finally become 'us.'",
-      "author": "",
-      "imagekeywords": [
-        "flower"
-      ],
-      "mood": "soft",
       "source": "aethetic_quote_maker_v3"
     },
     {
@@ -1217,21 +753,6 @@
         "coffee"
       ],
       "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rainy_m_i_103",
-      "theme": "rainy_and_monday",
-      "themes": [
-        "rainy_and_monday"
-      ],
-      "quote": "Life isn't about waiting for the storm to pass;\nit's about learning to dance in the rain.",
-      "author": "Victor Hugo",
-      "imagekeywords": [
-        "rain",
-        "sunrise"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -1655,21 +1176,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "dawn_c_i_107",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Stop being such a harsh critic of yourself.\nToday easily earned at least\nfour and a half stars.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
       "id": "dawn_c_i_108",
       "theme": "dawn_and_comfort",
       "themes": [
@@ -1745,51 +1251,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "dawn_c_i_113",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "When the dawn sky fades violet to pink,\nmy tight mood softens\nin the exact same gradient.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "sunrise"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_114",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Flowers blooming quietly where nobody watches\nare usually the sturdiest ones.",
-      "author": "",
-      "imagekeywords": [
-        "flower",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_115",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Today's mistake is tomorrow's story.\nCall it an early deposit\nfor a future laugh.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "dawn_c_i_116",
       "theme": "dawn_and_comfort",
       "themes": [
@@ -1820,126 +1281,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "dawn_c_i_118",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "On rough days, skip forced positivity.\nSaying 'yeah, today was tough'\nis honest healing too.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "dawn"
-      ],
-      "mood": "grayscale",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_119",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Your pace isn't wrong.\nThe earth never rushes its seasons—\nyour season is on the way too.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_120",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "A tired heart doesn't need grand advice—\njust a warm cup\nand one gentle 'you're okay.'",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_121",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "The deeper the night gets,\nthe more a tiny desk lamp\nfeels like a lighthouse.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "vignette",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_122",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Whatever got worn down comparing yourself today,\nlet the dawn dew\ngently rinse it clean.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "flower"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_123",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Look up from where you stumbled,\nand you'll spot clouds you never noticed\nwhile standing tall.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "dawn_c_i_124",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "Tomorrow morning's you will smile again\nbecause tonight's you\nheld on softly.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_100",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Rest isn't laziness—\nit's the smartest strategy\nfor catching your breath before the next leap.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "window"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "rest_r_i_101",
       "theme": "rest_and_reflection",
       "themes": [
@@ -1952,21 +1293,6 @@
         "rain"
       ],
       "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_102",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "All of humanity's problems stem from our inability to sit quietly in a room alone.",
-      "author": "Blaise Pascal",
-      "imagekeywords": [
-        "window",
-        "ocean"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -1985,21 +1311,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "rest_r_i_104",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "A car that never parks eventually overheats.\nHumans need to pull over\nand let the engine cool too.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "ocean"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "rest_r_i_105",
       "theme": "rest_and_reflection",
       "themes": [
@@ -2012,81 +1323,6 @@
         "dawn"
       ],
       "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_106",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Reflection isn't heavy philosophy—\nit's staring out the window for five minutes\nwhile your coffee cools.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_107",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "I should know myself best,\nyet I keep forgetting\nto ask how I'm doing.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_108",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Know thyself.",
-      "author": "Socrates",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_109",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "A pause is the white space\nthat makes the next sentence of life\nreadable and bright.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_110",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Being busy can look impressive,\nbut having breathing room is real grace.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "sunrise"
-      ],
-      "mood": "vignette",
       "source": "expanded_v2"
     },
     {
@@ -2105,66 +1341,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "rest_r_i_112",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Trees drop their leaves in winter\nnot out of defeat,\nbut out of wisdom for spring.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "grayscale",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_113",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "In quiet midnight talks with yourself,\nthere's no need for excuses\nor polite small talk.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_114",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Some flowers only show up when you walk slow.\nPause and wave to the season\nyou almost sprinted past.",
-      "author": "",
-      "imagekeywords": [
-        "flower",
-        "forest"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_115",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Happiness is not a destination, it is a way of life.",
-      "author": "Margaret Lee Runbeck",
-      "imagekeywords": [
-        "ocean",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "rest_r_i_116",
       "theme": "rest_and_reflection",
       "themes": [
@@ -2177,81 +1353,6 @@
         "city"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_117",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "The moon shines clear only on still water.\nLet your ripples settle for a while.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "night"
-      ],
-      "mood": "vignette",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_118",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Match everyone else's speed\nand you forget where your own feet are.\nRest without a map sometimes.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "ocean"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_119",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "One page of a book, one warm sip of tea,\nand an afternoon asking nothing of you—\npurest luxury.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_120",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "The past is a film that ended;\nthe future is only a trailer.\nEnjoy the scene playing right now.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "window"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_121",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Letting go is harder than collecting,\nbut empty space is where fresh breeze enters.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -2270,36 +1371,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "rest_r_i_123",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "The silence at day's end\nis a quiet sign\nyou made peace with the world today.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "ocean"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "rest_r_i_124",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "Instead of 'do better,' today's goal was 'feel at ease.'\nMission joyfully accomplished.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
       "id": "아침_i_100",
       "theme": "아침",
       "themes": [
@@ -2315,141 +1386,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "아침_i_101",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Waking up counts as clearing\nquest number one of the day.\nReward: warm coffee.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_102",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Each morning we are born again.\nWhat we do today\nis what matters most.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_103",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "When sunlight sneaks between the curtains,\neven the laziest blanket surrenders.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "sunrise"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_104",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Crisp morning air wakes your mood\neven before cold water touches your face.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "forest"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_105",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "The smell of toast alone\nturns an ordinary Tuesday\ninto an indie movie opening.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_106",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Hope yesterday's fatigue dried off overnight.\nStarting fresh and crisp today.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "dawn"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_107",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "The 7 AM subway is a curious planet\nwhere everyone is half-asleep\nyet quietly conquering life.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "dawn"
-      ],
-      "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_108",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Early birds may be tired,\nbut dawn's quiet stillness\nis a bonus only they get to keep.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "city"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_109",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Morning routines don't need to be fancy:\na glass of water, a big stretch,\nand a polite 'let's do well today.'",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "아침_i_110",
       "theme": "아침",
       "themes": [
@@ -2460,96 +1396,6 @@
       "imagekeywords": [
         "sunrise",
         "forest"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_111",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Birdsong drifting through an open window—\ntoday's very first free concert.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "forest"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_112",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Messy hair? No problem.\nToday's featured aesthetic is 'effortlessly human.'",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "coffee"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_113",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Every morning sky paints a new color—\nproof that no two days\nare ever truly identical.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "ocean"
-      ],
-      "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_114",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "One patch of sunlight across the desk\nturns the plainest morning into art.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_115",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Five unhurried minutes before stepping out\nchanges the face you wear all day.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_116",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Last night's worries looked much smaller\nin the morning light.\nThat's the quiet power of dawn.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "window"
       ],
       "mood": "contrast",
       "source": "expanded_v2"
@@ -2582,21 +1428,6 @@
         "sunrise"
       ],
       "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "아침_i_119",
-      "theme": "아침",
-      "themes": [
-        "아침"
-      ],
-      "quote": "Lose an hour in the morning, and you will spend all day looking for it.",
-      "author": "Richard Whately",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -2660,21 +1491,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "도전_i_100",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "The only thing we have to fear\nis fear itself.",
-      "author": "Franklin D. Roosevelt",
-      "imagekeywords": [
-        "sunrise",
-        "forest"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
       "id": "도전_i_101",
       "theme": "도전",
       "themes": [
@@ -2702,21 +1518,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "도전_i_103",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "The biggest risk is not taking any risk.",
-      "author": "Mark Zuckerberg",
-      "imagekeywords": [
-        "city",
-        "sunrise"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -2780,21 +1581,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "도전_i_108",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "I have not failed. I've just found 10,000 ways that won't work.",
-      "author": "Thomas Edison",
-      "imagekeywords": [
-        "city",
-        "night"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "도전_i_109",
       "theme": "도전",
       "themes": [
@@ -2837,21 +1623,6 @@
         "rain"
       ],
       "mood": "vignette",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "도전_i_112",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "Impossible is a word to be found\nonly in the dictionary of fools.",
-      "author": "Napoleon Bonaparte",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -2972,21 +1743,6 @@
         "coffee"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "도전_i_121",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "A journey of a thousand miles begins with a single step.",
-      "author": "Laozi",
-      "imagekeywords": [
-        "forest",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -3185,21 +1941,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "시작_i_110",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "The future depends on what you do today.",
-      "author": "Mahatma Gandhi",
-      "imagekeywords": [
-        "sunrise",
-        "window"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "시작_i_111",
       "theme": "시작",
       "themes": [
@@ -3317,21 +2058,6 @@
         "forest"
       ],
       "mood": "bloom",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "시작_i_119",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "Whether you think you can, or you think you can't—you're right.",
-      "author": "Henry Ford",
-      "imagekeywords": [
-        "city",
-        "sunrise"
-      ],
-      "mood": "contrast",
       "source": "expanded_v2"
     },
     {
@@ -3467,21 +2193,6 @@
         "city"
       ],
       "mood": "dim",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "저녁_i_104",
-      "theme": "저녁",
-      "themes": [
-        "저녁"
-      ],
-      "quote": "A day's ending doesn't need fireworks.\nOne warm dinner is plenty.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
       "source": "expanded_v2"
     },
     {
@@ -3875,21 +2586,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "위로_i_106",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "Sometimes it's completely okay to end the day\nwith nothing neatly solved.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
       "id": "위로_i_107",
       "theme": "위로",
       "themes": [
@@ -3917,21 +2613,6 @@
         "coffee"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "위로_i_109",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "Just as rain packs the earth firmer,\na good cry quietly steadies the heart.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "forest"
-      ],
-      "mood": "dim",
       "source": "expanded_v2"
     },
     {
@@ -4127,21 +2808,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "위로_i_123",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "Every day you endure quietly pins\na tiny medal onto your heart.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "sunrise"
-      ],
-      "mood": "vignette",
       "source": "expanded_v2"
     },
     {
@@ -4655,21 +3321,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "가족_i_108",
-      "theme": "가족",
-      "themes": [
-        "가족"
-      ],
-      "quote": "The family is one of nature's masterpieces.",
-      "author": "George Santayana",
-      "imagekeywords": [
-        "forest",
-        "flower"
-      ],
-      "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
       "id": "가족_i_109",
       "theme": "가족",
       "themes": [
@@ -5075,21 +3726,6 @@
       "source": "expanded_v2"
     },
     {
-      "id": "사랑_i_111",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "Love is composed of a single soul inhabiting two bodies.",
-      "author": "Aristotle",
-      "imagekeywords": [
-        "night",
-        "flower"
-      ],
-      "mood": "contrast",
-      "source": "expanded_v2"
-    },
-    {
       "id": "사랑_i_112",
       "theme": "사랑",
       "themes": [
@@ -5447,21 +4083,6 @@
         "dawn"
       ],
       "mood": "warm",
-      "source": "expanded_v2"
-    },
-    {
-      "id": "관계_i_111",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "Hurtful words have no blades,\nyet they don't come with erasers either.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "window"
-      ],
-      "mood": "grayscale",
       "source": "expanded_v2"
     },
     {
@@ -6722,21 +5343,6 @@
         "sunrise"
       ],
       "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
-      "id": "challenge_v4_72",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "Drop the need to look cool starting,\nand weirdly enough,\nyou can start today.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "coffee"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -9590,21 +8196,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "challenge_v4_263",
-      "theme": "도전",
-      "themes": [
-        "도전"
-      ],
-      "quote": "I read a line from my notebook out loud today.\nHearing it in my own voice\nmade it suddenly sound doable.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "coffee"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
       "id": "challenge_v4_264",
       "theme": "도전",
       "themes": [
@@ -10900,22 +9491,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "comfort_v4_55",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "When you're completely drained,\ndon't force cheerful affirmations.\nAdmitting 'today was genuinely hard' feels far more honest.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window",
-        "rain"
-      ],
-      "mood": "grayscale",
-      "source": "curated_v4"
-    },
-    {
       "id": "comfort_v4_56",
       "theme": "위로",
       "themes": [
@@ -11005,21 +9580,6 @@
         "night"
       ],
       "mood": "vignette",
-      "source": "curated_v4"
-    },
-    {
-      "id": "comfort_v4_62",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "Even the silence when you couldn't find the right words\nwas an honest answer.\nNobody is articulate in every season.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "curated_v4"
     },
     {
@@ -12033,21 +10593,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "comfort_v4_129",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "When your inner critic gets loud,\nask if you'd ever say those exact words to your dearest friend.\nIf you wouldn't, don't say them to yourself either.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "window"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "comfort_v4_130",
       "theme": "위로",
       "themes": [
@@ -12107,21 +10652,6 @@
         "window"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "comfort_v4_134",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "When the world demands an instant answer,\ngive yourself room to say, 'Let me think about it.'\nSlower choices tend to bruise us less.",
-      "author": "",
-      "imagekeywords": [
-        "forest",
-        "window"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -13094,21 +11624,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "comfort_v4_199",
-      "theme": "위로",
-      "themes": [
-        "위로"
-      ],
-      "quote": "Walking down your quiet street through cold night air,\nboth hands tucked deep into warm coat pockets—\nsomehow it feels enough to forgive the whole day.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "city"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -15829,21 +14344,6 @@
         "window"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "dawn_v4_100",
-      "theme": "dawn_and_comfort",
-      "themes": [
-        "dawn_and_comfort"
-      ],
-      "quote": "If life really is a marathon,\nsurely we're allowed to sit beside the water table,\ndrink two paper cups, and watch the clouds for a bit.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "forest"
-      ],
-      "mood": "bloom",
       "source": "curated_v4"
     },
     {
@@ -20757,21 +19257,6 @@
         "night"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "evening_v4_149",
-      "theme": "저녁",
-      "themes": [
-        "저녁"
-      ],
-      "quote": "The split second my phone auto-connects to home Wi-Fi,\nmy inner peace hits full bars\neven faster than the signal.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "night"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -26011,21 +24496,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "family_v4_216",
-      "theme": "가족",
-      "themes": [
-        "가족"
-      ],
-      "quote": "I started counting on my fingers how many meals\nI might still share with my parents, and had to stop.\nI will not ration my tenderness in the seasons we have left.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "dawn"
-      ],
-      "mood": "vignette",
-      "source": "curated_v4"
-    },
-    {
       "id": "family_v4_217",
       "theme": "가족",
       "themes": [
@@ -27997,21 +26467,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "love_v4_62",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "I hope this sweet tension between us\nlingers just a little longer\nbefore gently turning into love.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "love_v4_63",
       "theme": "사랑",
       "themes": [
@@ -29534,21 +27989,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "love_v4_164",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "Whenever you laugh,\nI fall under the sweetest illusion\nthat nothing bad could ever happen in this world.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
       "id": "love_v4_165",
       "theme": "사랑",
       "themes": [
@@ -30690,21 +29130,6 @@
         "window"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "love_v4_241",
-      "theme": "사랑",
-      "themes": [
-        "사랑"
-      ],
-      "quote": "I may not be good with grand speeches,\nbut standing right there whenever you look back—\nthat's the most honest love I can give.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "forest"
-      ],
-      "mood": "contrast",
       "source": "curated_v4"
     },
     {
@@ -39446,22 +37871,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rainy_v4_238",
-      "theme": "rainy_and_monday",
-      "themes": [
-        "rainy_and_monday"
-      ],
-      "quote": "Carried my umbrella all morning only for the sun to burst out.\nA little clunky to tote around now,\nbut the happiest wasted effort there is.",
-      "author": "",
-      "imagekeywords": [
-        "rain",
-        "sunrise",
-        "city"
-      ],
-      "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
       "id": "rainy_v4_239",
       "theme": "rainy_and_monday",
       "themes": [
@@ -39891,22 +38300,6 @@
         "window"
       ],
       "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rainy_v4_266",
-      "theme": "rainy_and_monday",
-      "themes": [
-        "rainy_and_monday"
-      ],
-      "quote": "Monday isn't trying to defeat you—\nit's just a weekly rehearsal\nin how gracefully you can begin again.",
-      "author": "",
-      "imagekeywords": [
-        "dawn",
-        "sunrise",
-        "ocean"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -40396,21 +38789,6 @@
         "night"
       ],
       "mood": "contrast",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rel_v4_25",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "Drawing a boundary isn't pushing someone away.\nIt's a quiet kindness that says:\n\"Here is where I can keep loving you without resenting you.\"",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -40939,21 +39317,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rel_v4_61",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "\"I've got today, you get next time\"—\nno mental spreadsheets, no quiet scorekeeping.\nYou can measure a bond's health right on the receipt.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "night"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "rel_v4_62",
       "theme": "관계",
       "themes": [
@@ -41299,21 +39662,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rel_v4_85",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "Being able to say \"I really want spicy rice cakes tonight\"\nwithout checking the mood first—\ntrue closeness lives in unedited small cravings.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "night"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "rel_v4_86",
       "theme": "관계",
       "themes": [
@@ -41369,21 +39717,6 @@
       "imagekeywords": [
         "rain",
         "sunrise"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rel_v4_90",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "Standing in the sea breeze saying barely ten words,\nand both thinking, \"that was the best day.\"\nEase is affection's deepest dialect.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "dawn"
       ],
       "mood": "soft",
       "source": "curated_v4"
@@ -42724,21 +41057,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rel_v4_180",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "Feeling pure pride when a friend rises\nmeans you never viewed them as a rival—\nonly as part of your own joy.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "flower"
-      ],
-      "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
       "id": "rel_v4_181",
       "theme": "관계",
       "themes": [
@@ -43456,21 +41774,6 @@
         "rain"
       ],
       "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rel_v4_229",
-      "theme": "관계",
-      "themes": [
-        "관계"
-      ],
-      "quote": "Only open hands can welcome the next good soul.\nClutching last year's expired ticket\nwill make you miss the train pulling in right now.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "warm",
       "source": "curated_v4"
     },
     {
@@ -46155,21 +44458,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_122",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "Clearing the clutter from my desk\nopened up an unexpected square meter\nof breathing room inside my head.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "coffee"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_123",
       "theme": "휴식",
       "themes": [
@@ -46580,21 +44868,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_150",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "Stars only appear when you step away from city glare.\nInner peace works the same way—\nit shines once you take one quiet step back.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "city"
-      ],
-      "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_151",
       "theme": "휴식",
       "themes": [
@@ -46923,21 +45196,6 @@
         "sunrise"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rest_v4_173",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "Everyone says life is a marathon,\nyet they sprint like it's a hundred-meter dash.\nI'll be lingering at the water station, thanks.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "dawn"
-      ],
-      "mood": "contrast",
       "source": "curated_v4"
     },
     {
@@ -47487,21 +45745,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_210",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "The low hum of the refrigerator you never hear by day—\na gentle white noise reminding you\nthat the house is keeping watch tonight.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window"
-      ],
-      "mood": "grayscale",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_211",
       "theme": "휴식",
       "themes": [
@@ -47918,21 +46161,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "rest_v4_238",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "When the low murmur of a coffee shop becomes gentle static—\nthe exact sweet spot where you're alone without being lonely,\nand around people without being drained.",
-      "author": "",
-      "imagekeywords": [
-        "coffee",
-        "city"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "rest_v4_239",
       "theme": "휴식",
       "themes": [
@@ -48265,21 +46493,6 @@
         "sunrise"
       ],
       "mood": "bloom",
-      "source": "curated_v4"
-    },
-    {
-      "id": "rest_v4_261",
-      "theme": "휴식",
-      "themes": [
-        "휴식"
-      ],
-      "quote": "Guarding your peace takes a touch of gentle selfishness.\nJust for today,\nput your own quiet first.",
-      "author": "",
-      "imagekeywords": [
-        "ocean",
-        "window"
-      ],
-      "mood": "soft",
       "source": "curated_v4"
     },
     {
@@ -50846,21 +49059,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "restref_v4_154",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "One underrated perk of being an adult:\nwalking home with a slice of cake on a rough Tuesday\nwithout needing a single birthday to justify it.",
-      "author": "",
-      "imagekeywords": [
-        "city",
-        "coffee"
-      ],
-      "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
       "id": "restref_v4_155",
       "theme": "rest_and_reflection",
       "themes": [
@@ -51807,21 +50005,6 @@
         "rain"
       ],
       "mood": "warm",
-      "source": "curated_v4"
-    },
-    {
-      "id": "restref_v4_218",
-      "theme": "rest_and_reflection",
-      "themes": [
-        "rest_and_reflection"
-      ],
-      "quote": "A night where you can quietly approve of yourself\nwithout waiting for anyone's applause—\nmaybe growing up is simply learning to hold that hush.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "dawn"
-      ],
-      "mood": "grayscale",
       "source": "curated_v4"
     },
     {
@@ -53192,21 +51375,6 @@
         "window"
       ],
       "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
-      "id": "start_v4_38",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "Like naming a brand-new folder,\nI want to give the next season of my life\na name that makes me smile.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "flower"
-      ],
-      "mood": "bloom",
       "source": "curated_v4"
     },
     {
@@ -55893,22 +54061,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "start_v4_216",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "Tidying my desk before going to sleep.\nA quiet kindness left behind\nso tomorrow's me can start with ease.",
-      "author": "",
-      "imagekeywords": [
-        "night",
-        "window",
-        "coffee"
-      ],
-      "mood": "dim",
-      "source": "curated_v4"
-    },
-    {
       "id": "start_v4_217",
       "theme": "시작",
       "themes": [
@@ -56044,21 +54196,6 @@
       "source": "curated_v4"
     },
     {
-      "id": "start_v4_226",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "Whether you have the talent or not\nis a sealed envelope\nonly opened by the person who begins.",
-      "author": "",
-      "imagekeywords": [
-        "window",
-        "dawn"
-      ],
-      "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
       "id": "start_v4_227",
       "theme": "시작",
       "themes": [
@@ -56191,21 +54328,6 @@
         "ocean"
       ],
       "mood": "soft",
-      "source": "curated_v4"
-    },
-    {
-      "id": "start_v4_236",
-      "theme": "시작",
-      "themes": [
-        "시작"
-      ],
-      "quote": "Whenever 'Who am I to try?' whispers in my ear,\nI answer back, 'Well, why not me?'\nTurns out, it's a pretty good reply.",
-      "author": "",
-      "imagekeywords": [
-        "sunrise",
-        "city"
-      ],
-      "mood": "contrast",
       "source": "curated_v4"
     },
     {
@@ -58920,7 +57042,1591 @@
       "quote": "Sometimes the wisest answer\nis deciding nothing at all\nand just looking up at the sky.",
       "author": "",
       "source": "curated_v4_4_sns_poem"
+    },
+    {
+      "id": "도전_v50_1",
+      "theme": "도전",
+      "quote": "In the time you spent\nwondering whether to try,\nyou could already be halfway there.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "도전_v50_2",
+      "theme": "도전",
+      "quote": "Waiting until I was ready\nwas just a polite way\nof never starting.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_3",
+      "theme": "도전",
+      "quote": "They told me it was impossible.\nI gave up.\nA year later, they were doing it.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_4",
+      "theme": "도전",
+      "quote": "Too scared to fail,\nI did nothing—\nand that became my biggest failure.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "sunrise"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "도전_v50_5",
+      "theme": "도전",
+      "quote": "Being nervous does not mean you lost.\nDoing it while nervous\nis how you win.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "도전_v50_6",
+      "theme": "도전",
+      "quote": "The tree did not fall\non the eleventh swing alone—\nthe first ten shook its roots.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "도전_v50_7",
+      "theme": "도전",
+      "quote": "One centimeter forward a day\nlooks invisible tonight,\nbut unrecognizable a year from now.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "도전_v50_8",
+      "theme": "도전",
+      "quote": "Saying \"it will never work\"\nwithout trying once\nis not foresight—it is an excuse.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_9",
+      "theme": "도전",
+      "quote": "Since I already fell,\nI retied my laces,\ntook a breath, and stood back up.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "forest"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "도전_v50_10",
+      "theme": "도전",
+      "quote": "The heaviest door in the world\nis not made of iron—\nit is the one labeled \"Tomorrow.\"",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "도전_v50_11",
+      "theme": "도전",
+      "quote": "You may not be able to change the world,\nbut you can refuse\nto let the world change who you are.",
+      "author": "Paulo Coelho",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "도전_v50_12",
+      "theme": "도전",
+      "quote": "Kites rise highest\nagainst the wind,\nnot with it.",
+      "author": "Winston Churchill",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "아침_v50_1",
+      "theme": "아침",
+      "quote": "My eyes are open,\nbut my soul is still\nasleep under the blanket.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_2",
+      "theme": "아침",
+      "quote": "Me at midnight:\n\"Up at 6 a.m. sharp!\"\nMe at 6 a.m.:\n\"Who even was that stranger?\"",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_3",
+      "theme": "아침",
+      "quote": "Outside the blanket is dangerous,\nyet payday\ninsists on living out there.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_4",
+      "theme": "아침",
+      "quote": "First look in the mirror\nevery morning:\n\"Let us take good care of each other today.\"",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_5",
+      "theme": "아침",
+      "quote": "A single ribbon of morning sun\nslips past the curtain\nand gently wakes my day.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "아침_v50_6",
+      "theme": "아침",
+      "quote": "One cup of morning coffee,\nand I officially resume\nbeing a functional human.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "아침_v50_7",
+      "theme": "아침",
+      "quote": "Even a day you ruined yesterday\ngets a clean refresh\nthe moment you wake up.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_8",
+      "theme": "아침",
+      "quote": "When the crosswalk turns green\nthe second I arrive,\nit feels like today is on my side.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_9",
+      "theme": "아침",
+      "quote": "Warmer than any breakfast\nis simply hearing someone say,\n\"Have a good day.\"",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_10",
+      "theme": "아침",
+      "quote": "Today does not need to be grand—\nI just hope it feels\nquietly good.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "아침_v50_11",
+      "theme": "아침",
+      "quote": "Yesterday is gone, tomorrow has not yet come.\nWe have only today.\nLet us begin.",
+      "author": "Mother Teresa",
+      "imagekeywords": [
+        "sunrise",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "아침_v50_12",
+      "theme": "아침",
+      "quote": "With the new day\ncomes new strength\nand new thoughts.",
+      "author": "Eleanor Roosevelt",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "사랑_v50_1",
+      "theme": "사랑",
+      "quote": "Someone who makes you ask\n\"Did you eat?\"\neven more often than \"I love you.\"",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_2",
+      "theme": "사랑",
+      "quote": "The real reason I take photos\nof every pretty sky:\nI want to show you.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_3",
+      "theme": "사랑",
+      "quote": "When you laugh,\nan ordinary Tuesday\nquietly becomes a holiday.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_4",
+      "theme": "사랑",
+      "quote": "I swore I was swamped all day,\nyet I answered your message\nin under a second.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "사랑_v50_5",
+      "theme": "사랑",
+      "quote": "\"I miss you\" rose all the way\nto my lips,\nand left softly as \"Good night.\"",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "사랑_v50_6",
+      "theme": "사랑",
+      "quote": "I did not meet someone flawless;\nI met you,\nand suddenly my days felt bright.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_7",
+      "theme": "사랑",
+      "quote": "Why does the walk holding your hand\nalways feel twice as short\non the way back?",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "사랑_v50_8",
+      "theme": "사랑",
+      "quote": "Because you are on my side,\neven a cold world\nfelt warm enough to bear.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "rain"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_9",
+      "theme": "사랑",
+      "quote": "Love is rarely a grand vow—\nit is quietly bringing your favorite snack\non your worst day.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_10",
+      "theme": "사랑",
+      "quote": "Out of everyone in this wide world,\nI am endlessly glad\nit turned out to be you.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_11",
+      "theme": "사랑",
+      "quote": "Look closely, and it is pretty.\nLook long, and it is lovely.\nSo are you.",
+      "author": "Na Tae-joo",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "사랑_v50_12",
+      "theme": "사랑",
+      "quote": "Being deeply loved by someone gives you strength,\nwhile loving someone deeply\ngives you courage.",
+      "author": "Lao Tzu",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "가족_v50_1",
+      "theme": "가족",
+      "quote": "Every time Mom said \"I am fine,\"\nshe was only making sure\nI would not worry.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_2",
+      "theme": "가족",
+      "quote": "Right before hanging up:\n\"Do you have enough money?\"\nDad’s only way of saying I love you.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_3",
+      "theme": "가족",
+      "quote": "On days I crave a home-cooked meal,\nit is never my stomach that is empty—\nit is my heart.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_4",
+      "theme": "가족",
+      "quote": "Everything that sounded like nagging\nwhen I was young\nturned out to be pure love.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_5",
+      "theme": "가족",
+      "quote": "Mom packs container after container\nof side dishes—\nhalf of every box is love.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_6",
+      "theme": "가족",
+      "quote": "The most comforting sentence\nin the entire world:\n\"Where are you? Come home soon.\"",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_7",
+      "theme": "가족",
+      "quote": "We argue all afternoon,\nand by dinner someone still calls out,\n\"Come eat.\" That is family.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "가족_v50_8",
+      "theme": "가족",
+      "quote": "The bright youth in my parents’ old photos\nwas quietly spent\nraising me.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "window"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "가족_v50_9",
+      "theme": "가족",
+      "quote": "The one place where my shoulders drop\nthe second\nthe front door opens.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "가족_v50_10",
+      "theme": "가족",
+      "quote": "A three-minute phone call today\nbecomes a lifetime of comfort\nlater on.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_11",
+      "theme": "가족",
+      "quote": "Family is not an important thing.\nIt is everything.",
+      "author": "Michael J. Fox",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "가족_v50_12",
+      "theme": "가족",
+      "quote": "A mother’s arms are made of tenderness\nand children sleep soundly\nin them.",
+      "author": "Victor Hugo",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_1",
+      "theme": "관계",
+      "quote": "Trying to be good to everyone\nmade me the cruelest person\nto myself.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "관계_v50_2",
+      "theme": "관계",
+      "quote": "Your real people do not appear\nwhen you are winning—\ntheir name lights up your phone when you fall.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "rain"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_3",
+      "theme": "관계",
+      "quote": "Stop pouring energy into people who drain you.\nSave that warmth\nfor the ones who stay.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "관계_v50_4",
+      "theme": "관계",
+      "quote": "Closeness is not how often you meet—\nit is picking up right where you left off\nafter months apart.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_5",
+      "theme": "관계",
+      "quote": "People who speak kindly\nseem to quietly gather\ngood things around them.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_6",
+      "theme": "관계",
+      "quote": "Do not take a left-on-read personally.\nMost people are simply busy\nsurviving their own day.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "관계_v50_7",
+      "theme": "관계",
+      "quote": "You do not need a crowd.\nEven one person truly in your corner\nis enough.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_8",
+      "theme": "관계",
+      "quote": "Someone who only texts\nwhen they need a favor\nis not a friend—they are a client.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "관계_v50_9",
+      "theme": "관계",
+      "quote": "\"Thank you\" when grateful,\n\"I am sorry\" when wrong.\nAlmost every bond survives on those two.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "관계_v50_10",
+      "theme": "관계",
+      "quote": "If you feel drained\nevery time you walk home from meeting them,\nit is time to let go.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "관계_v50_11",
+      "theme": "관계",
+      "quote": "Be kind, for everyone you meet\nis fighting a hard battle\nyou know nothing about.",
+      "author": "Ian Maclaren",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "관계_v50_12",
+      "theme": "관계",
+      "quote": "A friend is someone who knows all about you\nand still loves you\njust the same.",
+      "author": "Elbert Hubbard",
+      "imagekeywords": [
+        "coffee",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_1",
+      "theme": "저녁",
+      "quote": "Maybe the sunset on my commute home\nis extra crimson tonight\njust to applaud me for making it through.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_2",
+      "theme": "저녁",
+      "quote": "The sigh I held in all day\nfinally escaped\nthe second my front door clicked shut.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "저녁_v50_3",
+      "theme": "저녁",
+      "quote": "Choosing dinner tonight:\n40 minutes of intense debate,\nfollowed by the exact same meal as always.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "저녁_v50_4",
+      "theme": "저녁",
+      "quote": "Once the sun went down,\nthe worries that towered all afternoon\nlooked strangely smaller.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_5",
+      "theme": "저녁",
+      "quote": "Today was far from perfect,\nbut look—\nyou still made it safely to tonight.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_6",
+      "theme": "저녁",
+      "quote": "Outside the convenience store at 7 p.m.,\ncracking open a warm can of coffee\nto close the books on today.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_7",
+      "theme": "저녁",
+      "quote": "A day where nothing went wrong\nis quietly\nthe greatest gift of all.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "저녁_v50_8",
+      "theme": "저녁",
+      "quote": "The cooler the evening air turns,\nthe faster my footsteps carry me\nback home.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "night"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "저녁_v50_9",
+      "theme": "저녁",
+      "quote": "Everything I could not finish today\nhas been politely handed over\nto tomorrow’s me.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "night"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "저녁_v50_10",
+      "theme": "저녁",
+      "quote": "Tonight, I only wish\nfor a quiet mind\nand deep, dreamless sleep.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_11",
+      "theme": "저녁",
+      "quote": "Finish each day and be done with it.\nYou have done what you could.\nTomorrow is a new day.",
+      "author": "Ralph Waldo Emerson",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "저녁_v50_12",
+      "theme": "저녁",
+      "quote": "Only in the darkness\ncan you see\nthe stars.",
+      "author": "Martin Luther King Jr.",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "휴식_v50_1",
+      "theme": "휴식",
+      "quote": "I am not doing nothing.\nI am actively working\non resting.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "휴식_v50_2",
+      "theme": "휴식",
+      "quote": "I panic and plug in my phone at 10%,\nyet I let my own heart run down\nto 1%.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "휴식_v50_3",
+      "theme": "휴식",
+      "quote": "On weekends, the alarm stays off—\nwhatever hour my eyes open\nis officially morning.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "휴식_v50_4",
+      "theme": "휴식",
+      "quote": "Pausing does not mean falling behind.\nThe one who catches their breath\ngoes farther.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_5",
+      "theme": "휴식",
+      "quote": "One hour in a warm bath\nwith notifications silenced—\nthe finest luxury on earth.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "휴식_v50_6",
+      "theme": "휴식",
+      "quote": "A day spent truly resting\ndeserves just as much applause\nas a day spent hustling.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "휴식_v50_7",
+      "theme": "휴식",
+      "quote": "When your head is too tangled\nto find the answer,\ntake a nap first.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "rain"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "휴식_v50_8",
+      "theme": "휴식",
+      "quote": "Sometimes sitting in a random café\nwith zero plans\nis the best trip you will take.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_9",
+      "theme": "휴식",
+      "quote": "Today’s only goal:\nrest completely\nwithout a single ounce of guilt.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_10",
+      "theme": "휴식",
+      "quote": "Catch your breath.\nLife was meant to be a walk,\nnot a sprint.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_11",
+      "theme": "휴식",
+      "quote": "A field that has rested\ngives a bountiful crop.",
+      "author": "Ovid",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "휴식_v50_12",
+      "theme": "휴식",
+      "quote": "Rest is not idleness;\nto lie sometimes on the grass under trees\nis by no means a waste of time.",
+      "author": "John Lubbock",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_1",
+      "theme": "dawn_and_comfort",
+      "quote": "3 a.m.—\nthe hour when the daytime me\nwho pretended to be fine finally clocks out.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "dawn_and_comfort_v50_2",
+      "theme": "dawn_and_comfort",
+      "quote": "Being awake alone at dawn\nwhile the city sleeps\ndoes not mean your life has stalled.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "city"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_3",
+      "theme": "dawn_and_comfort",
+      "quote": "Most of the fears that visit at 2 a.m.\nturn out to be 80% lies\nonce the sun comes up.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_4",
+      "theme": "dawn_and_comfort",
+      "quote": "Go ahead and cry if you need to.\nGrowing up does not mean\nyour heart stopped hurting.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "night"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_5",
+      "theme": "dawn_and_comfort",
+      "quote": "Simply holding on tonight\nis already\nan extraordinary act of courage.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_6",
+      "theme": "dawn_and_comfort",
+      "quote": "Dawn air is cold,\nyet somehow it rinses\na tangled mind clean.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_7",
+      "theme": "dawn_and_comfort",
+      "quote": "Tonight, I hope you are\na little gentler\nwith yourself than usual.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_8",
+      "theme": "dawn_and_comfort",
+      "quote": "It may feel like an endless tunnel,\nbut the one rule of every tunnel\nis that it always has an exit.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_9",
+      "theme": "dawn_and_comfort",
+      "quote": "When sleep refuses to come,\nstop rehearsing tomorrow—\njust feel the warmth of your blanket.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "night"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_10",
+      "theme": "dawn_and_comfort",
+      "quote": "Even the tears no one ever saw\nare quietly shaping you\ninto someone deeper and kinder.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "night"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "dawn_and_comfort_v50_11",
+      "theme": "dawn_and_comfort",
+      "quote": "Even the darkest night will end\nand the sun will rise\nagain.",
+      "author": "Victor Hugo",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "dawn_and_comfort_v50_12",
+      "theme": "dawn_and_comfort",
+      "quote": "No winter lasts forever;\nno spring skips\nits turn.",
+      "author": "Hal Borland",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_1",
+      "theme": "위로",
+      "quote": "Stop exhausting yourself trying to ace everything.\nLife works out pretty well\neven when you loosen your grip.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "위로_v50_2",
+      "theme": "위로",
+      "quote": "Matching everyone else’s pace\nonly makes you forget\nwhere you wanted to go.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "위로_v50_3",
+      "theme": "위로",
+      "quote": "Breaking down today\ndoes not make you weak—\nit means you stayed strong for too long.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_4",
+      "theme": "위로",
+      "quote": "The hardest skill to learn:\nbeing half as gentle with yourself\nas you are with everyone else.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "위로_v50_5",
+      "theme": "위로",
+      "quote": "Even flowers bloom\nin different seasons.\nWhy should your timeline match anyone else’s?",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_6",
+      "theme": "위로",
+      "quote": "It is okay.\nOne mistake never erases\nhow sincerely you have been trying.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_7",
+      "theme": "위로",
+      "quote": "Drop your shoulders.\nThe earth will keep spinning\neven if you put the weight down for a day.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "위로_v50_8",
+      "theme": "위로",
+      "quote": "You are not tired because you are lazy—\nyou are tired because you cared\nwith your whole heart.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_9",
+      "theme": "위로",
+      "quote": "If you feel hungry\nafter a long cry,\nthat is your heart choosing to live again.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_10",
+      "theme": "위로",
+      "quote": "Even on days you feel small,\nto someone out there\nyou are deeply precious.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "위로_v50_11",
+      "theme": "위로",
+      "quote": "Adopt the pace of nature:\nher secret is\npatience.",
+      "author": "Ralph Waldo Emerson",
+      "imagekeywords": [
+        "flower",
+        "forest"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "위로_v50_12",
+      "theme": "위로",
+      "quote": "There is a crack in everything—\nthat is how\nthe light gets in.",
+      "author": "Leonard Cohen",
+      "imagekeywords": [
+        "window",
+        "sunrise"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "시작_v50_1",
+      "theme": "시작",
+      "quote": "When you think it is too late,\nmaybe it is a little late—\nstill a thousand times earlier than never.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "시작_v50_2",
+      "theme": "시작",
+      "quote": "Do not worry if page one is messy.\nEvery masterpiece started\nas an awkward first draft.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "시작_v50_3",
+      "theme": "시작",
+      "quote": "So afraid of smudging page one\nof a fresh notebook\nthat suddenly it was already March.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "시작_v50_4",
+      "theme": "시작",
+      "quote": "Start small if you want to go far.\nGrand plans burn out\nby day three.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "forest"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "시작_v50_5",
+      "theme": "시작",
+      "quote": "Today is the youngest\nI will ever be again—\ngood enough reason to begin.",
+      "author": "",
+      "imagekeywords": [
+        "sunrise",
+        "ocean"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "시작_v50_6",
+      "theme": "시작",
+      "quote": "Starting again from the exact spot\nwhere I stumbled yesterday—\nthis time with experience.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "시작_v50_7",
+      "theme": "시작",
+      "quote": "If there is no wind, row.\nIf there is no path,\ntake the first step anyway.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "시작_v50_8",
+      "theme": "시작",
+      "quote": "Sometimes rearranging one desk\nis all it takes\nto welcome a brand-new season.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "시작_v50_9",
+      "theme": "시작",
+      "quote": "The leap you hesitated over longest\noften becomes the turning point\nyou thank yourself for most.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "시작_v50_10",
+      "theme": "시작",
+      "quote": "A fresh start needs less grim resolve\nand more\nlighthearted curiosity.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "시작_v50_11",
+      "theme": "시작",
+      "quote": "The secret of getting ahead\nis getting\nstarted.",
+      "author": "Mark Twain",
+      "imagekeywords": [
+        "sunrise",
+        "city"
+      ],
+      "mood": "bold"
+    },
+    {
+      "id": "시작_v50_12",
+      "theme": "시작",
+      "quote": "It is never too late\nto be what you might\nhave been.",
+      "author": "George Eliot",
+      "imagekeywords": [
+        "sunrise",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_1",
+      "theme": "rainy_and_monday",
+      "quote": "The darkest magic of Monday:\nI blinked on Sunday night,\nand somehow I am already on the subway.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "rain"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_2",
+      "theme": "rainy_and_monday",
+      "quote": "Rainy days call for warm food,\nbut honestly,\nthey call for a guilt-free nap even more.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_3",
+      "theme": "rainy_and_monday",
+      "quote": "Walking into Monday morning\nwhile my soul is already dressed\nfor Friday night.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "coffee"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_4",
+      "theme": "rainy_and_monday",
+      "quote": "Watching raindrops race down the glass\nquietly washes the dust\noff a tired mind.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rainy_and_monday_v50_5",
+      "theme": "rainy_and_monday",
+      "quote": "It only ever pours\non the exact day I leave my umbrella home.\nThe sky has terrible timing.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "city"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_6",
+      "theme": "rainy_and_monday",
+      "quote": "The most reliable way\nto defeat Monday:\norder your absolute favorite lunch.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "city"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rainy_and_monday_v50_7",
+      "theme": "rainy_and_monday",
+      "quote": "The steady sound of rain\nis the world whispering,\n\"You are allowed to slow down today.\"",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "forest"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rainy_and_monday_v50_8",
+      "theme": "rainy_and_monday",
+      "quote": "When streetlights melt across\nrain-slicked asphalt,\neven a weary commute turns cinematic.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "city"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "rainy_and_monday_v50_9",
+      "theme": "rainy_and_monday",
+      "quote": "Surviving Monday alone\nmeans half the week’s battle\nis already won.",
+      "author": "",
+      "imagekeywords": [
+        "city",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_10",
+      "theme": "rainy_and_monday",
+      "quote": "On a rainy afternoon,\na warm cup of coffee\nbecomes an umbrella for the heart.",
+      "author": "",
+      "imagekeywords": [
+        "rain",
+        "coffee"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_11",
+      "theme": "rainy_and_monday",
+      "quote": "If you want the rainbow,\nyou have to put up\nwith the rain.",
+      "author": "Dolly Parton",
+      "imagekeywords": [
+        "rain",
+        "sunrise"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rainy_and_monday_v50_12",
+      "theme": "rainy_and_monday",
+      "quote": "No storm lasts forever.\nAbove the clouds,\nthe sky is always blue.",
+      "author": "Louisa May Alcott",
+      "imagekeywords": [
+        "rain",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_1",
+      "theme": "rest_and_reflection",
+      "quote": "Happiness is not hiding in a palace.\nIt lives right here:\na night with no morning alarm.",
+      "author": "",
+      "imagekeywords": [
+        "night",
+        "window"
+      ],
+      "mood": "witty"
+    },
+    {
+      "id": "rest_and_reflection_v50_2",
+      "theme": "rest_and_reflection",
+      "quote": "The older I get, the clearer it becomes:\nan ordinary, peaceful day\nis rarer than any spectacle.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "ocean"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_3",
+      "theme": "rest_and_reflection",
+      "quote": "Worry too much about who is watching,\nand you quietly hand the lead role\nof your own life to strangers.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "window"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "rest_and_reflection_v50_4",
+      "theme": "rest_and_reflection",
+      "quote": "Looking back, almost everything\nthat once kept me awake all night\nturned out so much smaller than I feared.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_5",
+      "theme": "rest_and_reflection",
+      "quote": "The smartest investment I ever made:\nquietly walking away from things\nthat cost me my peace.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "ocean"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "rest_and_reflection_v50_6",
+      "theme": "rest_and_reflection",
+      "quote": "Sit quietly by the ocean long enough,\nand the waves inside your chest\nbegin to calm down too.",
+      "author": "",
+      "imagekeywords": [
+        "ocean",
+        "sunrise"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "rest_and_reflection_v50_7",
+      "theme": "rest_and_reflection",
+      "quote": "Until you learn to like yourself,\nno amount of applause from the outside\nwill ever feel like enough.",
+      "author": "",
+      "imagekeywords": [
+        "window",
+        "flower"
+      ],
+      "mood": "reflective"
+    },
+    {
+      "id": "rest_and_reflection_v50_8",
+      "theme": "rest_and_reflection",
+      "quote": "Rather than ten things I still lack,\none quiet blessing already in my hands\ncarries me through today.",
+      "author": "",
+      "imagekeywords": [
+        "flower",
+        "window"
+      ],
+      "mood": "warm"
+    },
+    {
+      "id": "rest_and_reflection_v50_9",
+      "theme": "rest_and_reflection",
+      "quote": "You do not need every answer tonight.\nSome questions only unfold\nas you live your way into them.",
+      "author": "",
+      "imagekeywords": [
+        "forest",
+        "sunrise"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_10",
+      "theme": "rest_and_reflection",
+      "quote": "Ten quiet minutes over warm tea.\nHowever loud the world grows outside,\nthese ten minutes belong solely to me.",
+      "author": "",
+      "imagekeywords": [
+        "coffee",
+        "window"
+      ],
+      "mood": "calm"
+    },
+    {
+      "id": "rest_and_reflection_v50_11",
+      "theme": "rest_and_reflection",
+      "quote": "Be patient toward all that is unsolved in your heart,\nand try to love the questions themselves.\nLive the questions now.",
+      "author": "Rainer Maria Rilke",
+      "imagekeywords": [
+        "window",
+        "forest"
+      ],
+      "mood": "poetic"
+    },
+    {
+      "id": "rest_and_reflection_v50_12",
+      "theme": "rest_and_reflection",
+      "quote": "Happiness is a butterfly,\nwhich when pursued is always just beyond your grasp,\nbut which, if you will sit down quietly, may alight upon you.",
+      "author": "Nathaniel Hawthorne",
+      "imagekeywords": [
+        "flower",
+        "forest"
+      ],
+      "mood": "poetic"
     }
   ],
-  "version": "4.4.0"
+  "version": "5.0.0"
 }
